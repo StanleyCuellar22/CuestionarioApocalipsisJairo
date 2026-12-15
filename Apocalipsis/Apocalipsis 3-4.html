@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Apocalipsis Capítulos 3 y 4 · Club Jabnia</title>
+<link rel="stylesheet" href="../assets/quiz.css?v=c0fba269">
+</head>
+<body>
+<main class="quiz" id="quiz">
+  <header class="topbar">
+    <a class="icon-btn" href="../index.html" aria-label="Salir al menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div class="progress" id="progress" role="progressbar" aria-label="Progreso" aria-valuemin="0"><div class="progress-fill" id="progress-fill"></div></div>
+    <span class="streak" id="streak" title="Racha de respuestas correctas"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 3.5 5 6.2 5 11a5 5 0 0 1-10 0c0-2.2 1-3.9 2.3-5.2.2 1.7 1 2.9 2.2 3.4C11 8.6 11.3 5 12 2z"/></svg><span id="streak-n">0</span></span>
+    <span class="counter" id="counter"></span>
+  </header>
+  <section class="question-wrap" aria-live="polite">
+    <h1 class="question" id="question"></h1>
+    <span class="question-ref" id="question-ref"></span>
+  </section>
+  <div class="options" id="options" role="group" aria-label="Opciones de respuesta"></div>
+</main>
+
+<div class="sheet" id="sheet" role="status" aria-live="polite"><div class="sheet-inner">
+  <div class="sheet-head"><span class="badge" id="sheet-badge"></span><span class="sheet-title" id="sheet-title"></span></div>
+  <p class="sheet-answer" id="sheet-answer"></p>
+  <div class="source" id="sheet-source"></div>
+  <button class="btn ok" id="continue" type="button">Continuar</button>
+</div></div>
+
+<main class="results" id="results" hidden>
+  <div class="results-hero">
+    <h1 class="results-title" id="results-title" tabindex="-1">Apocalipsis Capítulos 3 y 4</h1>
+    <p class="results-msg" id="r-msg"></p>
+  </div>
+  <div class="stats">
+    <div class="stat s1"><div class="stat-label">Puntaje</div><div class="stat-value" id="r-score"></div></div>
+    <div class="stat s2"><div class="stat-label">Acierto</div><div class="stat-value" id="r-pct"></div></div>
+    <div class="stat s3"><div class="stat-label">Mejor racha</div><div class="stat-value" id="r-streak"></div></div>
+  </div>
+  <div class="chapters" id="r-chapters"></div>
+  <div class="actions">
+    <button class="btn" id="retry-missed" type="button">Repasar las falladas</button>
+    <button class="btn ghost" id="restart" type="button">Empezar de nuevo</button>
+    <a class="back-link" href="../index.html">Volver al menú</a>
+  </div>
+  <section class="review" id="review"></section>
+</main>
+<script>window.QUIZ = {
+ "id": "ap03-04",
+ "title": "Apocalipsis Capítulos 3 y 4",
+ "chapterLabel": "Capítulo",
+ "questions": [
+  {
+   "q": "¿Cómo se presenta el que habla a la iglesia en Sardis?",
+   "ref": "Apocalipsis 3:1",
+   "ch": 3,
+   "o": [
+    "El que tiene los siete espíritus de Dios y las siete estrellas",
+    "El que tiene las siete estrellas en su diestra",
+    "El que tiene los siete espíritus de Dios y los siete candelabros",
+    "El que tiene la llave de David"
+   ],
+   "c": "El que tiene los siete espíritus de Dios y las siete estrellas",
+   "src": "Apocalipsis 3:1 · RV95",
+   "quote": "Escribe al ángel de la iglesia en Sardis: El que tiene los siete espíritus de Dios y las siete estrellas dice esto: Yo conozco tus obras, que tienes nombre de que vives y estás muerto."
+  },
+  {
+   "q": "¿Qué conoce el Señor de las obras de Sardis?",
+   "ref": "Apocalipsis 3:1",
+   "ch": 3,
+   "o": [
+    "Que tienes nombre de que vives y estás muerto",
+    "Que tienes nombre de que vives y estás dormido",
+    "Que dices que vives y estás muerto",
+    "Que tienes fama de que vives y estás muerto"
+   ],
+   "c": "Que tienes nombre de que vives y estás muerto",
+   "src": "Apocalipsis 3:1 · RV95",
+   "quote": "Escribe al ángel de la iglesia en Sardis: El que tiene los siete espíritus de Dios y las siete estrellas dice esto: Yo conozco tus obras, que tienes nombre de que vives y estás muerto."
+  },
+  {
+   "q": "¿Qué le pide el Señor a Sardis en el versículo 2?",
+   "ref": "Apocalipsis 3:2",
+   "ch": 3,
+   "o": [
+    "Sé vigilante y confirma las otras cosas que están para morir",
+    "Sé vigilante y fortalece las cosas que están para morir",
+    "Sé fiel y confirma las otras cosas que están para morir",
+    "Vela y guarda las otras cosas que están para morir"
+   ],
+   "c": "Sé vigilante y confirma las otras cosas que están para morir",
+   "src": "Apocalipsis 3:2 · RV95",
+   "quote": "Sé vigilante y confirma las otras cosas que están para morir, porque no he hallado tus obras bien acabadas delante de Dios."
+  },
+  {
+   "q": "¿Cómo no había hallado el Señor las obras de Sardis?",
+   "ref": "Apocalipsis 3:2",
+   "ch": 3,
+   "o": [
+    "Bien acabadas delante de Dios",
+    "Perfectas delante de Dios",
+    "Bien acabadas delante de mí",
+    "Completas delante de Dios"
+   ],
+   "c": "Bien acabadas delante de Dios",
+   "src": "Apocalipsis 3:2 · RV95",
+   "quote": "Sé vigilante y confirma las otras cosas que están para morir, porque no he hallado tus obras bien acabadas delante de Dios."
+  },
+  {
+   "q": "¿De qué debe acordarse Sardis?",
+   "ref": "Apocalipsis 3:3",
+   "ch": 3,
+   "o": [
+    "De lo que has recibido y oído",
+    "De lo que has visto y oído",
+    "De dónde has caído",
+    "De lo que has recibido y aprendido"
+   ],
+   "c": "De lo que has recibido y oído",
+   "src": "Apocalipsis 3:3 · RV95",
+   "quote": "Acuérdate, pues, de lo que has recibido y oído; guárdalo y arrepiéntete, pues si no velas vendré sobre ti como ladrón y no sabrás a qué hora vendré sobre ti."
+  },
+  {
+   "q": "¿Cómo vendrá el Señor sobre Sardis si no vela?",
+   "ref": "Apocalipsis 3:3",
+   "ch": 3,
+   "o": [
+    "Como ladrón",
+    "Como relámpago",
+    "Como ladrón en la noche",
+    "De repente"
+   ],
+   "c": "Como ladrón",
+   "src": "Apocalipsis 3:3 · RV95",
+   "quote": "Acuérdate, pues, de lo que has recibido y oído; guárdalo y arrepiéntete, pues si no velas vendré sobre ti como ladrón y no sabrás a qué hora vendré sobre ti."
+  },
+  {
+   "q": "¿Qué no habían hecho las pocas personas de Sardis?",
+   "ref": "Apocalipsis 3:4",
+   "ch": 3,
+   "o": [
+    "No han manchado sus vestiduras",
+    "No han negado mi nombre",
+    "No han contaminado sus vestiduras",
+    "No han adorado a la bestia"
+   ],
+   "c": "No han manchado sus vestiduras",
+   "src": "Apocalipsis 3:4 · RV95",
+   "quote": "Pero tienes unas pocas personas en Sardis que no han manchado sus vestiduras y andarán conmigo en vestiduras blancas, porque son dignas."
+  },
+  {
+   "q": "¿Por qué andarán con él en vestiduras blancas las pocas personas de Sardis?",
+   "ref": "Apocalipsis 3:4",
+   "ch": 3,
+   "o": [
+    "Porque son dignas",
+    "Porque son fieles",
+    "Porque han vencido",
+    "Porque son santas"
+   ],
+   "c": "Porque son dignas",
+   "src": "Apocalipsis 3:4 · RV95",
+   "quote": "Pero tienes unas pocas personas en Sardis que no han manchado sus vestiduras y andarán conmigo en vestiduras blancas, porque son dignas."
+  },
+  {
+   "q": "¿Con qué será vestido el vencedor de Sardis?",
+   "ref": "Apocalipsis 3:5",
+   "ch": 3,
+   "o": [
+    "De vestiduras blancas",
+    "De lino fino, limpio y resplandeciente",
+    "De ropas blancas",
+    "De vestiduras de justicia"
+   ],
+   "c": "De vestiduras blancas",
+   "src": "Apocalipsis 3:5 · RV95",
+   "quote": "El vencedor será vestido de vestiduras blancas, y no borraré su nombre del libro de la vida, y confesaré su nombre delante de mi Padre y delante de sus ángeles."
+  },
+  {
+   "q": "¿De dónde no borrará el Señor el nombre del vencedor?",
+   "ref": "Apocalipsis 3:5",
+   "ch": 3,
+   "o": [
+    "Del libro de la vida",
+    "Del libro de la vida del Cordero",
+    "Del libro de memoria",
+    "De la piedrecita blanca"
+   ],
+   "c": "Del libro de la vida",
+   "src": "Apocalipsis 3:5 · RV95",
+   "quote": "El vencedor será vestido de vestiduras blancas, y no borraré su nombre del libro de la vida, y confesaré su nombre delante de mi Padre y delante de sus ángeles."
+  },
+  {
+   "q": "¿Delante de quiénes confesará el Señor el nombre del vencedor?",
+   "ref": "Apocalipsis 3:5",
+   "ch": 3,
+   "o": [
+    "Delante de mi Padre y delante de sus ángeles",
+    "Delante de mi Padre que está en los cielos",
+    "Delante de los ángeles de Dios",
+    "Delante de mi Padre y de los veinticuatro ancianos"
+   ],
+   "c": "Delante de mi Padre y delante de sus ángeles",
+   "src": "Apocalipsis 3:5 · RV95",
+   "quote": "El vencedor será vestido de vestiduras blancas, y no borraré su nombre del libro de la vida, y confesaré su nombre delante de mi Padre y delante de sus ángeles."
+  },
+  {
+   "q": "¿Cómo se presenta el que habla a la iglesia en Filadelfia?",
+   "ref": "Apocalipsis 3:7",
+   "ch": 3,
+   "o": [
+    "El Santo, el Verdadero, el que tiene la llave de David",
+    "El Santo, el Fiel, el que tiene la llave de David",
+    "El Santo, el Verdadero, el que tiene las llaves de la muerte",
+    "El Amén, el Verdadero, el que tiene la llave de David"
+   ],
+   "c": "El Santo, el Verdadero, el que tiene la llave de David",
+   "src": "Apocalipsis 3:7 · RV95",
+   "quote": "Escribe al ángel de la iglesia en Filadelfia: Esto dice el Santo, el Verdadero, el que tiene la llave de David, el que abre y ninguno cierra, y cierra y ninguno abre:"
+  },
+  {
+   "q": "¿Qué hace el que tiene la llave de David?",
+   "ref": "Apocalipsis 3:7",
+   "ch": 3,
+   "o": [
+    "El que abre y ninguno cierra, y cierra y ninguno abre",
+    "El que abre y nadie cierra, y cierra y nadie abre",
+    "El que cierra y ninguno abre, y abre y ninguno cierra",
+    "El que abre la puerta y ninguno la cierra"
+   ],
+   "c": "El que abre y ninguno cierra, y cierra y ninguno abre",
+   "src": "Apocalipsis 3:7 · RV95",
+   "quote": "Escribe al ángel de la iglesia en Filadelfia: Esto dice el Santo, el Verdadero, el que tiene la llave de David, el que abre y ninguno cierra, y cierra y ninguno abre:"
+  },
+  {
+   "q": "¿Qué ha puesto el Señor delante de Filadelfia?",
+   "ref": "Apocalipsis 3:8",
+   "ch": 3,
+   "o": [
+    "Una puerta abierta, la cual nadie puede cerrar",
+    "Una puerta abierta, la cual nadie podrá cerrar",
+    "Una puerta abierta en el cielo",
+    "Una puerta cerrada, la cual nadie puede abrir"
+   ],
+   "c": "Una puerta abierta, la cual nadie puede cerrar",
+   "src": "Apocalipsis 3:8 · RV95",
+   "quote": "Yo conozco tus obras. Por eso, he puesto delante de ti una puerta abierta, la cual nadie puede cerrar, pues aunque tienes poca fuerza, has guardado mi palabra y no has negado mi nombre."
+  },
+  {
+   "q": "¿Qué tenía Filadelfia, aunque había guardado la palabra?",
+   "ref": "Apocalipsis 3:8",
+   "ch": 3,
+   "o": [
+    "Poca fuerza",
+    "Poca fe",
+    "Pocas obras",
+    "Pobreza"
+   ],
+   "c": "Poca fuerza",
+   "src": "Apocalipsis 3:8 · RV95",
+   "quote": "Yo conozco tus obras. Por eso, he puesto delante de ti una puerta abierta, la cual nadie puede cerrar, pues aunque tienes poca fuerza, has guardado mi palabra y no has negado mi nombre."
+  },
+  {
+   "q": "¿Qué dos cosas había hecho Filadelfia según el versículo 8?",
+   "ref": "Apocalipsis 3:8",
+   "ch": 3,
+   "o": [
+    "Has guardado mi palabra y no has negado mi nombre",
+    "Has guardado mis mandamientos y no has negado mi fe",
+    "Has retenido mi nombre y no has negado mi fe",
+    "Has guardado mi palabra y no has dejado tu primer amor"
+   ],
+   "c": "Has guardado mi palabra y no has negado mi nombre",
+   "src": "Apocalipsis 3:8 · RV95",
+   "quote": "Yo conozco tus obras. Por eso, he puesto delante de ti una puerta abierta, la cual nadie puede cerrar, pues aunque tienes poca fuerza, has guardado mi palabra y no has negado mi nombre."
+  },
+  {
+   "q": "¿Qué hará el Señor que hagan los de la sinagoga de Satanás ante Filadelfia?",
+   "ref": "Apocalipsis 3:9",
+   "ch": 3,
+   "o": [
+    "Que vengan y se postren a tus pies reconociendo que yo te he amado",
+    "Que vengan y se arrodillen a tus pies reconociendo que yo te he amado",
+    "Que vengan y se postren ante mí reconociendo que yo te he amado",
+    "Que vengan y te sirvan reconociendo que yo te he escogido"
+   ],
+   "c": "Que vengan y se postren a tus pies reconociendo que yo te he amado",
+   "src": "Apocalipsis 3:9 · RV95",
+   "quote": "De la sinagoga de Satanás, de los que dicen ser judíos y no lo son, sino que mienten, te daré algunos. Yo haré que vengan y se postren a tus pies reconociendo que yo te he amado."
+  },
+  {
+   "q": "¿Qué había guardado Filadelfia según el versículo 10?",
+   "ref": "Apocalipsis 3:10",
+   "ch": 3,
+   "o": [
+    "La palabra de mi paciencia",
+    "La palabra de mi testimonio",
+    "Mis mandamientos",
+    "La fe de Jesús"
+   ],
+   "c": "La palabra de mi paciencia",
+   "src": "Apocalipsis 3:10 · RV95",
+   "quote": "Por cuanto has guardado la palabra de mi paciencia, yo también te guardaré de la hora de la prueba que ha de venir sobre el mundo entero para probar a los que habitan sobre la tierra."
+  },
+  {
+   "q": "¿De qué guardará el Señor a Filadelfia?",
+   "ref": "Apocalipsis 3:10",
+   "ch": 3,
+   "o": [
+    "De la hora de la prueba que ha de venir sobre el mundo entero",
+    "De la hora de la tribulación que ha de venir sobre toda la tierra",
+    "Del día de la ira que ha de venir sobre el mundo entero",
+    "De la hora de la prueba que ha de venir sobre los moradores de la tierra"
+   ],
+   "c": "De la hora de la prueba que ha de venir sobre el mundo entero",
+   "src": "Apocalipsis 3:10 · RV95",
+   "quote": "Por cuanto has guardado la palabra de mi paciencia, yo también te guardaré de la hora de la prueba que ha de venir sobre el mundo entero para probar a los que habitan sobre la tierra."
+  },
+  {
+   "q": "¿Qué le dice el Señor a Filadelfia en el versículo 11?",
+   "ref": "Apocalipsis 3:11",
+   "ch": 3,
+   "o": [
+    "Vengo pronto; retén lo que tienes, para que ninguno tome tu corona",
+    "Vengo pronto; guarda lo que tienes, para que ninguno tome tu corona",
+    "He aquí vengo pronto; retén lo que tienes hasta que yo venga",
+    "Vengo pronto; retén lo que tienes, para que no pierdas tu corona"
+   ],
+   "c": "Vengo pronto; retén lo que tienes, para que ninguno tome tu corona",
+   "src": "Apocalipsis 3:11 · RV95",
+   "quote": "Vengo pronto; retén lo que tienes, para que ninguno tome tu corona."
+  },
+  {
+   "q": "¿Qué hará el Señor al vencedor de Filadelfia?",
+   "ref": "Apocalipsis 3:12",
+   "ch": 3,
+   "o": [
+    "Lo haré columna en el templo de mi Dios",
+    "Lo haré sacerdote en el templo de mi Dios",
+    "Lo haré columna en la casa de mi Dios",
+    "Lo haré piedra en el templo de mi Dios"
+   ],
+   "c": "Lo haré columna en el templo de mi Dios",
+   "src": "Apocalipsis 3:12 · RV95",
+   "quote": "Al vencedor yo lo haré columna en el templo de mi Dios y nunca más saldrá de allí. Escribiré sobre él el nombre de mi Dios y el nombre de la ciudad de mi Dios, la nueva Jerusalén, la cual desciende del cielo, con mi Dios, y mi nombre nuevo."
+  },
+  {
+   "q": "¿Qué nombres escribirá el Señor sobre el vencedor de Filadelfia?",
+   "ref": "Apocalipsis 3:12",
+   "ch": 3,
+   "o": [
+    "El nombre de mi Dios y el nombre de la ciudad de mi Dios",
+    "El nombre de mi Dios y el nombre del Cordero",
+    "El nombre de mi Padre y el nombre de la ciudad santa",
+    "El nombre de mi Dios y el nombre de su templo"
+   ],
+   "c": "El nombre de mi Dios y el nombre de la ciudad de mi Dios",
+   "src": "Apocalipsis 3:12 · RV95",
+   "quote": "Al vencedor yo lo haré columna en el templo de mi Dios y nunca más saldrá de allí. Escribiré sobre él el nombre de mi Dios y el nombre de la ciudad de mi Dios, la nueva Jerusalén, la cual desciende del cielo, con mi Dios, y mi nombre nuevo."
+  },
+  {
+   "q": "¿Cómo se llama la ciudad de Dios en el versículo 12?",
+   "ref": "Apocalipsis 3:12",
+   "ch": 3,
+   "o": [
+    "La nueva Jerusalén",
+    "La santa Jerusalén",
+    "Sion",
+    "La ciudad santa"
+   ],
+   "c": "La nueva Jerusalén",
+   "src": "Apocalipsis 3:12 · RV95",
+   "quote": "Al vencedor yo lo haré columna en el templo de mi Dios y nunca más saldrá de allí. Escribiré sobre él el nombre de mi Dios y el nombre de la ciudad de mi Dios, la nueva Jerusalén, la cual desciende del cielo, con mi Dios, y mi nombre nuevo."
+  },
+  {
+   "q": "¿Cómo se presenta el que habla a la iglesia en Laodicea?",
+   "ref": "Apocalipsis 3:14",
+   "ch": 3,
+   "o": [
+    "El Amén, el testigo fiel y verdadero, el Principio de la creación de Dios",
+    "El Amén, el testigo fiel y verdadero, el primogénito de la creación de Dios",
+    "El Verdadero, el testigo fiel, el Principio de la creación de Dios",
+    "El Amén, el testigo fiel, el Alfa y la Omega"
+   ],
+   "c": "El Amén, el testigo fiel y verdadero, el Principio de la creación de Dios",
+   "src": "Apocalipsis 3:14 · RV95",
+   "quote": "Escribe al ángel de la iglesia en Laodicea: El Amén, el testigo fiel y verdadero, el Principio de la creación de Dios, dice esto:"
+  },
+  {
+   "q": "¿Cómo eran las obras de Laodicea?",
+   "ref": "Apocalipsis 3:15",
+   "ch": 3,
+   "o": [
+    "Que ni eres frío ni caliente",
+    "Que eres frío y no caliente",
+    "Que no eres frío ni ardiente",
+    "Que eres tibio y no frío"
+   ],
+   "c": "Que ni eres frío ni caliente",
+   "src": "Apocalipsis 3:15 · RV95",
+   "quote": "Yo conozco tus obras, que ni eres frío ni caliente. ¡Ojalá fueras frío o caliente!"
+  },
+  {
+   "q": "¿Qué hará el Señor con Laodicea por ser tibio?",
+   "ref": "Apocalipsis 3:16",
+   "ch": 3,
+   "o": [
+    "Te vomitaré de mi boca",
+    "Te escupiré de mi boca",
+    "Quitaré tu candelabro",
+    "Te desecharé de mi presencia"
+   ],
+   "c": "Te vomitaré de mi boca",
+   "src": "Apocalipsis 3:16 · RV95",
+   "quote": "Pero por cuanto eres tibio y no frío ni caliente, te vomitaré de mi boca."
+  },
+  {
+   "q": "¿Qué decía Laodicea de sí misma?",
+   "ref": "Apocalipsis 3:17",
+   "ch": 3,
+   "o": [
+    "Yo soy rico, me he enriquecido y de nada tengo necesidad",
+    "Yo soy rico, me he enriquecido y nada me falta",
+    "Yo soy rico y de nada tengo necesidad",
+    "Yo soy rico, estoy saciado y de nada tengo necesidad"
+   ],
+   "c": "Yo soy rico, me he enriquecido y de nada tengo necesidad",
+   "src": "Apocalipsis 3:17 · RV95",
+   "quote": "Tú dices: Yo soy rico, me he enriquecido y de nada tengo necesidad. Pero no sabes que eres desventurado, miserable, pobre, ciego y estás desnudo."
+  },
+  {
+   "q": "¿Qué no sabía Laodicea que era?",
+   "ref": "Apocalipsis 3:17",
+   "ch": 3,
+   "o": [
+    "Desventurado, miserable, pobre, ciego y estás desnudo",
+    "Desventurado, miserable, pobre, ciego y desnudo",
+    "Miserable, desventurado, pobre, ciego y estás desnudo",
+    "Desventurado, miserable, pobre, sordo y estás desnudo"
+   ],
+   "c": "Desventurado, miserable, pobre, ciego y estás desnudo",
+   "src": "Apocalipsis 3:17 · RV95",
+   "quote": "Tú dices: Yo soy rico, me he enriquecido y de nada tengo necesidad. Pero no sabes que eres desventurado, miserable, pobre, ciego y estás desnudo.",
+   "note": "Cinco condiciones, en este orden: desventurado, miserable, pobre, ciego y desnudo."
+  },
+  {
+   "q": "¿Qué le aconseja el Señor a Laodicea que compre para ser rico?",
+   "ref": "Apocalipsis 3:18",
+   "ch": 3,
+   "o": [
+    "Oro refinado en el fuego",
+    "Oro purificado en el fuego",
+    "Oro refinado en el horno",
+    "Plata refinada en el fuego"
+   ],
+   "c": "Oro refinado en el fuego",
+   "src": "Apocalipsis 3:18 · RV95",
+   "quote": "Por tanto, yo te aconsejo que compres de mí oro refinado en el fuego para que seas rico, y vestiduras blancas para vestirte, para que no se descubra la vergüenza de tu desnudez. Y unge tus ojos con colirio para que veas."
+  },
+  {
+   "q": "¿Para qué debía comprar vestiduras blancas Laodicea?",
+   "ref": "Apocalipsis 3:18",
+   "ch": 3,
+   "o": [
+    "Para que no se descubra la vergüenza de tu desnudez",
+    "Para que no se vea la vergüenza de tu desnudez",
+    "Para que seas digno de andar conmigo",
+    "Para que no se descubra tu pecado"
+   ],
+   "c": "Para que no se descubra la vergüenza de tu desnudez",
+   "src": "Apocalipsis 3:18 · RV95",
+   "quote": "Por tanto, yo te aconsejo que compres de mí oro refinado en el fuego para que seas rico, y vestiduras blancas para vestirte, para que no se descubra la vergüenza de tu desnudez. Y unge tus ojos con colirio para que veas."
+  },
+  {
+   "q": "¿Con qué debía ungir sus ojos Laodicea?",
+   "ref": "Apocalipsis 3:18",
+   "ch": 3,
+   "o": [
+    "Con colirio",
+    "Con aceite",
+    "Con ungüento",
+    "Con bálsamo"
+   ],
+   "c": "Con colirio",
+   "src": "Apocalipsis 3:18 · RV95",
+   "quote": "Por tanto, yo te aconsejo que compres de mí oro refinado en el fuego para que seas rico, y vestiduras blancas para vestirte, para que no se descubra la vergüenza de tu desnudez. Y unge tus ojos con colirio para que veas."
+  },
+  {
+   "q": "¿A quiénes reprende y castiga el Señor?",
+   "ref": "Apocalipsis 3:19",
+   "ch": 3,
+   "o": [
+    "A todos los que amo",
+    "A todos mis hijos",
+    "A los que se arrepienten",
+    "A todos los que llamo"
+   ],
+   "c": "A todos los que amo",
+   "src": "Apocalipsis 3:19 · RV95",
+   "quote": "Yo reprendo y castigo a todos los que amo; sé, pues, celoso y arrepiéntete."
+  },
+  {
+   "q": "¿Qué le pide el Señor a Laodicea en el versículo 19?",
+   "ref": "Apocalipsis 3:19",
+   "ch": 3,
+   "o": [
+    "Sé, pues, celoso y arrepiéntete",
+    "Sé, pues, fervoroso y arrepiéntete",
+    "Sé, pues, fiel y arrepiéntete",
+    "Sé, pues, celoso y vuelve a mí"
+   ],
+   "c": "Sé, pues, celoso y arrepiéntete",
+   "src": "Apocalipsis 3:19 · RV95",
+   "quote": "Yo reprendo y castigo a todos los que amo; sé, pues, celoso y arrepiéntete."
+  },
+  {
+   "q": "¿Dónde dice el Señor que está en el versículo 20?",
+   "ref": "Apocalipsis 3:20",
+   "ch": 3,
+   "o": [
+    "Yo estoy a la puerta y llamo",
+    "He aquí, yo estoy a la puerta y toco",
+    "Yo estoy junto a la puerta y llamo",
+    "Yo estoy a la puerta y espero"
+   ],
+   "c": "Yo estoy a la puerta y llamo",
+   "src": "Apocalipsis 3:20 · RV95",
+   "quote": "Yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él y cenaré con él y él conmigo."
+  },
+  {
+   "q": "¿Qué hará el Señor si alguno oye su voz y abre la puerta?",
+   "ref": "Apocalipsis 3:20",
+   "ch": 3,
+   "o": [
+    "Entraré a él y cenaré con él y él conmigo",
+    "Entraré a él y moraré con él y él conmigo",
+    "Entraré y cenaré con él",
+    "Entraré a él y comeré con él y él conmigo"
+   ],
+   "c": "Entraré a él y cenaré con él y él conmigo",
+   "src": "Apocalipsis 3:20 · RV95",
+   "quote": "Yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él y cenaré con él y él conmigo."
+  },
+  {
+   "q": "¿Qué le concederá el Señor al vencedor de Laodicea?",
+   "ref": "Apocalipsis 3:21",
+   "ch": 3,
+   "o": [
+    "Que se siente conmigo en mi trono",
+    "Que reine conmigo en mi trono",
+    "Que se siente a mi diestra",
+    "Autoridad sobre las naciones"
+   ],
+   "c": "Que se siente conmigo en mi trono",
+   "src": "Apocalipsis 3:21 · RV95",
+   "quote": "Al vencedor le concederé que se siente conmigo en mi trono, así como yo he vencido y me he sentado con mi Padre en su trono."
+  },
+  {
+   "q": "¿Qué vio Juan después de esto en el versículo 1 del capítulo 4?",
+   "ref": "Apocalipsis 4:1",
+   "ch": 4,
+   "o": [
+    "Una puerta abierta en el cielo",
+    "Un trono establecido en el cielo",
+    "El templo de Dios abierto en el cielo",
+    "Un ángel volando en medio del cielo"
+   ],
+   "c": "Una puerta abierta en el cielo",
+   "src": "Apocalipsis 4:1 · RV95",
+   "quote": "Después de esto miré, y vi que había una puerta abierta en el cielo. La primera voz que oí era como de una trompeta que, hablando conmigo, dijo: ¡Sube acá y yo te mostraré las cosas que sucederán después de éstas!"
+  },
+  {
+   "q": "¿Cómo era la primera voz que oyó Juan en el capítulo 4?",
+   "ref": "Apocalipsis 4:1",
+   "ch": 4,
+   "o": [
+    "Como de una trompeta",
+    "Como de muchas aguas",
+    "Como de un gran trueno",
+    "Como de un ángel poderoso"
+   ],
+   "c": "Como de una trompeta",
+   "src": "Apocalipsis 4:1 · RV95",
+   "quote": "Después de esto miré, y vi que había una puerta abierta en el cielo. La primera voz que oí era como de una trompeta que, hablando conmigo, dijo: ¡Sube acá y yo te mostraré las cosas que sucederán después de éstas!"
+  },
+  {
+   "q": "¿Qué le dijo la voz a Juan en Apocalipsis 4:1?",
+   "ref": "Apocalipsis 4:1",
+   "ch": 4,
+   "o": [
+    "¡Sube acá y yo te mostraré las cosas que sucederán después de éstas!",
+    "¡Sube acá y yo te mostraré las cosas que deben suceder pronto!",
+    "¡Ven acá y yo te mostraré las cosas que sucederán después de éstas!",
+    "¡Sube acá y escribe las cosas que sucederán después de éstas!"
+   ],
+   "c": "¡Sube acá y yo te mostraré las cosas que sucederán después de éstas!",
+   "src": "Apocalipsis 4:1 · RV95",
+   "quote": "Después de esto miré, y vi que había una puerta abierta en el cielo. La primera voz que oí era como de una trompeta que, hablando conmigo, dijo: ¡Sube acá y yo te mostraré las cosas que sucederán después de éstas!"
+  },
+  {
+   "q": "¿Qué vio Juan al instante, estando en el Espíritu?",
+   "ref": "Apocalipsis 4:2",
+   "ch": 4,
+   "o": [
+    "Un trono establecido en el cielo, y en el trono, uno sentado",
+    "Un trono alto y sublime, y en el trono, uno sentado",
+    "Un trono establecido en el cielo, y alrededor, veinticuatro tronos",
+    "Un gran trono blanco y al que estaba sentado en él"
+   ],
+   "c": "Un trono establecido en el cielo, y en el trono, uno sentado",
+   "src": "Apocalipsis 4:2 · RV95",
+   "quote": "Al instante, estando yo en el Espíritu, vi un trono establecido en el cielo, y en el trono, uno sentado."
+  },
+  {
+   "q": "¿A qué piedras era semejante la apariencia del que estaba sentado?",
+   "ref": "Apocalipsis 4:3",
+   "ch": 4,
+   "o": [
+    "A una piedra de jaspe y de cornalina",
+    "A una piedra de jaspe y de esmeralda",
+    "A una piedra de zafiro y de cornalina",
+    "A una piedra de jaspe y de cristal"
+   ],
+   "c": "A una piedra de jaspe y de cornalina",
+   "src": "Apocalipsis 4:3 · RV95",
+   "quote": "La apariencia del que estaba sentado era semejante a una piedra de jaspe y de cornalina, y alrededor del trono había un arco iris semejante en su apariencia a la esmeralda."
+  },
+  {
+   "q": "¿A qué era semejante el arco iris alrededor del trono?",
+   "ref": "Apocalipsis 4:3",
+   "ch": 4,
+   "o": [
+    "A la esmeralda",
+    "Al jaspe",
+    "Al zafiro",
+    "Al cristal"
+   ],
+   "c": "A la esmeralda",
+   "src": "Apocalipsis 4:3 · RV95",
+   "quote": "La apariencia del que estaba sentado era semejante a una piedra de jaspe y de cornalina, y alrededor del trono había un arco iris semejante en su apariencia a la esmeralda."
+  },
+  {
+   "q": "¿Cuántos tronos había alrededor del trono?",
+   "ref": "Apocalipsis 4:4",
+   "ch": 4,
+   "o": [
+    "Veinticuatro tronos",
+    "Doce tronos",
+    "Siete tronos",
+    "Cuarenta y ocho tronos"
+   ],
+   "c": "Veinticuatro tronos",
+   "src": "Apocalipsis 4:4 · RV95",
+   "quote": "Alrededor del trono había veinticuatro tronos, y en los tronos vi sentados a veinticuatro ancianos vestidos de ropas blancas, con coronas de oro en sus cabezas."
+  },
+  {
+   "q": "¿Cómo estaban vestidos los veinticuatro ancianos y qué tenían en sus cabezas?",
+   "ref": "Apocalipsis 4:4",
+   "ch": 4,
+   "o": [
+    "Vestidos de ropas blancas, con coronas de oro en sus cabezas",
+    "Vestidos de vestiduras blancas, con coronas de oro en sus cabezas",
+    "Vestidos de ropas blancas, con diademas en sus cabezas",
+    "Vestidos de lino fino, con coronas de oro en sus cabezas"
+   ],
+   "c": "Vestidos de ropas blancas, con coronas de oro en sus cabezas",
+   "src": "Apocalipsis 4:4 · RV95",
+   "quote": "Alrededor del trono había veinticuatro tronos, y en los tronos vi sentados a veinticuatro ancianos vestidos de ropas blancas, con coronas de oro en sus cabezas."
+  },
+  {
+   "q": "¿Qué salían del trono?",
+   "ref": "Apocalipsis 4:5",
+   "ch": 4,
+   "o": [
+    "Relámpagos, truenos y voces",
+    "Truenos, relámpagos y voces",
+    "Relámpagos, voces y truenos",
+    "Relámpagos, truenos y un terremoto"
+   ],
+   "c": "Relámpagos, truenos y voces",
+   "src": "Apocalipsis 4:5 · RV95",
+   "quote": "Del trono salían relámpagos, truenos y voces. Delante del trono ardían siete lámparas de fuego, que son los siete espíritus de Dios."
+  },
+  {
+   "q": "¿Qué ardían delante del trono?",
+   "ref": "Apocalipsis 4:5",
+   "ch": 4,
+   "o": [
+    "Siete lámparas de fuego",
+    "Siete candelabros de oro",
+    "Siete antorchas de fuego",
+    "Siete lámparas de aceite"
+   ],
+   "c": "Siete lámparas de fuego",
+   "src": "Apocalipsis 4:5 · RV95",
+   "quote": "Del trono salían relámpagos, truenos y voces. Delante del trono ardían siete lámparas de fuego, que son los siete espíritus de Dios."
+  },
+  {
+   "q": "¿Qué son las siete lámparas de fuego?",
+   "ref": "Apocalipsis 4:5",
+   "ch": 4,
+   "o": [
+    "Los siete espíritus de Dios",
+    "Las siete iglesias",
+    "Los siete ángeles",
+    "Los ángeles de las siete iglesias"
+   ],
+   "c": "Los siete espíritus de Dios",
+   "src": "Apocalipsis 4:5 · RV95",
+   "quote": "Del trono salían relámpagos, truenos y voces. Delante del trono ardían siete lámparas de fuego, que son los siete espíritus de Dios."
+  },
+  {
+   "q": "¿Qué había también delante del trono?",
+   "ref": "Apocalipsis 4:6",
+   "ch": 4,
+   "o": [
+    "Como un mar de vidrio semejante al cristal",
+    "Como un mar de cristal mezclado con fuego",
+    "Un río de agua de vida",
+    "Como un mar de vidrio semejante al jaspe"
+   ],
+   "c": "Como un mar de vidrio semejante al cristal",
+   "src": "Apocalipsis 4:6 · RV95",
+   "quote": "También delante del trono había como un mar de vidrio semejante al cristal, y junto al trono y alrededor del trono había cuatro seres vivientes llenos de ojos por delante y por detrás."
+  },
+  {
+   "q": "¿Cuántos seres vivientes había alrededor del trono y de qué estaban llenos?",
+   "ref": "Apocalipsis 4:6",
+   "ch": 4,
+   "o": [
+    "Cuatro seres vivientes llenos de ojos por delante y por detrás",
+    "Cuatro seres vivientes llenos de ojos alrededor",
+    "Siete seres vivientes llenos de ojos por delante y por detrás",
+    "Cuatro querubines llenos de ojos por delante y por detrás"
+   ],
+   "c": "Cuatro seres vivientes llenos de ojos por delante y por detrás",
+   "src": "Apocalipsis 4:6 · RV95",
+   "quote": "También delante del trono había como un mar de vidrio semejante al cristal, y junto al trono y alrededor del trono había cuatro seres vivientes llenos de ojos por delante y por detrás."
+  },
+  {
+   "q": "¿A qué era semejante el primer ser viviente?",
+   "ref": "Apocalipsis 4:7",
+   "ch": 4,
+   "o": [
+    "A un león",
+    "A un becerro",
+    "A un águila",
+    "A un hombre"
+   ],
+   "c": "A un león",
+   "src": "Apocalipsis 4:7 · RV95",
+   "quote": "El primer ser viviente era semejante a un león; el segundo era semejante a un becerro; el tercero tenía rostro como de hombre; y el cuarto era semejante a un águila volando."
+  },
+  {
+   "q": "¿A qué era semejante el segundo ser viviente?",
+   "ref": "Apocalipsis 4:7",
+   "ch": 4,
+   "o": [
+    "A un becerro",
+    "A un león",
+    "A un buey",
+    "A un cordero"
+   ],
+   "c": "A un becerro",
+   "src": "Apocalipsis 4:7 · RV95",
+   "quote": "El primer ser viviente era semejante a un león; el segundo era semejante a un becerro; el tercero tenía rostro como de hombre; y el cuarto era semejante a un águila volando."
+  },
+  {
+   "q": "¿Cómo era el tercer ser viviente?",
+   "ref": "Apocalipsis 4:7",
+   "ch": 4,
+   "o": [
+    "Tenía rostro como de hombre",
+    "Era semejante a un hombre",
+    "Tenía rostro como de león",
+    "Tenía rostro como de águila"
+   ],
+   "c": "Tenía rostro como de hombre",
+   "src": "Apocalipsis 4:7 · RV95",
+   "quote": "El primer ser viviente era semejante a un león; el segundo era semejante a un becerro; el tercero tenía rostro como de hombre; y el cuarto era semejante a un águila volando."
+  },
+  {
+   "q": "¿A qué era semejante el cuarto ser viviente?",
+   "ref": "Apocalipsis 4:7",
+   "ch": 4,
+   "o": [
+    "A un águila volando",
+    "A un águila",
+    "A un león volando",
+    "A un becerro"
+   ],
+   "c": "A un águila volando",
+   "src": "Apocalipsis 4:7 · RV95",
+   "quote": "El primer ser viviente era semejante a un león; el segundo era semejante a un becerro; el tercero tenía rostro como de hombre; y el cuarto era semejante a un águila volando."
+  },
+  {
+   "q": "¿Cuántas alas tenía cada uno de los cuatro seres vivientes?",
+   "ref": "Apocalipsis 4:8",
+   "ch": 4,
+   "o": [
+    "Seis alas",
+    "Cuatro alas",
+    "Dos alas",
+    "Siete alas"
+   ],
+   "c": "Seis alas",
+   "src": "Apocalipsis 4:8 · RV95",
+   "quote": "Los cuatro seres vivientes tenían cada uno seis alas, y alrededor y por dentro estaban llenos de ojos, y día y noche, sin cesar, decían: ¡Santo, santo, santo es el Señor Dios Todopoderoso, el que era, el que es y el que ha de venir!"
+  },
+  {
+   "q": "¿Qué decían día y noche los cuatro seres vivientes?",
+   "ref": "Apocalipsis 4:8",
+   "ch": 4,
+   "o": [
+    "¡Santo, santo, santo es el Señor Dios Todopoderoso, el que era, el que es y el que ha de venir!",
+    "¡Santo, santo, santo es el Señor Dios Todopoderoso, el que es y que era y que ha de venir!",
+    "¡Santo, santo, santo, Jehová de los ejércitos; toda la tierra está llena de su gloria!",
+    "¡Santo, santo, santo es el Señor Dios, el que era, el que es y el que ha de venir!"
+   ],
+   "c": "¡Santo, santo, santo es el Señor Dios Todopoderoso, el que era, el que es y el que ha de venir!",
+   "src": "Apocalipsis 4:8 · RV95",
+   "quote": "Los cuatro seres vivientes tenían cada uno seis alas, y alrededor y por dentro estaban llenos de ojos, y día y noche, sin cesar, decían: ¡Santo, santo, santo es el Señor Dios Todopoderoso, el que era, el que es y el que ha de venir!",
+   "note": "Fíjate en el orden del v. 8: «el que era, el que es y el que ha de venir». En 1:4 y 1:8 el orden es «el que es y que era y que ha de venir»."
+  },
+  {
+   "q": "¿Qué dan los seres vivientes al que está sentado en el trono?",
+   "ref": "Apocalipsis 4:9",
+   "ch": 4,
+   "o": [
+    "Gloria y honra y acción de gracias",
+    "Gloria, honra y poder",
+    "Alabanza, honra y gloria",
+    "Gloria y honra y adoración"
+   ],
+   "c": "Gloria y honra y acción de gracias",
+   "src": "Apocalipsis 4:9 · RV95",
+   "quote": "Cada vez que aquellos seres vivientes dan gloria y honra y acción de gracias al que está sentado en el trono, al que vive por los siglos de los siglos,"
+  },
+  {
+   "q": "¿Qué echan los veinticuatro ancianos delante del trono?",
+   "ref": "Apocalipsis 4:10",
+   "ch": 4,
+   "o": [
+    "Sus coronas",
+    "Sus arpas",
+    "Sus copas de oro",
+    "Sus vestiduras"
+   ],
+   "c": "Sus coronas",
+   "src": "Apocalipsis 4:10 · RV95",
+   "quote": "los veinticuatro ancianos se postran delante del que está sentado en el trono y adoran al que vive por los siglos de los siglos, y echan sus coronas delante del trono, diciendo:"
+  },
+  {
+   "q": "¿Qué dicen los ancianos que el Señor es digno de recibir?",
+   "ref": "Apocalipsis 4:11",
+   "ch": 4,
+   "o": [
+    "La gloria, la honra y el poder",
+    "La gloria, la honra y la alabanza",
+    "El poder, las riquezas y la sabiduría",
+    "La honra, la gloria y el imperio"
+   ],
+   "c": "La gloria, la honra y el poder",
+   "src": "Apocalipsis 4:11 · RV95",
+   "quote": "Señor, digno eres de recibir la gloria, la honra y el poder, porque tú creaste todas las cosas, y por tu voluntad existen y fueron creadas."
+  },
+  {
+   "q": "¿Por qué es digno el Señor según los ancianos en el versículo 11?",
+   "ref": "Apocalipsis 4:11",
+   "ch": 4,
+   "o": [
+    "Porque tú creaste todas las cosas, y por tu voluntad existen y fueron creadas",
+    "Porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios",
+    "Porque tú creaste todas las cosas, y por tu palabra existen y fueron creadas",
+    "Porque tú creaste los cielos y la tierra, y por tu voluntad existen"
+   ],
+   "c": "Porque tú creaste todas las cosas, y por tu voluntad existen y fueron creadas",
+   "src": "Apocalipsis 4:11 · RV95",
+   "quote": "Señor, digno eres de recibir la gloria, la honra y el poder, porque tú creaste todas las cosas, y por tu voluntad existen y fueron creadas."
+  }
+ ]
+};</script>
+<script src="../assets/quiz.js?v=c0fba269"></script>
+</body>
+</html>

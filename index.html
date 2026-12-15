@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<title>Apocalipsis RV 1995 · Club Jabnia</title>
+<link rel="stylesheet" href="assets/quiz.css?v=c0fba269">
+<style>
+  .home { max-width: 640px; margin: 0 auto; padding: 0 20px 56px; }
+  .hero {
+    margin: 0 -20px 28px;
+    padding: calc(28px + env(safe-area-inset-top)) 20px 26px;
+    background: var(--primary);
+    color: #fff;
+  }
+  .hero-inner { max-width: 600px; margin: 0 auto; }
+  .club { font-weight: 800; font-size: 15px; letter-spacing: 0.04em; opacity: 0.85; }
+  .hero h1 { font-size: clamp(30px, 8vw, 40px); line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; margin: 6px 0 10px; }
+  .hero p { font-size: 16px; line-height: 1.45; color: #e0e3ff; max-width: 34ch; }
+  .overall { margin-top: 20px; display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 14px; }
+  .overall .meter { flex: 1; height: 12px; border-radius: 99px; background: rgba(255,255,255,0.25); overflow: hidden; }
+  .overall .meter i { display: block; height: 100%; width: 0; border-radius: 99px; background: #fff; transition: width 600ms var(--ease-out); }
+  .overall span { font-variant-numeric: tabular-nums; }
+
+  .section-title { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; margin: 34px 0 6px; }
+  .section-sub { color: var(--muted); font-size: 15px; margin-bottom: 16px; }
+  .list { display: flex; flex-direction: column; gap: 12px; }
+
+  .lesson {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 14px 14px 14px;
+    border: 2px solid var(--line);
+    border-bottom-width: 4px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--bg);
+    transition: transform 110ms var(--ease-out), background-color 150ms ease;
+  }
+  a.lesson:active { transform: translateY(2px); border-bottom-width: 2px; margin-bottom: 2px; }
+  @media (hover: hover) and (pointer: fine) { a.lesson:hover { background: var(--soft); } }
+  .lesson-badge {
+    width: 56px; height: 56px; flex: none;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    font-weight: 800; font-size: 17px; color: #fff;
+    font-variant-numeric: tabular-nums;
+    background: var(--primary);
+    box-shadow: inset 0 -4px 0 rgba(0,0,0,0.18);
+  }
+  .lesson.cs .lesson-badge { background: #b45309; }
+  .lesson.doc .lesson-badge { background: var(--ok); }
+  .lesson.done .lesson-badge { background: var(--ok); }
+  .lesson-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .lesson-title { font-weight: 800; font-size: 17px; }
+  .lesson-sub { color: var(--muted); font-size: 14px; line-height: 1.35; }
+  .lesson-best { display: flex; align-items: center; gap: 10px; margin-top: 6px; font-size: 13px; font-weight: 800; color: var(--ok-ink); font-variant-numeric: tabular-nums; }
+  .lesson-best[hidden] { display: none; }
+  .lesson-best .meter { flex: 1; max-width: 180px; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+  .lesson-best .meter i { display: block; height: 100%; border-radius: 99px; background: var(--ok); }
+  .chev { color: var(--line-2); }
+  .lesson.pending { border-style: dashed; border-bottom-width: 2px; color: var(--muted); }
+  .lesson.pending .lesson-badge { background: var(--soft); color: var(--muted); box-shadow: none; }
+  .note { margin-top: 12px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+  .foot { margin-top: 44px; text-align: center; color: var(--muted); font-weight: 800; font-size: 14px; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<main class="home">
+  <header class="hero"><div class="hero-inner">
+    <div class="club">Club Jabnia</div>
+    <h1>Apocalipsis RV 1995</h1>
+    <p>Practica para el examen de la Asociación: cada respuesta te muestra el versículo exacto.</p>
+    <div class="overall"><span class="meter"><i id="overall-fill"></i></span><span id="overall-text">0 de 11 tests</span></div>
+  </div></header>
+
+  <h2 class="section-title">Apocalipsis</h2>
+  <p class="section-sub">11 tests · 617 preguntas, dos capítulos por test</p>
+  <div class="list">
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 1-2.html" data-quiz="ap01-02"><span class="lesson-badge">1–2</span><span class="lesson-body"><span class="lesson-title">Capítulos 1 y 2</span><span class="lesson-sub">Reina-Valera 1995 · 71 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 3-4.html" data-quiz="ap03-04"><span class="lesson-badge">3–4</span><span class="lesson-body"><span class="lesson-title">Capítulos 3 y 4</span><span class="lesson-sub">Reina-Valera 1995 · 59 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 5-6.html" data-quiz="ap05-06"><span class="lesson-badge">5–6</span><span class="lesson-body"><span class="lesson-title">Capítulos 5 y 6</span><span class="lesson-sub">Reina-Valera 1995 · 54 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 7-8.html" data-quiz="ap07-08"><span class="lesson-badge">7–8</span><span class="lesson-body"><span class="lesson-title">Capítulos 7 y 8</span><span class="lesson-sub">Reina-Valera 1995 · 49 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 9-10.html" data-quiz="ap09-10"><span class="lesson-badge">9–10</span><span class="lesson-body"><span class="lesson-title">Capítulos 9 y 10</span><span class="lesson-sub">Reina-Valera 1995 · 51 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 11-12.html" data-quiz="ap11-12"><span class="lesson-badge">11–12</span><span class="lesson-body"><span class="lesson-title">Capítulos 11 y 12</span><span class="lesson-sub">Reina-Valera 1995 · 55 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 13-14.html" data-quiz="ap13-14"><span class="lesson-badge">13–14</span><span class="lesson-body"><span class="lesson-title">Capítulos 13 y 14</span><span class="lesson-sub">Reina-Valera 1995 · 59 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 15-16.html" data-quiz="ap15-16"><span class="lesson-badge">15–16</span><span class="lesson-body"><span class="lesson-title">Capítulos 15 y 16</span><span class="lesson-sub">Reina-Valera 1995 · 51 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 17-18.html" data-quiz="ap17-18"><span class="lesson-badge">17–18</span><span class="lesson-body"><span class="lesson-title">Capítulos 17 y 18</span><span class="lesson-sub">Reina-Valera 1995 · 51 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 19-20.html" data-quiz="ap19-20"><span class="lesson-badge">19–20</span><span class="lesson-body"><span class="lesson-title">Capítulos 19 y 20</span><span class="lesson-sub">Reina-Valera 1995 · 58 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<a class="lesson ap" href="Apocalipsis/Apocalipsis 21-22.html" data-quiz="ap21-22"><span class="lesson-badge">21–22</span><span class="lesson-body"><span class="lesson-title">Capítulos 21 y 22</span><span class="lesson-sub">Reina-Valera 1995 · 59 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+  </div>
+
+  <h2 class="section-title">El Conflicto de los Siglos</h2>
+  <p class="section-sub">Capítulos 24 al 43</p>
+  <div class="list">
+<a class="lesson cs" href="Conflicto/Conflicto 24-25.html" data-quiz="cs24-25"><span class="lesson-badge">24–25</span><span class="lesson-body"><span class="lesson-title">Capítulos 24 y 25</span><span class="lesson-sub">El templo de Dios / Jesucristo nuestro abogado · 67 preguntas</span><span class="lesson-best" hidden><span class="meter"><i></i></span><b></b></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<div class="lesson pending"><span class="lesson-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="lesson-body"><span class="lesson-title">Capítulos 26 al 43</span><span class="lesson-sub">Próximamente</span></span></div>
+  </div>
+
+  <h2 class="section-title">Para leer</h2>
+  <p class="section-sub">Los textos completos en PDF</p>
+  <div class="list">
+    <a class="lesson doc" href="Documentos/Apocalipsis RV1995 completo.pdf"><span class="lesson-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><span class="lesson-body"><span class="lesson-title">Apocalipsis completo</span><span class="lesson-sub">Reina-Valera 1995 · capítulos 1 al 22</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+    <a class="lesson doc" href="Documentos/El conflicto de los siglos caps 24-43.pdf"><span class="lesson-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><span class="lesson-body"><span class="lesson-title">El Conflicto de los Siglos</span><span class="lesson-sub">Capítulos 24 al 43 · egwwritings.org</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+  </div>
+  <p class="note">Tu mejor puntaje de cada test se guarda en este dispositivo.</p>
+
+  <p class="foot">Club Jabnia</p>
+</main>
+<script>
+(function () {
+  var done = 0, total = 0;
+  document.querySelectorAll('a.lesson[data-quiz]').forEach(function (a) {
+    var isAp = a.classList.contains('ap');
+    if (isAp) total++;
+    var best = null;
+    try { best = JSON.parse(localStorage.getItem('jabnia:' + a.dataset.quiz) || 'null'); } catch (e) {}
+    if (!best) return;
+    if (isAp) done++;
+    var box = a.querySelector('.lesson-best');
+    box.hidden = false;
+    box.querySelector('i').style.width = best.pct + '%';
+    box.querySelector('b').textContent = 'Mejor: ' + best.pct + '%';
+    if (best.pct >= 90) a.classList.add('done');
+  });
+  document.getElementById('overall-text').textContent = done + ' de ' + total + ' tests';
+  requestAnimationFrame(function () { document.getElementById('overall-fill').style.width = (total ? done / total * 100 : 0) + '%'; });
+})();
+</script>
+</body>
+</html>

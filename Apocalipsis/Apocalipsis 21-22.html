@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Apocalipsis Capítulos 21 y 22 · Club Jabnia</title>
+<link rel="stylesheet" href="../assets/quiz.css?v=c0fba269">
+</head>
+<body>
+<main class="quiz" id="quiz">
+  <header class="topbar">
+    <a class="icon-btn" href="../index.html" aria-label="Salir al menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div class="progress" id="progress" role="progressbar" aria-label="Progreso" aria-valuemin="0"><div class="progress-fill" id="progress-fill"></div></div>
+    <span class="streak" id="streak" title="Racha de respuestas correctas"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 3.5 5 6.2 5 11a5 5 0 0 1-10 0c0-2.2 1-3.9 2.3-5.2.2 1.7 1 2.9 2.2 3.4C11 8.6 11.3 5 12 2z"/></svg><span id="streak-n">0</span></span>
+    <span class="counter" id="counter"></span>
+  </header>
+  <section class="question-wrap" aria-live="polite">
+    <h1 class="question" id="question"></h1>
+    <span class="question-ref" id="question-ref"></span>
+  </section>
+  <div class="options" id="options" role="group" aria-label="Opciones de respuesta"></div>
+</main>
+
+<div class="sheet" id="sheet" role="status" aria-live="polite"><div class="sheet-inner">
+  <div class="sheet-head"><span class="badge" id="sheet-badge"></span><span class="sheet-title" id="sheet-title"></span></div>
+  <p class="sheet-answer" id="sheet-answer"></p>
+  <div class="source" id="sheet-source"></div>
+  <button class="btn ok" id="continue" type="button">Continuar</button>
+</div></div>
+
+<main class="results" id="results" hidden>
+  <div class="results-hero">
+    <h1 class="results-title" id="results-title" tabindex="-1">Apocalipsis Capítulos 21 y 22</h1>
+    <p class="results-msg" id="r-msg"></p>
+  </div>
+  <div class="stats">
+    <div class="stat s1"><div class="stat-label">Puntaje</div><div class="stat-value" id="r-score"></div></div>
+    <div class="stat s2"><div class="stat-label">Acierto</div><div class="stat-value" id="r-pct"></div></div>
+    <div class="stat s3"><div class="stat-label">Mejor racha</div><div class="stat-value" id="r-streak"></div></div>
+  </div>
+  <div class="chapters" id="r-chapters"></div>
+  <div class="actions">
+    <button class="btn" id="retry-missed" type="button">Repasar las falladas</button>
+    <button class="btn ghost" id="restart" type="button">Empezar de nuevo</button>
+    <a class="back-link" href="../index.html">Volver al menú</a>
+  </div>
+  <section class="review" id="review"></section>
+</main>
+<script>window.QUIZ = {
+ "id": "ap21-22",
+ "title": "Apocalipsis Capítulos 21 y 22",
+ "chapterLabel": "Capítulo",
+ "questions": [
+  {
+   "q": "¿Qué vio Juan en 21:1?",
+   "ref": "Apocalipsis 21:1",
+   "ch": 21,
+   "o": [
+    "Un cielo nuevo y una tierra nueva",
+    "La santa ciudad, la nueva Jerusalén",
+    "Un gran trono blanco",
+    "Un mar de vidrio mezclado con fuego"
+   ],
+   "c": "Un cielo nuevo y una tierra nueva",
+   "src": "Apocalipsis 21:1 · RV95",
+   "quote": "Entonces vi un cielo nuevo y una tierra nueva, porque el primer cielo y la primera tierra habían pasado y el mar ya no existía más."
+  },
+  {
+   "q": "¿Qué ya no existía más según 21:1?",
+   "ref": "Apocalipsis 21:1",
+   "ch": 21,
+   "o": [
+    "El mar",
+    "La noche",
+    "La muerte",
+    "El sol"
+   ],
+   "c": "El mar",
+   "src": "Apocalipsis 21:1 · RV95",
+   "quote": "Entonces vi un cielo nuevo y una tierra nueva, porque el primer cielo y la primera tierra habían pasado y el mar ya no existía más."
+  },
+  {
+   "q": "¿Cómo descendía del cielo la nueva Jerusalén en 21:2?",
+   "ref": "Apocalipsis 21:2",
+   "ch": 21,
+   "o": [
+    "Ataviada como una esposa hermoseada para su esposo",
+    "Vestida de lino fino, limpio y resplandeciente",
+    "Como una esposa ataviada para su marido",
+    "Resplandeciente como piedra de jaspe"
+   ],
+   "c": "Ataviada como una esposa hermoseada para su esposo",
+   "src": "Apocalipsis 21:2 · RV95",
+   "quote": "Y yo, Juan, vi la santa ciudad, la nueva Jerusalén, descender del cielo, de parte de Dios, ataviada como una esposa hermoseada para su esposo."
+  },
+  {
+   "q": "¿Qué dijo la gran voz del cielo en 21:3?",
+   "ref": "Apocalipsis 21:3",
+   "ch": 21,
+   "o": [
+    "El tabernáculo de Dios está ahora con los hombres",
+    "El reino de Dios ha llegado a los hombres",
+    "He aquí, yo hago nuevas todas las cosas",
+    "El templo de Dios fue abierto en el cielo"
+   ],
+   "c": "El tabernáculo de Dios está ahora con los hombres",
+   "src": "Apocalipsis 21:3 · RV95",
+   "quote": "Y oí una gran voz del cielo, que decía: El tabernáculo de Dios está ahora con los hombres. Él morará con ellos, ellos serán su pueblo y Dios mismo estará con ellos como su Dios."
+  },
+  {
+   "q": "¿Qué enjugará Dios según 21:4?",
+   "ref": "Apocalipsis 21:4",
+   "ch": 21,
+   "o": [
+    "Toda lágrima de los ojos de ellos",
+    "Todo llanto y todo dolor",
+    "Toda lágrima de su pueblo",
+    "Las lágrimas de los que sufren"
+   ],
+   "c": "Toda lágrima de los ojos de ellos",
+   "src": "Apocalipsis 21:4 · RV95",
+   "quote": "Enjugará Dios toda lágrima de los ojos de ellos; y ya no habrá más muerte, ni habrá más llanto ni clamor ni dolor, porque las primeras cosas ya pasaron."
+  },
+  {
+   "q": "¿Qué no habrá más según 21:4?",
+   "ref": "Apocalipsis 21:4",
+   "ch": 21,
+   "o": [
+    "Muerte, ni habrá más llanto ni clamor ni dolor",
+    "Muerte, ni habrá más hambre ni sed ni dolor",
+    "Noche, ni necesidad de lámpara",
+    "Maldición, ni llanto ni dolor"
+   ],
+   "c": "Muerte, ni habrá más llanto ni clamor ni dolor",
+   "src": "Apocalipsis 21:4 · RV95",
+   "quote": "Enjugará Dios toda lágrima de los ojos de ellos; y ya no habrá más muerte, ni habrá más llanto ni clamor ni dolor, porque las primeras cosas ya pasaron."
+  },
+  {
+   "q": "¿Qué dijo el que estaba sentado en el trono en 21:5?",
+   "ref": "Apocalipsis 21:5",
+   "ch": 21,
+   "o": [
+    "Yo hago nuevas todas las cosas",
+    "Hecho está",
+    "Yo soy el Alfa y la Omega",
+    "He aquí, vengo pronto"
+   ],
+   "c": "Yo hago nuevas todas las cosas",
+   "src": "Apocalipsis 21:5 · RV95",
+   "quote": "El que estaba sentado en el trono dijo: Yo hago nuevas todas las cosas. Me dijo: Escribe, porque estas palabras son fieles y verdaderas."
+  },
+  {
+   "q": "¿Cómo son las palabras que Juan debía escribir según 21:5?",
+   "ref": "Apocalipsis 21:5",
+   "ch": 21,
+   "o": [
+    "Fieles y verdaderas",
+    "Verdaderas y justas",
+    "Santas y verdaderas",
+    "Fieles y justas"
+   ],
+   "c": "Fieles y verdaderas",
+   "src": "Apocalipsis 21:5 · RV95",
+   "quote": "El que estaba sentado en el trono dijo: Yo hago nuevas todas las cosas. Me dijo: Escribe, porque estas palabras son fieles y verdaderas."
+  },
+  {
+   "q": "¿Qué le dará Dios gratuitamente al que tiene sed?",
+   "ref": "Apocalipsis 21:6",
+   "ch": 21,
+   "o": [
+    "De la fuente del agua de vida",
+    "Del río de agua de vida",
+    "Del maná escondido",
+    "Del fruto del árbol de la vida"
+   ],
+   "c": "De la fuente del agua de vida",
+   "src": "Apocalipsis 21:6 · RV95",
+   "quote": "Y me dijo: Hecho está. Yo soy el Alfa y la Omega, el principio y el fin. Al que tiene sed, le daré gratuitamente de la fuente del agua de vida."
+  },
+  {
+   "q": "¿Qué heredará el vencedor según 21:7?",
+   "ref": "Apocalipsis 21:7",
+   "ch": 21,
+   "o": [
+    "Todas las cosas",
+    "La tierra",
+    "La corona de vida",
+    "El reino de Dios"
+   ],
+   "c": "Todas las cosas",
+   "src": "Apocalipsis 21:7 · RV95",
+   "quote": "El vencedor heredará todas las cosas, y yo seré su Dios y él será mi hijo."
+  },
+  {
+   "q": "¿Qué promete Dios al vencedor en 21:7?",
+   "ref": "Apocalipsis 21:7",
+   "ch": 21,
+   "o": [
+    "Yo seré su Dios y él será mi hijo",
+    "Yo seré su Dios y él será mi pueblo",
+    "Le daré autoridad sobre las naciones",
+    "Yo seré su Padre y él será mi siervo"
+   ],
+   "c": "Yo seré su Dios y él será mi hijo",
+   "src": "Apocalipsis 21:7 · RV95",
+   "quote": "El vencedor heredará todas las cosas, y yo seré su Dios y él será mi hijo."
+  },
+  {
+   "q": "¿Quiénes encabezan la lista de los que tendrán su parte en el lago de fuego en 21:8?",
+   "ref": "Apocalipsis 21:8",
+   "ch": 21,
+   "o": [
+    "Los cobardes e incrédulos",
+    "Los perros y los hechiceros",
+    "Los idólatras y los mentirosos",
+    "Los homicidas y los fornicarios"
+   ],
+   "c": "Los cobardes e incrédulos",
+   "src": "Apocalipsis 21:8 · RV95",
+   "quote": "Pero los cobardes e incrédulos, los abominables y homicidas, los fornicarios y hechiceros, los idólatras y todos los mentirosos tendrán su parte en el lago que arde con fuego y azufre, que es la muerte segunda."
+  },
+  {
+   "q": "¿Qué es el lago que arde con fuego y azufre según 21:8?",
+   "ref": "Apocalipsis 21:8",
+   "ch": 21,
+   "o": [
+    "La muerte segunda",
+    "El abismo",
+    "La segunda resurrección",
+    "El juicio final"
+   ],
+   "c": "La muerte segunda",
+   "src": "Apocalipsis 21:8 · RV95",
+   "quote": "Pero los cobardes e incrédulos, los abominables y homicidas, los fornicarios y hechiceros, los idólatras y todos los mentirosos tendrán su parte en el lago que arde con fuego y azufre, que es la muerte segunda."
+  },
+  {
+   "q": "¿Quién le mostró a Juan la esposa del Cordero en 21:9?",
+   "ref": "Apocalipsis 21:9",
+   "ch": 21,
+   "o": [
+    "Uno de los siete ángeles que tenían las siete copas llenas de las siete plagas postreras",
+    "Uno de los siete ángeles que tenían las siete trompetas",
+    "Uno de los veinticuatro ancianos",
+    "El ángel que tenía la llave del abismo"
+   ],
+   "c": "Uno de los siete ángeles que tenían las siete copas llenas de las siete plagas postreras",
+   "src": "Apocalipsis 21:9 · RV95",
+   "quote": "Entonces vino a mí uno de los siete ángeles que tenían las siete copas llenas de las siete plagas postreras y habló conmigo, diciendo: Ven acá, te mostraré la desposada, la esposa del Cordero."
+  },
+  {
+   "q": "¿Qué le iba a mostrar el ángel a Juan en 21:9?",
+   "ref": "Apocalipsis 21:9",
+   "ch": 21,
+   "o": [
+    "La desposada, la esposa del Cordero",
+    "La sentencia contra la gran ramera",
+    "La santa ciudad y el árbol de la vida",
+    "Las cosas que deben suceder pronto"
+   ],
+   "c": "La desposada, la esposa del Cordero",
+   "src": "Apocalipsis 21:9 · RV95",
+   "quote": "Entonces vino a mí uno de los siete ángeles que tenían las siete copas llenas de las siete plagas postreras y habló conmigo, diciendo: Ven acá, te mostraré la desposada, la esposa del Cordero."
+  },
+  {
+   "q": "¿A dónde llevó el ángel a Juan en el Espíritu en 21:10?",
+   "ref": "Apocalipsis 21:10",
+   "ch": 21,
+   "o": [
+    "A un monte grande y alto",
+    "Al desierto",
+    "Al templo de Dios en el cielo",
+    "A la orilla del río de agua de vida"
+   ],
+   "c": "A un monte grande y alto",
+   "src": "Apocalipsis 21:10 · RV95",
+   "quote": "Me llevó en el Espíritu a un monte grande y alto y me mostró la gran ciudad, la santa Jerusalén, que descendía del cielo de parte de Dios."
+  },
+  {
+   "q": "¿Cómo era el fulgor de la ciudad según 21:11?",
+   "ref": "Apocalipsis 21:11",
+   "ch": 21,
+   "o": [
+    "Semejante al de una piedra preciosísima, como piedra de jaspe, diáfana como el cristal",
+    "Semejante al oro puro, como vidrio transparente",
+    "Como el sol cuando resplandece en su fuerza",
+    "Semejante a la piedra de cornalina y de zafiro"
+   ],
+   "c": "Semejante al de una piedra preciosísima, como piedra de jaspe, diáfana como el cristal",
+   "src": "Apocalipsis 21:11 · RV95",
+   "quote": "Tenía la gloria de Dios y su fulgor era semejante al de una piedra preciosísima, como piedra de jaspe, diáfana como el cristal."
+  },
+  {
+   "q": "¿Qué nombres estaban inscritos en las doce puertas?",
+   "ref": "Apocalipsis 21:12",
+   "ch": 21,
+   "o": [
+    "Los de las doce tribus de los hijos de Israel",
+    "Los de los doce apóstoles del Cordero",
+    "Los de los doce ángeles",
+    "Los de las doce iglesias"
+   ],
+   "c": "Los de las doce tribus de los hijos de Israel",
+   "src": "Apocalipsis 21:12 · RV95",
+   "quote": "Tenía un muro grande y alto, con doce puertas, y en las puertas doce ángeles, y nombres inscritos, que son los de las doce tribus de los hijos de Israel."
+  },
+  {
+   "q": "¿Cuántas puertas había hacia cada punto cardinal?",
+   "ref": "Apocalipsis 21:13",
+   "ch": 21,
+   "o": [
+    "Tres puertas",
+    "Cuatro puertas",
+    "Doce puertas",
+    "Dos puertas"
+   ],
+   "c": "Tres puertas",
+   "src": "Apocalipsis 21:13 · RV95",
+   "quote": "Tres puertas al oriente, tres puertas al norte, tres puertas al sur, tres puertas al occidente."
+  },
+  {
+   "q": "¿Qué había sobre los doce cimientos del muro?",
+   "ref": "Apocalipsis 21:14",
+   "ch": 21,
+   "o": [
+    "Los doce nombres de los doce apóstoles del Cordero",
+    "Los nombres de las doce tribus de Israel",
+    "Doce piedras con los nombres de los profetas",
+    "Los doce nombres de los ángeles"
+   ],
+   "c": "Los doce nombres de los doce apóstoles del Cordero",
+   "src": "Apocalipsis 21:14 · RV95",
+   "quote": "El muro de la ciudad tenía doce cimientos y sobre ellos los doce nombres de los doce apóstoles del Cordero."
+  },
+  {
+   "q": "¿Qué tenía el ángel para medir la ciudad?",
+   "ref": "Apocalipsis 21:15",
+   "ch": 21,
+   "o": [
+    "Una caña de medir, de oro",
+    "Una caña semejante a una vara",
+    "Un cordel de medir",
+    "Una vara de hierro"
+   ],
+   "c": "Una caña de medir, de oro",
+   "src": "Apocalipsis 21:15 · RV95",
+   "quote": "El que hablaba conmigo tenía una caña de medir, de oro, para medir la ciudad, sus puertas y su muro."
+  },
+  {
+   "q": "¿Qué figura tiene la ciudad según 21:16?",
+   "ref": "Apocalipsis 21:16",
+   "ch": 21,
+   "o": [
+    "Un cuadrado: su longitud es igual a su anchura",
+    "Un círculo perfecto",
+    "Un rectángulo más largo que ancho",
+    "Un triángulo con tres puertas por lado"
+   ],
+   "c": "Un cuadrado: su longitud es igual a su anchura",
+   "src": "Apocalipsis 21:16 · RV95",
+   "quote": "La ciudad se halla establecida como un cuadrado: su longitud es igual a su anchura. Con la caña midió la ciudad: doce mil estadios. La longitud, la altura y la anchura de ella son iguales."
+  },
+  {
+   "q": "¿Cuánto midió la ciudad con la caña?",
+   "ref": "Apocalipsis 21:16",
+   "ch": 21,
+   "o": [
+    "Doce mil estadios",
+    "Mil seiscientos estadios",
+    "Ciento cuarenta y cuatro mil estadios",
+    "Doce mil codos"
+   ],
+   "c": "Doce mil estadios",
+   "src": "Apocalipsis 21:16 · RV95",
+   "quote": "La ciudad se halla establecida como un cuadrado: su longitud es igual a su anchura. Con la caña midió la ciudad: doce mil estadios. La longitud, la altura y la anchura de ella son iguales."
+  },
+  {
+   "q": "¿Cuánto midió el muro de la ciudad?",
+   "ref": "Apocalipsis 21:17",
+   "ch": 21,
+   "o": [
+    "Ciento cuarenta y cuatro codos",
+    "Ciento cuarenta y cuatro estadios",
+    "Doce mil codos",
+    "Mil seiscientos codos"
+   ],
+   "c": "Ciento cuarenta y cuatro codos",
+   "src": "Apocalipsis 21:17 · RV95",
+   "quote": "Y midió su muro: ciento cuarenta y cuatro codos, según medida de hombre, la cual era la del ángel."
+  },
+  {
+   "q": "¿De qué era el material del muro?",
+   "ref": "Apocalipsis 21:18",
+   "ch": 21,
+   "o": [
+    "De jaspe",
+    "De oro puro",
+    "De zafiro",
+    "De perlas"
+   ],
+   "c": "De jaspe",
+   "src": "Apocalipsis 21:18 · RV95",
+   "quote": "El material de su muro era de jaspe, pero la ciudad era de oro puro, semejante al vidrio limpio."
+  },
+  {
+   "q": "¿De qué era la ciudad según 21:18?",
+   "ref": "Apocalipsis 21:18",
+   "ch": 21,
+   "o": [
+    "De oro puro, semejante al vidrio limpio",
+    "De jaspe, diáfana como el cristal",
+    "De oro puro, como vidrio transparente",
+    "De plata refinada"
+   ],
+   "c": "De oro puro, semejante al vidrio limpio",
+   "src": "Apocalipsis 21:18 · RV95",
+   "quote": "El material de su muro era de jaspe, pero la ciudad era de oro puro, semejante al vidrio limpio.",
+   "note": "21:18 describe la ciudad «semejante al vidrio limpio»; 21:21 describe la calle «como vidrio transparente»."
+  },
+  {
+   "q": "¿De qué era el primer cimiento del muro?",
+   "ref": "Apocalipsis 21:19",
+   "ch": 21,
+   "o": [
+    "De jaspe",
+    "De zafiro",
+    "De amatista",
+    "De esmeralda"
+   ],
+   "c": "De jaspe",
+   "src": "Apocalipsis 21:19 · RV95",
+   "quote": "Los cimientos del muro de la ciudad estaban adornados con toda clase de piedras preciosas. El primer cimiento era de jaspe, el segundo de zafiro, el tercero de ágata, el cuarto de esmeralda,"
+  },
+  {
+   "q": "¿De qué era el cuarto cimiento del muro?",
+   "ref": "Apocalipsis 21:19",
+   "ch": 21,
+   "o": [
+    "De esmeralda",
+    "De ágata",
+    "De zafiro",
+    "De ónice"
+   ],
+   "c": "De esmeralda",
+   "src": "Apocalipsis 21:19 · RV95",
+   "quote": "Los cimientos del muro de la ciudad estaban adornados con toda clase de piedras preciosas. El primer cimiento era de jaspe, el segundo de zafiro, el tercero de ágata, el cuarto de esmeralda,"
+  },
+  {
+   "q": "¿De qué era el duodécimo cimiento del muro?",
+   "ref": "Apocalipsis 21:20",
+   "ch": 21,
+   "o": [
+    "De amatista",
+    "De jacinto",
+    "De crisopraso",
+    "De topacio"
+   ],
+   "c": "De amatista",
+   "src": "Apocalipsis 21:20 · RV95",
+   "quote": "el quinto de ónice, el sexto de cornalina, el séptimo de crisólito, el octavo de berilo, el noveno de topacio, el décimo de crisopraso, el undécimo de jacinto y el duodécimo de amatista."
+  },
+  {
+   "q": "¿De qué eran las doce puertas?",
+   "ref": "Apocalipsis 21:21",
+   "ch": 21,
+   "o": [
+    "Doce perlas; cada una de las puertas era una perla",
+    "De oro puro, como vidrio transparente",
+    "De jaspe y de zafiro",
+    "Doce piedras preciosas diferentes"
+   ],
+   "c": "Doce perlas; cada una de las puertas era una perla",
+   "src": "Apocalipsis 21:21 · RV95",
+   "quote": "Las doce puertas eran doce perlas; cada una de las puertas era una perla. Y la calle de la ciudad era de oro puro, como vidrio transparente."
+  },
+  {
+   "q": "¿De qué era la calle de la ciudad?",
+   "ref": "Apocalipsis 21:21",
+   "ch": 21,
+   "o": [
+    "De oro puro, como vidrio transparente",
+    "De oro puro, semejante al vidrio limpio",
+    "De perlas y piedras preciosas",
+    "De jaspe, diáfana como el cristal"
+   ],
+   "c": "De oro puro, como vidrio transparente",
+   "src": "Apocalipsis 21:21 · RV95",
+   "quote": "Las doce puertas eran doce perlas; cada una de las puertas era una perla. Y la calle de la ciudad era de oro puro, como vidrio transparente."
+  },
+  {
+   "q": "¿Por qué Juan no vio templo en la ciudad?",
+   "ref": "Apocalipsis 21:22",
+   "ch": 21,
+   "o": [
+    "Porque el Señor Dios Todopoderoso es su templo, y el Cordero",
+    "Porque la gloria de Dios la ilumina",
+    "Porque el tabernáculo de Dios está con los hombres",
+    "Porque el templo estaba en el cielo"
+   ],
+   "c": "Porque el Señor Dios Todopoderoso es su templo, y el Cordero",
+   "src": "Apocalipsis 21:22 · RV95",
+   "quote": "En ella no vi templo, porque el Señor Dios Todopoderoso es su templo, y el Cordero."
+  },
+  {
+   "q": "¿Por qué la ciudad no tiene necesidad de sol ni de luna?",
+   "ref": "Apocalipsis 21:23",
+   "ch": 21,
+   "o": [
+    "Porque la gloria de Dios la ilumina y el Cordero es su lumbrera",
+    "Porque allí no habrá noche",
+    "Porque la gloria del Cordero la ilumina y Dios es su lumbrera",
+    "Porque el trono de Dios resplandece en ella"
+   ],
+   "c": "Porque la gloria de Dios la ilumina y el Cordero es su lumbrera",
+   "src": "Apocalipsis 21:23 · RV95",
+   "quote": "La ciudad no tiene necesidad de sol ni de luna que brillen en ella, porque la gloria de Dios la ilumina y el Cordero es su lumbrera."
+  },
+  {
+   "q": "¿Por qué las puertas de la ciudad nunca serán cerradas de día?",
+   "ref": "Apocalipsis 21:25",
+   "ch": 21,
+   "o": [
+    "Pues allí no habrá noche",
+    "Porque los reyes traerán su gloria a ella",
+    "Porque no habrá más enemigos",
+    "Porque las naciones andarán a la luz de ella"
+   ],
+   "c": "Pues allí no habrá noche",
+   "src": "Apocalipsis 21:25 · RV95",
+   "quote": "Sus puertas nunca serán cerradas de día, pues allí no habrá noche."
+  },
+  {
+   "q": "¿Quiénes entrarán en la ciudad según 21:27?",
+   "ref": "Apocalipsis 21:27",
+   "ch": 21,
+   "o": [
+    "Solamente los que están inscritos en el libro de la vida del Cordero",
+    "Los que lavan sus ropas en la sangre del Cordero",
+    "Los que guardan los mandamientos de Dios y la fe de Jesús",
+    "Las naciones que hayan sido salvas"
+   ],
+   "c": "Solamente los que están inscritos en el libro de la vida del Cordero",
+   "src": "Apocalipsis 21:27 · RV95",
+   "quote": "No entrará en ella ninguna cosa impura o que haga abominación y mentira, sino solamente los que están inscritos en el libro de la vida del Cordero."
+  },
+  {
+   "q": "¿Cómo era el río de agua de vida según 22:1?",
+   "ref": "Apocalipsis 22:1",
+   "ch": 22,
+   "o": [
+    "Limpio, de agua de vida, resplandeciente como cristal",
+    "Puro, como vidrio transparente",
+    "Limpio, que fluía del templo de Dios",
+    "Resplandeciente como el oro"
+   ],
+   "c": "Limpio, de agua de vida, resplandeciente como cristal",
+   "src": "Apocalipsis 22:1 · RV95",
+   "quote": "Después me mostró un río limpio, de agua de vida, resplandeciente como cristal, que fluía del trono de Dios y del Cordero."
+  },
+  {
+   "q": "¿De dónde fluía el río de agua de vida?",
+   "ref": "Apocalipsis 22:1",
+   "ch": 22,
+   "o": [
+    "Del trono de Dios y del Cordero",
+    "Del templo de Dios",
+    "Del monte de Sion",
+    "De debajo del altar"
+   ],
+   "c": "Del trono de Dios y del Cordero",
+   "src": "Apocalipsis 22:1 · RV95",
+   "quote": "Después me mostró un río limpio, de agua de vida, resplandeciente como cristal, que fluía del trono de Dios y del Cordero."
+  },
+  {
+   "q": "¿Dónde estaba el árbol de la vida según 22:2?",
+   "ref": "Apocalipsis 22:2",
+   "ch": 22,
+   "o": [
+    "En medio de la calle de la ciudad y a uno y otro lado del río",
+    "En medio del paraíso de Dios",
+    "Junto al trono de Dios",
+    "A la entrada de las doce puertas"
+   ],
+   "c": "En medio de la calle de la ciudad y a uno y otro lado del río",
+   "src": "Apocalipsis 22:2 · RV95",
+   "quote": "En medio de la calle de la ciudad y a uno y otro lado del río estaba el árbol de la vida, que produce doce frutos, dando cada mes su fruto; y las hojas del árbol eran para la sanidad de las naciones."
+  },
+  {
+   "q": "¿Cuántos frutos produce el árbol de la vida y con qué frecuencia?",
+   "ref": "Apocalipsis 22:2",
+   "ch": 22,
+   "o": [
+    "Doce frutos, dando cada mes su fruto",
+    "Doce frutos, dando cada año su fruto",
+    "Siete frutos, dando cada sábado su fruto",
+    "Doce frutos, uno por cada tribu"
+   ],
+   "c": "Doce frutos, dando cada mes su fruto",
+   "src": "Apocalipsis 22:2 · RV95",
+   "quote": "En medio de la calle de la ciudad y a uno y otro lado del río estaba el árbol de la vida, que produce doce frutos, dando cada mes su fruto; y las hojas del árbol eran para la sanidad de las naciones."
+  },
+  {
+   "q": "¿Para qué eran las hojas del árbol de la vida?",
+   "ref": "Apocalipsis 22:2",
+   "ch": 22,
+   "o": [
+    "Para la sanidad de las naciones",
+    "Para alimento de los santos",
+    "Para la gloria de las naciones",
+    "Para la sanidad de los redimidos"
+   ],
+   "c": "Para la sanidad de las naciones",
+   "src": "Apocalipsis 22:2 · RV95",
+   "quote": "En medio de la calle de la ciudad y a uno y otro lado del río estaba el árbol de la vida, que produce doce frutos, dando cada mes su fruto; y las hojas del árbol eran para la sanidad de las naciones."
+  },
+  {
+   "q": "¿Qué no habrá más según 22:3?",
+   "ref": "Apocalipsis 22:3",
+   "ch": 22,
+   "o": [
+    "Maldición",
+    "Mar",
+    "Templo",
+    "Pecado"
+   ],
+   "c": "Maldición",
+   "src": "Apocalipsis 22:3 · RV95",
+   "quote": "Y no habrá más maldición. El trono de Dios y del Cordero estará en ella, sus siervos lo servirán,"
+  },
+  {
+   "q": "¿Qué estará en las frentes de los siervos de Dios según 22:4?",
+   "ref": "Apocalipsis 22:4",
+   "ch": 22,
+   "o": [
+    "Su nombre",
+    "Su sello",
+    "Una corona",
+    "El nombre de la ciudad"
+   ],
+   "c": "Su nombre",
+   "src": "Apocalipsis 22:4 · RV95",
+   "quote": "verán su rostro y su nombre estará en sus frentes."
+  },
+  {
+   "q": "¿Qué verán los siervos de Dios según 22:4?",
+   "ref": "Apocalipsis 22:4",
+   "ch": 22,
+   "o": [
+    "Su rostro",
+    "Su gloria",
+    "Su trono",
+    "Su templo"
+   ],
+   "c": "Su rostro",
+   "src": "Apocalipsis 22:4 · RV95",
+   "quote": "verán su rostro y su nombre estará en sus frentes."
+  },
+  {
+   "q": "¿Por qué no tendrán necesidad de luz de lámpara ni de luz del sol?",
+   "ref": "Apocalipsis 22:5",
+   "ch": 22,
+   "o": [
+    "Porque Dios el Señor los iluminará",
+    "Porque el Cordero es su lumbrera",
+    "Porque allí no habrá más noche",
+    "Porque la gloria de Dios llena la ciudad"
+   ],
+   "c": "Porque Dios el Señor los iluminará",
+   "src": "Apocalipsis 22:5 · RV95",
+   "quote": "Allí no habrá más noche; y no tienen necesidad de luz de lámpara ni de luz del sol, porque Dios el Señor los iluminará y reinarán por los siglos de los siglos."
+  },
+  {
+   "q": "¿Quién es bienaventurado según 22:7?",
+   "ref": "Apocalipsis 22:7",
+   "ch": 22,
+   "o": [
+    "El que guarda las palabras de la profecía de este libro",
+    "El que lee y los que oyen las palabras de esta profecía",
+    "El que vela y guarda sus ropas",
+    "El que tiene parte en la primera resurrección"
+   ],
+   "c": "El que guarda las palabras de la profecía de este libro",
+   "src": "Apocalipsis 22:7 · RV95",
+   "quote": "¡Vengo pronto! Bienaventurado el que guarda las palabras de la profecía de este libro."
+  },
+  {
+   "q": "¿Qué le dijo el ángel a Juan cuando se postró a sus pies en 22:9?",
+   "ref": "Apocalipsis 22:9",
+   "ch": 22,
+   "o": [
+    "¡Mira, no lo hagas!, pues yo soy consiervo tuyo, de tus hermanos los profetas y de los que guardan las palabras de este libro. ¡Adora a Dios!",
+    "¡Mira, no lo hagas! Yo soy consiervo tuyo y de tus hermanos que mantienen el testimonio de Jesús. ¡Adora a Dios!",
+    "¡Levántate, que yo también soy hombre!",
+    "¡No temas! Yo soy el primero y el último"
+   ],
+   "c": "¡Mira, no lo hagas!, pues yo soy consiervo tuyo, de tus hermanos los profetas y de los que guardan las palabras de este libro. ¡Adora a Dios!",
+   "src": "Apocalipsis 22:9 · RV95",
+   "quote": "Pero él me dijo: ¡Mira, no lo hagas!, pues yo soy consiervo tuyo, de tus hermanos los profetas y de los que guardan las palabras de este libro. ¡Adora a Dios!",
+   "note": "Compara con 19:10: allí el ángel habla de «tus hermanos que mantienen el testimonio de Jesús»."
+  },
+  {
+   "q": "¿Por qué no debía Juan sellar las palabras de la profecía de este libro?",
+   "ref": "Apocalipsis 22:10",
+   "ch": 22,
+   "o": [
+    "Porque el tiempo está cerca",
+    "Porque vengo pronto",
+    "Porque son fieles y verdaderas",
+    "Porque la hora de su juicio ha llegado"
+   ],
+   "c": "Porque el tiempo está cerca",
+   "src": "Apocalipsis 22:10 · RV95",
+   "quote": "Y me dijo: No selles las palabras de la profecía de este libro, porque el tiempo está cerca."
+  },
+  {
+   "q": "Según 22:11, ¿qué debe hacer el que es santo?",
+   "ref": "Apocalipsis 22:11",
+   "ch": 22,
+   "o": [
+    "Santifíquese más todavía",
+    "Practique la justicia todavía",
+    "Sea santo todavía",
+    "Guarde sus ropas"
+   ],
+   "c": "Santifíquese más todavía",
+   "src": "Apocalipsis 22:11 · RV95",
+   "quote": "El que es injusto, sea injusto todavía; el que es impuro, sea impuro todavía; el que es justo, practique la justicia todavía, y el que es santo, santifíquese más todavía."
+  },
+  {
+   "q": "¿Qué trae Jesús consigo cuando viene según 22:12?",
+   "ref": "Apocalipsis 22:12",
+   "ch": 22,
+   "o": [
+    "Mi galardón conmigo, para recompensar a cada uno según sea su obra",
+    "Mi galardón conmigo, para recompensar a cada uno según su fe",
+    "La corona de vida para los fieles",
+    "Mi galardón conmigo, para dar a cada uno según sus obras"
+   ],
+   "c": "Mi galardón conmigo, para recompensar a cada uno según sea su obra",
+   "src": "Apocalipsis 22:12 · RV95",
+   "quote": "¡Vengo pronto!, y mi galardón conmigo, para recompensar a cada uno según sea su obra."
+  },
+  {
+   "q": "¿Cómo se presenta Jesús en 22:13?",
+   "ref": "Apocalipsis 22:13",
+   "ch": 22,
+   "o": [
+    "El Alfa y la Omega, el principio y el fin, el primero y el último",
+    "El Alfa y la Omega, el principio y el fin",
+    "El primero y el último, el que vive",
+    "El que es y que era y que ha de venir"
+   ],
+   "c": "El Alfa y la Omega, el principio y el fin, el primero y el último",
+   "src": "Apocalipsis 22:13 · RV95",
+   "quote": "Yo soy el Alfa y la Omega, el principio y el fin, el primero y el último."
+  },
+  {
+   "q": "¿Quiénes son bienaventurados según 22:14?",
+   "ref": "Apocalipsis 22:14",
+   "ch": 22,
+   "o": [
+    "Los que lavan sus ropas",
+    "Los que guardan sus mandamientos",
+    "Los que mueren en el Señor",
+    "Los que son llamados a la cena de las bodas"
+   ],
+   "c": "Los que lavan sus ropas",
+   "src": "Apocalipsis 22:14 · RV95",
+   "quote": "Bienaventurados los que lavan sus ropas para tener derecho al árbol de la vida y para entrar por las puertas en la ciudad.",
+   "note": "En la RV95 dice «los que lavan sus ropas»; algunas versiones antiguas dicen «los que guardan sus mandamientos»."
+  },
+  {
+   "q": "¿Para qué lavan sus ropas los bienaventurados de 22:14?",
+   "ref": "Apocalipsis 22:14",
+   "ch": 22,
+   "o": [
+    "Para tener derecho al árbol de la vida y para entrar por las puertas en la ciudad",
+    "Para estar delante del trono de Dios",
+    "Para comer del árbol de la vida que está en el paraíso de Dios",
+    "Para que sean blancas en la sangre del Cordero"
+   ],
+   "c": "Para tener derecho al árbol de la vida y para entrar por las puertas en la ciudad",
+   "src": "Apocalipsis 22:14 · RV95",
+   "quote": "Bienaventurados los que lavan sus ropas para tener derecho al árbol de la vida y para entrar por las puertas en la ciudad."
+  },
+  {
+   "q": "¿Quiénes estarán afuera, según el inicio de 22:15?",
+   "ref": "Apocalipsis 22:15",
+   "ch": 22,
+   "o": [
+    "Los perros",
+    "Los cobardes",
+    "Los incrédulos",
+    "Los abominables"
+   ],
+   "c": "Los perros",
+   "src": "Apocalipsis 22:15 · RV95",
+   "quote": "Pero los perros estarán afuera, y los hechiceros, los fornicarios, los homicidas, los idólatras y todo aquel que ama y practica la mentira."
+  },
+  {
+   "q": "¿Cómo se presenta Jesús en 22:16?",
+   "ref": "Apocalipsis 22:16",
+   "ch": 22,
+   "o": [
+    "La raíz y el linaje de David, la estrella resplandeciente de la mañana",
+    "El León de la tribu de Judá, la raíz de David",
+    "La raíz y el linaje de David, el sol de justicia",
+    "El testigo fiel, la estrella de la mañana"
+   ],
+   "c": "La raíz y el linaje de David, la estrella resplandeciente de la mañana",
+   "src": "Apocalipsis 22:16 · RV95",
+   "quote": "Yo, Jesús, he enviado mi ángel para daros testimonio de estas cosas en las iglesias. Yo soy la raíz y el linaje de David, la estrella resplandeciente de la mañana."
+  },
+  {
+   "q": "¿Quiénes dicen «¡Ven!» en 22:17?",
+   "ref": "Apocalipsis 22:17",
+   "ch": 22,
+   "o": [
+    "El Espíritu y la Esposa",
+    "Los ángeles y los ancianos",
+    "El Espíritu y los profetas",
+    "La Esposa y los santos"
+   ],
+   "c": "El Espíritu y la Esposa",
+   "src": "Apocalipsis 22:17 · RV95",
+   "quote": "El Espíritu y la Esposa dicen: ¡Ven! El que oye, diga: ¡Ven! Y el que tiene sed, venga. El que quiera, tome gratuitamente del agua de la vida."
+  },
+  {
+   "q": "¿Qué traerá Dios sobre el que añade a las palabras de la profecía de este libro?",
+   "ref": "Apocalipsis 22:18",
+   "ch": 22,
+   "o": [
+    "Las plagas que están escritas en este libro",
+    "La muerte segunda",
+    "Las siete plagas postreras",
+    "La maldición de este libro"
+   ],
+   "c": "Las plagas que están escritas en este libro",
+   "src": "Apocalipsis 22:18 · RV95",
+   "quote": "Yo advierto a todo aquel que oye las palabras de la profecía de este libro: Si alguno añade a estas cosas, Dios traerá sobre él las plagas que están escritas en este libro."
+  },
+  {
+   "q": "¿Qué quitará Dios al que quite de las palabras del libro de esta profecía?",
+   "ref": "Apocalipsis 22:19",
+   "ch": 22,
+   "o": [
+    "Su parte del libro de la vida y de la santa ciudad",
+    "Su nombre del libro de la vida",
+    "Su parte del árbol de la vida y de la santa ciudad",
+    "Su corona y su galardón"
+   ],
+   "c": "Su parte del libro de la vida y de la santa ciudad",
+   "src": "Apocalipsis 22:19 · RV95",
+   "quote": "Y si alguno quita de las palabras del libro de esta profecía, Dios quitará su parte del libro de la vida y de la santa ciudad y de las cosas que están escritas en este libro."
+  },
+  {
+   "q": "¿Qué dice el que da testimonio de estas cosas en 22:20?",
+   "ref": "Apocalipsis 22:20",
+   "ch": 22,
+   "o": [
+    "Ciertamente vengo en breve",
+    "¡Vengo pronto!",
+    "He aquí, vengo como ladrón",
+    "Ciertamente vengo pronto"
+   ],
+   "c": "Ciertamente vengo en breve",
+   "src": "Apocalipsis 22:20 · RV95",
+   "quote": "El que da testimonio de estas cosas dice: Ciertamente vengo en breve. ¡Amén! ¡Ven, Señor Jesús!"
+  },
+  {
+   "q": "¿Con qué palabras termina el libro de Apocalipsis?",
+   "ref": "Apocalipsis 22:21",
+   "ch": 22,
+   "o": [
+    "La gracia de nuestro Señor Jesucristo sea con todos vosotros. Amén",
+    "La gracia del Señor Jesucristo sea con todos los santos. Amén",
+    "¡Amén! ¡Ven, Señor Jesús!",
+    "La paz de Dios sea con todos vosotros. Amén"
+   ],
+   "c": "La gracia de nuestro Señor Jesucristo sea con todos vosotros. Amén",
+   "src": "Apocalipsis 22:21 · RV95",
+   "quote": "La gracia de nuestro Señor Jesucristo sea con todos vosotros. Amén."
+  }
+ ]
+};</script>
+<script src="../assets/quiz.js?v=c0fba269"></script>
+</body>
+</html>

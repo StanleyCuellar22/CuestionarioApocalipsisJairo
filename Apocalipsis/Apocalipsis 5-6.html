@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Apocalipsis Capítulos 5 y 6 · Club Jabnia</title>
+<link rel="stylesheet" href="../assets/quiz.css?v=c0fba269">
+</head>
+<body>
+<main class="quiz" id="quiz">
+  <header class="topbar">
+    <a class="icon-btn" href="../index.html" aria-label="Salir al menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div class="progress" id="progress" role="progressbar" aria-label="Progreso" aria-valuemin="0"><div class="progress-fill" id="progress-fill"></div></div>
+    <span class="streak" id="streak" title="Racha de respuestas correctas"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 3.5 5 6.2 5 11a5 5 0 0 1-10 0c0-2.2 1-3.9 2.3-5.2.2 1.7 1 2.9 2.2 3.4C11 8.6 11.3 5 12 2z"/></svg><span id="streak-n">0</span></span>
+    <span class="counter" id="counter"></span>
+  </header>
+  <section class="question-wrap" aria-live="polite">
+    <h1 class="question" id="question"></h1>
+    <span class="question-ref" id="question-ref"></span>
+  </section>
+  <div class="options" id="options" role="group" aria-label="Opciones de respuesta"></div>
+</main>
+
+<div class="sheet" id="sheet" role="status" aria-live="polite"><div class="sheet-inner">
+  <div class="sheet-head"><span class="badge" id="sheet-badge"></span><span class="sheet-title" id="sheet-title"></span></div>
+  <p class="sheet-answer" id="sheet-answer"></p>
+  <div class="source" id="sheet-source"></div>
+  <button class="btn ok" id="continue" type="button">Continuar</button>
+</div></div>
+
+<main class="results" id="results" hidden>
+  <div class="results-hero">
+    <h1 class="results-title" id="results-title" tabindex="-1">Apocalipsis Capítulos 5 y 6</h1>
+    <p class="results-msg" id="r-msg"></p>
+  </div>
+  <div class="stats">
+    <div class="stat s1"><div class="stat-label">Puntaje</div><div class="stat-value" id="r-score"></div></div>
+    <div class="stat s2"><div class="stat-label">Acierto</div><div class="stat-value" id="r-pct"></div></div>
+    <div class="stat s3"><div class="stat-label">Mejor racha</div><div class="stat-value" id="r-streak"></div></div>
+  </div>
+  <div class="chapters" id="r-chapters"></div>
+  <div class="actions">
+    <button class="btn" id="retry-missed" type="button">Repasar las falladas</button>
+    <button class="btn ghost" id="restart" type="button">Empezar de nuevo</button>
+    <a class="back-link" href="../index.html">Volver al menú</a>
+  </div>
+  <section class="review" id="review"></section>
+</main>
+<script>window.QUIZ = {
+ "id": "ap05-06",
+ "title": "Apocalipsis Capítulos 5 y 6",
+ "chapterLabel": "Capítulo",
+ "questions": [
+  {
+   "q": "¿Qué vio Juan en la mano derecha del que estaba sentado en el trono?",
+   "ref": "Apocalipsis 5:1",
+   "ch": 5,
+   "o": [
+    "Un libro escrito por dentro y por fuera, sellado con siete sellos",
+    "Un libro escrito por dentro y por fuera, sellado con doce sellos",
+    "Un rollo escrito por delante y por detrás, sellado con siete sellos",
+    "Un librito abierto, sellado con siete sellos"
+   ],
+   "c": "Un libro escrito por dentro y por fuera, sellado con siete sellos",
+   "src": "Apocalipsis 5:1 · RV95",
+   "quote": "Vi en la mano derecha del que estaba sentado en el trono un libro escrito por dentro y por fuera, sellado con siete sellos."
+  },
+  {
+   "q": "¿Qué pregonaba a gran voz el ángel poderoso?",
+   "ref": "Apocalipsis 5:2",
+   "ch": 5,
+   "o": [
+    "¿Quién es digno de abrir el libro y desatar sus sellos?",
+    "¿Quién es digno de tomar el libro y abrir sus sellos?",
+    "¿Quién podrá abrir el libro y desatar sus sellos?",
+    "¿Quién es digno de abrir el libro y mirarlo?"
+   ],
+   "c": "¿Quién es digno de abrir el libro y desatar sus sellos?",
+   "src": "Apocalipsis 5:2 · RV95",
+   "quote": "Y vi un ángel poderoso que pregonaba a gran voz: ¿Quién es digno de abrir el libro y desatar sus sellos?"
+  },
+  {
+   "q": "¿Dónde no había ninguno que pudiera abrir el libro?",
+   "ref": "Apocalipsis 5:3",
+   "ch": 5,
+   "o": [
+    "Ni en el cielo ni en la tierra ni debajo de la tierra",
+    "Ni en el cielo ni en la tierra ni en el mar",
+    "Ni en el cielo ni en la tierra",
+    "Ni en el cielo ni debajo del cielo ni en la tierra"
+   ],
+   "c": "Ni en el cielo ni en la tierra ni debajo de la tierra",
+   "src": "Apocalipsis 5:3 · RV95",
+   "quote": "Pero ninguno, ni en el cielo ni en la tierra ni debajo de la tierra, podía abrir el libro, ni siquiera mirarlo."
+  },
+  {
+   "q": "¿Por qué lloraba mucho Juan?",
+   "ref": "Apocalipsis 5:4",
+   "ch": 5,
+   "o": [
+    "Porque no se hallaba a nadie que fuera digno de abrir el libro, ni siquiera de mirarlo",
+    "Porque no se hallaba a nadie que pudiera abrir el libro, ni siquiera tocarlo",
+    "Porque el libro estaba sellado con siete sellos",
+    "Porque no se hallaba a nadie que fuera digno de leer el libro"
+   ],
+   "c": "Porque no se hallaba a nadie que fuera digno de abrir el libro, ni siquiera de mirarlo",
+   "src": "Apocalipsis 5:4 · RV95",
+   "quote": "Y lloraba yo mucho, porque no se hallaba a nadie que fuera digno de abrir el libro, ni siquiera de mirarlo."
+  },
+  {
+   "q": "¿Quién le dijo a Juan «No llores»?",
+   "ref": "Apocalipsis 5:5",
+   "ch": 5,
+   "o": [
+    "Uno de los ancianos",
+    "Un ángel poderoso",
+    "Uno de los cuatro seres vivientes",
+    "El que estaba sentado en el trono"
+   ],
+   "c": "Uno de los ancianos",
+   "src": "Apocalipsis 5:5 · RV95",
+   "quote": "Entonces uno de los ancianos me dijo: No llores, porque el León de la tribu de Judá, la raíz de David, ha vencido para abrir el libro y desatar sus siete sellos."
+  },
+  {
+   "q": "¿Quién ha vencido para abrir el libro, según el anciano?",
+   "ref": "Apocalipsis 5:5",
+   "ch": 5,
+   "o": [
+    "El León de la tribu de Judá, la raíz de David",
+    "El León de la tribu de Judá, el hijo de David",
+    "El Cordero de la tribu de Judá, la raíz de David",
+    "La raíz de Isaí, el León de Judá"
+   ],
+   "c": "El León de la tribu de Judá, la raíz de David",
+   "src": "Apocalipsis 5:5 · RV95",
+   "quote": "Entonces uno de los ancianos me dijo: No llores, porque el León de la tribu de Judá, la raíz de David, ha vencido para abrir el libro y desatar sus siete sellos."
+  },
+  {
+   "q": "¿Cómo estaba el Cordero que vio Juan en medio del trono?",
+   "ref": "Apocalipsis 5:6",
+   "ch": 5,
+   "o": [
+    "En pie un Cordero como inmolado",
+    "Sentado un Cordero como inmolado",
+    "En pie un Cordero sin mancha",
+    "En pie un Cordero que fue muerto"
+   ],
+   "c": "En pie un Cordero como inmolado",
+   "src": "Apocalipsis 5:6 · RV95",
+   "quote": "Miré, y vi que en medio del trono y de los cuatro seres vivientes y en medio de los ancianos estaba en pie un Cordero como inmolado, que tenía siete cuernos y siete ojos, los cuales son los siete espíritus de Dios enviados por toda la tierra."
+  },
+  {
+   "q": "¿Cuántos cuernos y ojos tenía el Cordero?",
+   "ref": "Apocalipsis 5:6",
+   "ch": 5,
+   "o": [
+    "Siete cuernos y siete ojos",
+    "Diez cuernos y siete ojos",
+    "Siete cuernos y diez ojos",
+    "Dos cuernos y siete ojos"
+   ],
+   "c": "Siete cuernos y siete ojos",
+   "src": "Apocalipsis 5:6 · RV95",
+   "quote": "Miré, y vi que en medio del trono y de los cuatro seres vivientes y en medio de los ancianos estaba en pie un Cordero como inmolado, que tenía siete cuernos y siete ojos, los cuales son los siete espíritus de Dios enviados por toda la tierra."
+  },
+  {
+   "q": "¿Qué son los siete ojos del Cordero?",
+   "ref": "Apocalipsis 5:6",
+   "ch": 5,
+   "o": [
+    "Los siete espíritus de Dios enviados por toda la tierra",
+    "Los siete espíritus que están delante del trono",
+    "Las siete iglesias que están en Asia",
+    "Los siete ángeles que están delante de Dios"
+   ],
+   "c": "Los siete espíritus de Dios enviados por toda la tierra",
+   "src": "Apocalipsis 5:6 · RV95",
+   "quote": "Miré, y vi que en medio del trono y de los cuatro seres vivientes y en medio de los ancianos estaba en pie un Cordero como inmolado, que tenía siete cuernos y siete ojos, los cuales son los siete espíritus de Dios enviados por toda la tierra."
+  },
+  {
+   "q": "¿De dónde tomó el libro el Cordero?",
+   "ref": "Apocalipsis 5:7",
+   "ch": 5,
+   "o": [
+    "De la mano derecha del que estaba sentado en el trono",
+    "De la mano del ángel poderoso",
+    "De la mano izquierda del que estaba sentado en el trono",
+    "De en medio del trono"
+   ],
+   "c": "De la mano derecha del que estaba sentado en el trono",
+   "src": "Apocalipsis 5:7 · RV95",
+   "quote": "Él vino y tomó el libro de la mano derecha del que estaba sentado en el trono."
+  },
+  {
+   "q": "¿Qué tenían todos los seres vivientes y ancianos cuando se postraron delante del Cordero?",
+   "ref": "Apocalipsis 5:8",
+   "ch": 5,
+   "o": [
+    "Arpas y copas de oro llenas de incienso",
+    "Arpas y copas de oro llenas de perfume",
+    "Trompetas y copas de oro llenas de incienso",
+    "Arpas e incensarios de oro"
+   ],
+   "c": "Arpas y copas de oro llenas de incienso",
+   "src": "Apocalipsis 5:8 · RV95",
+   "quote": "Cuando hubo tomado el libro, los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero. Todos tenían arpas y copas de oro llenas de incienso, que son las oraciones de los santos."
+  },
+  {
+   "q": "¿Qué es el incienso de las copas de oro?",
+   "ref": "Apocalipsis 5:8",
+   "ch": 5,
+   "o": [
+    "Las oraciones de los santos",
+    "Las alabanzas de los santos",
+    "Las obras de los santos",
+    "Las lágrimas de los santos"
+   ],
+   "c": "Las oraciones de los santos",
+   "src": "Apocalipsis 5:8 · RV95",
+   "quote": "Cuando hubo tomado el libro, los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero. Todos tenían arpas y copas de oro llenas de incienso, que son las oraciones de los santos."
+  },
+  {
+   "q": "¿Qué cantaban los seres vivientes y los ancianos?",
+   "ref": "Apocalipsis 5:9",
+   "ch": 5,
+   "o": [
+    "Un cántico nuevo",
+    "El cántico de Moisés",
+    "El cántico del Cordero",
+    "Un himno de alabanza"
+   ],
+   "c": "Un cántico nuevo",
+   "src": "Apocalipsis 5:9 · RV95",
+   "quote": "Y cantaban un cántico nuevo, diciendo: Digno eres de tomar el libro y de abrir sus sellos, porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios, de todo linaje, lengua, pueblo y nación;"
+  },
+  {
+   "q": "¿Por qué es digno el Cordero de tomar el libro, según el cántico nuevo?",
+   "ref": "Apocalipsis 5:9",
+   "ch": 5,
+   "o": [
+    "Porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios",
+    "Porque tú creaste todas las cosas, y por tu voluntad existen",
+    "Porque tú has vencido, y con tu sangre nos has lavado",
+    "Porque tú fuiste inmolado, y con tu sangre nos has comprado para Dios"
+   ],
+   "c": "Porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios",
+   "src": "Apocalipsis 5:9 · RV95",
+   "quote": "Y cantaban un cántico nuevo, diciendo: Digno eres de tomar el libro y de abrir sus sellos, porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios, de todo linaje, lengua, pueblo y nación;"
+  },
+  {
+   "q": "¿De dónde ha redimido el Cordero, según el versículo 9?",
+   "ref": "Apocalipsis 5:9",
+   "ch": 5,
+   "o": [
+    "De todo linaje, lengua, pueblo y nación",
+    "De toda nación, tribu, lengua y pueblo",
+    "De todo linaje, tribu, pueblo y nación",
+    "De todo pueblo, lengua, linaje y nación"
+   ],
+   "c": "De todo linaje, lengua, pueblo y nación",
+   "src": "Apocalipsis 5:9 · RV95",
+   "quote": "Y cantaban un cántico nuevo, diciendo: Digno eres de tomar el libro y de abrir sus sellos, porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios, de todo linaje, lengua, pueblo y nación;"
+  },
+  {
+   "q": "¿Qué nos ha hecho el Cordero para nuestro Dios, según 5:10?",
+   "ref": "Apocalipsis 5:10",
+   "ch": 5,
+   "o": [
+    "Un reino y sacerdotes",
+    "Reyes y sacerdotes",
+    "Un reino de sacerdotes",
+    "Sacerdotes y profetas"
+   ],
+   "c": "Un reino y sacerdotes",
+   "src": "Apocalipsis 5:10 · RV95",
+   "quote": "nos has hecho para nuestro Dios un reino y sacerdotes, y reinaremos sobre la tierra."
+  },
+  {
+   "q": "¿Dónde reinaremos, según el cántico nuevo?",
+   "ref": "Apocalipsis 5:10",
+   "ch": 5,
+   "o": [
+    "Sobre la tierra",
+    "En el cielo",
+    "Sobre las naciones",
+    "Con él mil años"
+   ],
+   "c": "Sobre la tierra",
+   "src": "Apocalipsis 5:10 · RV95",
+   "quote": "nos has hecho para nuestro Dios un reino y sacerdotes, y reinaremos sobre la tierra."
+  },
+  {
+   "q": "¿Cuál era el número de los ángeles alrededor del trono?",
+   "ref": "Apocalipsis 5:11",
+   "ch": 5,
+   "o": [
+    "Millones de millones",
+    "Miles de miles",
+    "Diez mil veces diez mil",
+    "Una multitud que nadie podía contar"
+   ],
+   "c": "Millones de millones",
+   "src": "Apocalipsis 5:11 · RV95",
+   "quote": "Miré, y oí la voz de muchos ángeles alrededor del trono, de los seres vivientes y de los ancianos. Su número era millones de millones,"
+  },
+  {
+   "q": "¿Qué es digno de tomar el Cordero que fue inmolado, según 5:12?",
+   "ref": "Apocalipsis 5:12",
+   "ch": 5,
+   "o": [
+    "El poder, las riquezas, la sabiduría, la fortaleza, la honra, la gloria y la alabanza",
+    "El poder, las riquezas, la sabiduría, la fuerza, la honra, la gloria y la alabanza",
+    "La gloria, la honra y el poder",
+    "El poder, la sabiduría, las riquezas, la fortaleza, la gloria, la honra y la alabanza"
+   ],
+   "c": "El poder, las riquezas, la sabiduría, la fortaleza, la honra, la gloria y la alabanza",
+   "src": "Apocalipsis 5:12 · RV95",
+   "quote": "y decían a gran voz: El Cordero que fue inmolado es digno de tomar el poder, las riquezas, la sabiduría, la fortaleza, la honra, la gloria y la alabanza.",
+   "note": "Son siete atributos, en este orden: poder, riquezas, sabiduría, fortaleza, honra, gloria y alabanza."
+  },
+  {
+   "q": "¿Qué dijo todo lo creado al que está sentado en el trono y al Cordero?",
+   "ref": "Apocalipsis 5:13",
+   "ch": 5,
+   "o": [
+    "Sea la alabanza, la honra, la gloria y el poder, por los siglos de los siglos",
+    "Sea la gloria, la honra, la alabanza y el poder, por los siglos de los siglos",
+    "Sea la alabanza, la honra, la gloria y el imperio, por los siglos de los siglos",
+    "Sea la bendición, la honra, la gloria y el poder, por los siglos de los siglos"
+   ],
+   "c": "Sea la alabanza, la honra, la gloria y el poder, por los siglos de los siglos",
+   "src": "Apocalipsis 5:13 · RV95",
+   "quote": "A todo lo creado que está en el cielo, sobre la tierra, debajo de la tierra y en el mar, y a todas las cosas que hay en ellos, oí decir: Al que está sentado en el trono y al Cordero, sea la alabanza, la honra, la gloria y el poder, por los siglos de los siglos."
+  },
+  {
+   "q": "¿Qué decían los cuatro seres vivientes en 5:14?",
+   "ref": "Apocalipsis 5:14",
+   "ch": 5,
+   "o": [
+    "¡Amén!",
+    "¡Aleluya!",
+    "¡Santo, santo, santo!",
+    "¡Digno es el Cordero!"
+   ],
+   "c": "¡Amén!",
+   "src": "Apocalipsis 5:14 · RV95",
+   "quote": "Los cuatro seres vivientes decían: ¡Amén! Y los veinticuatro ancianos se postraron sobre sus rostros y adoraron al que vive por los siglos de los siglos."
+  },
+  {
+   "q": "¿Con qué voz dijo «¡Ven!» uno de los cuatro seres vivientes al abrirse el primer sello?",
+   "ref": "Apocalipsis 6:1",
+   "ch": 6,
+   "o": [
+    "Con una voz como de trueno",
+    "Con una voz como de trompeta",
+    "Con una gran voz",
+    "Con una voz como de muchas aguas"
+   ],
+   "c": "Con una voz como de trueno",
+   "src": "Apocalipsis 6:1 · RV95",
+   "quote": "Entonces vi que el Cordero abrió uno de los sellos, y oí a uno de los cuatro seres vivientes decir con una voz como de trueno: ¡Ven!"
+  },
+  {
+   "q": "¿Qué caballo apareció al abrirse el primer sello?",
+   "ref": "Apocalipsis 6:2",
+   "ch": 6,
+   "o": [
+    "Un caballo blanco",
+    "Un caballo rojizo",
+    "Un caballo amarillo",
+    "Un caballo negro"
+   ],
+   "c": "Un caballo blanco",
+   "src": "Apocalipsis 6:2 · RV95",
+   "quote": "Miré, y vi un caballo blanco. El que lo montaba tenía un arco y le fue dada una corona, y salió venciendo y para vencer."
+  },
+  {
+   "q": "¿Qué tenía el que montaba el caballo blanco y qué le fue dado?",
+   "ref": "Apocalipsis 6:2",
+   "ch": 6,
+   "o": [
+    "Tenía un arco y le fue dada una corona",
+    "Tenía una espada y le fue dada una corona",
+    "Tenía un arco y le fue dada una espada",
+    "Tenía una corona y le fue dado un arco"
+   ],
+   "c": "Tenía un arco y le fue dada una corona",
+   "src": "Apocalipsis 6:2 · RV95",
+   "quote": "Miré, y vi un caballo blanco. El que lo montaba tenía un arco y le fue dada una corona, y salió venciendo y para vencer."
+  },
+  {
+   "q": "¿Cómo salió el jinete del caballo blanco?",
+   "ref": "Apocalipsis 6:2",
+   "ch": 6,
+   "o": [
+    "Venciendo y para vencer",
+    "Venciendo y para reinar",
+    "Conquistando y para vencer",
+    "Para vencer y para juzgar"
+   ],
+   "c": "Venciendo y para vencer",
+   "src": "Apocalipsis 6:2 · RV95",
+   "quote": "Miré, y vi un caballo blanco. El que lo montaba tenía un arco y le fue dada una corona, y salió venciendo y para vencer."
+  },
+  {
+   "q": "¿De qué color era el caballo del segundo sello?",
+   "ref": "Apocalipsis 6:4",
+   "ch": 6,
+   "o": [
+    "De color rojizo",
+    "De color negro",
+    "De color amarillo",
+    "De color bermejo"
+   ],
+   "c": "De color rojizo",
+   "src": "Apocalipsis 6:4 · RV95",
+   "quote": "Salió otro caballo, de color rojizo. Al que lo montaba le fue dado poder para quitar la paz de la tierra y hacer que se mataran unos a otros. Y se le dio una espada muy grande."
+  },
+  {
+   "q": "¿Qué poder le fue dado al jinete del caballo rojizo?",
+   "ref": "Apocalipsis 6:4",
+   "ch": 6,
+   "o": [
+    "Poder para quitar la paz de la tierra y hacer que se mataran unos a otros",
+    "Poder para quitar la paz de la tierra y matar con espada",
+    "Poder sobre la cuarta parte de la tierra",
+    "Poder para hacer guerra contra los santos"
+   ],
+   "c": "Poder para quitar la paz de la tierra y hacer que se mataran unos a otros",
+   "src": "Apocalipsis 6:4 · RV95",
+   "quote": "Salió otro caballo, de color rojizo. Al que lo montaba le fue dado poder para quitar la paz de la tierra y hacer que se mataran unos a otros. Y se le dio una espada muy grande."
+  },
+  {
+   "q": "¿Qué se le dio al jinete del caballo rojizo?",
+   "ref": "Apocalipsis 6:4",
+   "ch": 6,
+   "o": [
+    "Una espada muy grande",
+    "Una gran espada",
+    "Un arco",
+    "Una balanza"
+   ],
+   "c": "Una espada muy grande",
+   "src": "Apocalipsis 6:4 · RV95",
+   "quote": "Salió otro caballo, de color rojizo. Al que lo montaba le fue dado poder para quitar la paz de la tierra y hacer que se mataran unos a otros. Y se le dio una espada muy grande."
+  },
+  {
+   "q": "¿Qué caballo vio Juan al abrirse el tercer sello?",
+   "ref": "Apocalipsis 6:5",
+   "ch": 6,
+   "o": [
+    "Un caballo negro",
+    "Un caballo amarillo",
+    "Un caballo blanco",
+    "Un caballo rojizo"
+   ],
+   "c": "Un caballo negro",
+   "src": "Apocalipsis 6:5 · RV95",
+   "quote": "Cuando abrió el tercer sello, oí al tercer ser viviente, que decía: ¡Ven! Miré, y vi un caballo negro. El que lo montaba tenía una balanza en la mano."
+  },
+  {
+   "q": "¿Qué tenía en la mano el que montaba el caballo negro?",
+   "ref": "Apocalipsis 6:5",
+   "ch": 6,
+   "o": [
+    "Una balanza",
+    "Una espada",
+    "Un arco",
+    "Una hoz"
+   ],
+   "c": "Una balanza",
+   "src": "Apocalipsis 6:5 · RV95",
+   "quote": "Cuando abrió el tercer sello, oí al tercer ser viviente, que decía: ¡Ven! Miré, y vi un caballo negro. El que lo montaba tenía una balanza en la mano."
+  },
+  {
+   "q": "Según la voz de en medio de los seres vivientes, ¿cuánto trigo por un denario?",
+   "ref": "Apocalipsis 6:6",
+   "ch": 6,
+   "o": [
+    "Dos libras de trigo por un denario",
+    "Una libra de trigo por un denario",
+    "Tres libras de trigo por un denario",
+    "Seis libras de trigo por un denario"
+   ],
+   "c": "Dos libras de trigo por un denario",
+   "src": "Apocalipsis 6:6 · RV95",
+   "quote": "Y oí una voz de en medio de los cuatro seres vivientes, que decía: Dos libras de trigo por un denario y seis libras de cebada por un denario, pero no dañes el aceite ni el vino."
+  },
+  {
+   "q": "¿Cuánta cebada por un denario, según 6:6?",
+   "ref": "Apocalipsis 6:6",
+   "ch": 6,
+   "o": [
+    "Seis libras de cebada por un denario",
+    "Tres libras de cebada por un denario",
+    "Dos libras de cebada por un denario",
+    "Doce libras de cebada por un denario"
+   ],
+   "c": "Seis libras de cebada por un denario",
+   "src": "Apocalipsis 6:6 · RV95",
+   "quote": "Y oí una voz de en medio de los cuatro seres vivientes, que decía: Dos libras de trigo por un denario y seis libras de cebada por un denario, pero no dañes el aceite ni el vino."
+  },
+  {
+   "q": "¿Qué no debía dañarse según 6:6?",
+   "ref": "Apocalipsis 6:6",
+   "ch": 6,
+   "o": [
+    "El aceite ni el vino",
+    "El trigo ni la cebada",
+    "La hierba ni los árboles",
+    "El aceite ni el trigo"
+   ],
+   "c": "El aceite ni el vino",
+   "src": "Apocalipsis 6:6 · RV95",
+   "quote": "Y oí una voz de en medio de los cuatro seres vivientes, que decía: Dos libras de trigo por un denario y seis libras de cebada por un denario, pero no dañes el aceite ni el vino."
+  },
+  {
+   "q": "¿Qué caballo vio Juan al abrirse el cuarto sello?",
+   "ref": "Apocalipsis 6:8",
+   "ch": 6,
+   "o": [
+    "Un caballo amarillo",
+    "Un caballo pálido",
+    "Un caballo negro",
+    "Un caballo rojizo"
+   ],
+   "c": "Un caballo amarillo",
+   "src": "Apocalipsis 6:8 · RV95",
+   "quote": "Miré, y vi un caballo amarillo. El que lo montaba tenía por nombre Muerte, y el Hades lo seguía: y les fue dada potestad sobre la cuarta parte de la tierra, para matar con espada, con hambre, con mortandad y con las fieras de la tierra."
+  },
+  {
+   "q": "¿Qué nombre tenía el que montaba el caballo amarillo?",
+   "ref": "Apocalipsis 6:8",
+   "ch": 6,
+   "o": [
+    "Muerte",
+    "Hades",
+    "Destructor",
+    "Abadón"
+   ],
+   "c": "Muerte",
+   "src": "Apocalipsis 6:8 · RV95",
+   "quote": "Miré, y vi un caballo amarillo. El que lo montaba tenía por nombre Muerte, y el Hades lo seguía: y les fue dada potestad sobre la cuarta parte de la tierra, para matar con espada, con hambre, con mortandad y con las fieras de la tierra."
+  },
+  {
+   "q": "¿Quién seguía al jinete llamado Muerte?",
+   "ref": "Apocalipsis 6:8",
+   "ch": 6,
+   "o": [
+    "El Hades",
+    "El abismo",
+    "El sepulcro",
+    "La guerra"
+   ],
+   "c": "El Hades",
+   "src": "Apocalipsis 6:8 · RV95",
+   "quote": "Miré, y vi un caballo amarillo. El que lo montaba tenía por nombre Muerte, y el Hades lo seguía: y les fue dada potestad sobre la cuarta parte de la tierra, para matar con espada, con hambre, con mortandad y con las fieras de la tierra."
+  },
+  {
+   "q": "¿Sobre qué parte de la tierra les fue dada potestad a Muerte y al Hades?",
+   "ref": "Apocalipsis 6:8",
+   "ch": 6,
+   "o": [
+    "Sobre la cuarta parte de la tierra",
+    "Sobre la tercera parte de la tierra",
+    "Sobre la mitad de la tierra",
+    "Sobre toda la tierra"
+   ],
+   "c": "Sobre la cuarta parte de la tierra",
+   "src": "Apocalipsis 6:8 · RV95",
+   "quote": "Miré, y vi un caballo amarillo. El que lo montaba tenía por nombre Muerte, y el Hades lo seguía: y les fue dada potestad sobre la cuarta parte de la tierra, para matar con espada, con hambre, con mortandad y con las fieras de la tierra."
+  },
+  {
+   "q": "¿Con qué cuatro cosas podían matar Muerte y el Hades?",
+   "ref": "Apocalipsis 6:8",
+   "ch": 6,
+   "o": [
+    "Con espada, con hambre, con mortandad y con las fieras de la tierra",
+    "Con espada, con hambre, con pestilencia y con las fieras de la tierra",
+    "Con espada, con fuego, con hambre y con mortandad",
+    "Con hambre, con espada, con mortandad y con terremotos"
+   ],
+   "c": "Con espada, con hambre, con mortandad y con las fieras de la tierra",
+   "src": "Apocalipsis 6:8 · RV95",
+   "quote": "Miré, y vi un caballo amarillo. El que lo montaba tenía por nombre Muerte, y el Hades lo seguía: y les fue dada potestad sobre la cuarta parte de la tierra, para matar con espada, con hambre, con mortandad y con las fieras de la tierra."
+  },
+  {
+   "q": "¿Qué vio Juan debajo del altar al abrirse el quinto sello?",
+   "ref": "Apocalipsis 6:9",
+   "ch": 6,
+   "o": [
+    "Las almas de los que habían muerto por causa de la palabra de Dios y del testimonio que tenían",
+    "Las almas de los que habían muerto por causa del testimonio de Jesús y por la palabra de Dios",
+    "Las almas de los santos que clamaban por venganza",
+    "Las almas de los que habían sido decapitados por causa del testimonio de Jesús"
+   ],
+   "c": "Las almas de los que habían muerto por causa de la palabra de Dios y del testimonio que tenían",
+   "src": "Apocalipsis 6:9 · RV95",
+   "quote": "Cuando abrió el quinto sello, vi debajo del altar las almas de los que habían muerto por causa de la palabra de Dios y del testimonio que tenían."
+  },
+  {
+   "q": "¿Qué clamaban a gran voz las almas debajo del altar?",
+   "ref": "Apocalipsis 6:10",
+   "ch": 6,
+   "o": [
+    "¿Hasta cuándo Señor, santo y verdadero, vas a tardar en juzgar y vengar nuestra sangre?",
+    "¿Hasta cuándo Señor, santo y fiel, vas a tardar en juzgar y vengar nuestra sangre?",
+    "¿Hasta cuándo, Señor, no juzgas y vengas nuestra sangre?",
+    "¿Hasta cuándo Señor, santo y verdadero, vas a tardar en venir?"
+   ],
+   "c": "¿Hasta cuándo Señor, santo y verdadero, vas a tardar en juzgar y vengar nuestra sangre?",
+   "src": "Apocalipsis 6:10 · RV95",
+   "quote": "Clamaban a gran voz, diciendo: ¿Hasta cuándo Señor, santo y verdadero, vas a tardar en juzgar y vengar nuestra sangre de los que habitan sobre la tierra?"
+  },
+  {
+   "q": "¿Qué se les dio a las almas debajo del altar?",
+   "ref": "Apocalipsis 6:11",
+   "ch": 6,
+   "o": [
+    "Vestiduras blancas",
+    "Coronas de vida",
+    "Palmas en sus manos",
+    "Ropas de lino fino"
+   ],
+   "c": "Vestiduras blancas",
+   "src": "Apocalipsis 6:11 · RV95",
+   "quote": "Entonces se les dieron vestiduras blancas y se les dijo que descansaran todavía un poco de tiempo, hasta que se completara el número de sus consiervos y sus hermanos que también habían de ser muertos como ellos."
+  },
+  {
+   "q": "¿Qué se les dijo a las almas que hicieran?",
+   "ref": "Apocalipsis 6:11",
+   "ch": 6,
+   "o": [
+    "Que descansaran todavía un poco de tiempo",
+    "Que esperaran todavía un poco de tiempo",
+    "Que descansaran hasta el fin",
+    "Que callaran todavía un poco de tiempo"
+   ],
+   "c": "Que descansaran todavía un poco de tiempo",
+   "src": "Apocalipsis 6:11 · RV95",
+   "quote": "Entonces se les dieron vestiduras blancas y se les dijo que descansaran todavía un poco de tiempo, hasta que se completara el número de sus consiervos y sus hermanos que también habían de ser muertos como ellos."
+  },
+  {
+   "q": "¿Hasta cuándo debían descansar las almas?",
+   "ref": "Apocalipsis 6:11",
+   "ch": 6,
+   "o": [
+    "Hasta que se completara el número de sus consiervos y sus hermanos",
+    "Hasta que se completara el número de los sellados",
+    "Hasta que viniera el gran día de su ira",
+    "Hasta que se cumpliera el tiempo de los gentiles"
+   ],
+   "c": "Hasta que se completara el número de sus consiervos y sus hermanos",
+   "src": "Apocalipsis 6:11 · RV95",
+   "quote": "Entonces se les dieron vestiduras blancas y se les dijo que descansaran todavía un poco de tiempo, hasta que se completara el número de sus consiervos y sus hermanos que también habían de ser muertos como ellos."
+  },
+  {
+   "q": "¿Qué hubo cuando se abrió el sexto sello?",
+   "ref": "Apocalipsis 6:12",
+   "ch": 6,
+   "o": [
+    "Un gran terremoto",
+    "Silencio en el cielo",
+    "Truenos, voces y relámpagos",
+    "Granizo y fuego mezclados con sangre"
+   ],
+   "c": "Un gran terremoto",
+   "src": "Apocalipsis 6:12 · RV95",
+   "quote": "Miré cuando abrió el sexto sello, y hubo un gran terremoto. El sol se puso negro como tela de luto, la luna entera se volvió toda como sangre"
+  },
+  {
+   "q": "¿Cómo se puso el sol en el sexto sello?",
+   "ref": "Apocalipsis 6:12",
+   "ch": 6,
+   "o": [
+    "Negro como tela de luto",
+    "Negro como tela de cilicio",
+    "Oscuro como la noche",
+    "Rojo como sangre"
+   ],
+   "c": "Negro como tela de luto",
+   "src": "Apocalipsis 6:12 · RV95",
+   "quote": "Miré cuando abrió el sexto sello, y hubo un gran terremoto. El sol se puso negro como tela de luto, la luna entera se volvió toda como sangre"
+  },
+  {
+   "q": "¿Cómo se volvió la luna en el sexto sello?",
+   "ref": "Apocalipsis 6:12",
+   "ch": 6,
+   "o": [
+    "La luna entera se volvió toda como sangre",
+    "La luna se volvió negra como tela de luto",
+    "La luna no dio su resplandor",
+    "La tercera parte de la luna fue herida"
+   ],
+   "c": "La luna entera se volvió toda como sangre",
+   "src": "Apocalipsis 6:12 · RV95",
+   "quote": "Miré cuando abrió el sexto sello, y hubo un gran terremoto. El sol se puso negro como tela de luto, la luna entera se volvió toda como sangre"
+  },
+  {
+   "q": "¿Cómo cayeron las estrellas del cielo sobre la tierra?",
+   "ref": "Apocalipsis 6:13",
+   "ch": 6,
+   "o": [
+    "Como la higuera deja caer sus higos cuando es sacudida por un fuerte viento",
+    "Como la higuera deja caer sus higos cuando es sacudida por un gran viento",
+    "Como hojas que caen de la vid",
+    "Como la higuera deja caer sus hojas cuando es sacudida por un fuerte viento"
+   ],
+   "c": "Como la higuera deja caer sus higos cuando es sacudida por un fuerte viento",
+   "src": "Apocalipsis 6:13 · RV95",
+   "quote": "y las estrellas del cielo cayeron sobre la tierra, como la higuera deja caer sus higos cuando es sacudida por un fuerte viento."
+  },
+  {
+   "q": "¿Cómo se replegó el cielo?",
+   "ref": "Apocalipsis 6:14",
+   "ch": 6,
+   "o": [
+    "Como un pergamino que se enrolla",
+    "Como un libro que se cierra",
+    "Como un rollo que se enrolla",
+    "Como un vestido que se dobla"
+   ],
+   "c": "Como un pergamino que se enrolla",
+   "src": "Apocalipsis 6:14 · RV95",
+   "quote": "El cielo se replegó como un pergamino que se enrolla, y todo monte y toda isla fueron removidos de sus lugares."
+  },
+  {
+   "q": "¿Qué fue removido de sus lugares en el sexto sello?",
+   "ref": "Apocalipsis 6:14",
+   "ch": 6,
+   "o": [
+    "Todo monte y toda isla",
+    "Todo monte y todo collado",
+    "Toda isla y todo mar",
+    "Los montes y las estrellas"
+   ],
+   "c": "Todo monte y toda isla",
+   "src": "Apocalipsis 6:14 · RV95",
+   "quote": "El cielo se replegó como un pergamino que se enrolla, y todo monte y toda isla fueron removidos de sus lugares."
+  },
+  {
+   "q": "¿Dónde se escondieron los reyes de la tierra y los demás?",
+   "ref": "Apocalipsis 6:15",
+   "ch": 6,
+   "o": [
+    "En las cuevas y entre las peñas de los montes",
+    "En las cuevas y en las cavernas de la tierra",
+    "Entre las peñas y en las hendiduras de las rocas",
+    "En los montes y en las cuevas de la tierra"
+   ],
+   "c": "En las cuevas y entre las peñas de los montes",
+   "src": "Apocalipsis 6:15 · RV95",
+   "quote": "Los reyes de la tierra, los grandes, los ricos, los capitanes, los poderosos, todo esclavo y todo libre, se escondieron en las cuevas y entre las peñas de los montes,"
+  },
+  {
+   "q": "¿Quiénes se escondieron según 6:15?",
+   "ref": "Apocalipsis 6:15",
+   "ch": 6,
+   "o": [
+    "Los reyes de la tierra, los grandes, los ricos, los capitanes, los poderosos, todo esclavo y todo libre",
+    "Los reyes de la tierra, los príncipes, los ricos, los capitanes, los poderosos, todo siervo y todo libre",
+    "Los reyes de la tierra, los grandes, los ricos y los poderosos",
+    "Los reyes, los capitanes, los ricos, los grandes, los fuertes, todo esclavo y todo libre"
+   ],
+   "c": "Los reyes de la tierra, los grandes, los ricos, los capitanes, los poderosos, todo esclavo y todo libre",
+   "src": "Apocalipsis 6:15 · RV95",
+   "quote": "Los reyes de la tierra, los grandes, los ricos, los capitanes, los poderosos, todo esclavo y todo libre, se escondieron en las cuevas y entre las peñas de los montes,"
+  },
+  {
+   "q": "¿Qué decían a los montes y a las peñas?",
+   "ref": "Apocalipsis 6:16",
+   "ch": 6,
+   "o": [
+    "Caed sobre nosotros y escondednos del rostro de aquel que está sentado sobre el trono, y de la ira del Cordero",
+    "Caed sobre nosotros y cubridnos del rostro de aquel que está sentado sobre el trono",
+    "Caed sobre nosotros y escondednos de la ira de Dios y del Cordero",
+    "Cubridnos y escondednos del rostro del que está sentado sobre el trono, y de la ira del Cordero"
+   ],
+   "c": "Caed sobre nosotros y escondednos del rostro de aquel que está sentado sobre el trono, y de la ira del Cordero",
+   "src": "Apocalipsis 6:16 · RV95",
+   "quote": "y decían a los montes y a las peñas: Caed sobre nosotros y escondednos del rostro de aquel que está sentado sobre el trono, y de la ira del Cordero,"
+  },
+  {
+   "q": "¿Qué pregunta hacen al final del capítulo 6?",
+   "ref": "Apocalipsis 6:17",
+   "ch": 6,
+   "o": [
+    "¿Quién podrá sostenerse en pie?",
+    "¿Quién podrá estar en pie?",
+    "¿Quién podrá escapar?",
+    "¿Quién podrá resistir su ira?"
+   ],
+   "c": "¿Quién podrá sostenerse en pie?",
+   "src": "Apocalipsis 6:17 · RV95",
+   "quote": "porque el gran día de su ira ha llegado y ¿quién podrá sostenerse en pie?"
+  },
+  {
+   "q": "¿Por qué decían que nadie podría sostenerse en pie?",
+   "ref": "Apocalipsis 6:17",
+   "ch": 6,
+   "o": [
+    "Porque el gran día de su ira ha llegado",
+    "Porque el día del Señor está cerca",
+    "Porque el gran día de su juicio ha llegado",
+    "Porque la hora de su juicio ha llegado"
+   ],
+   "c": "Porque el gran día de su ira ha llegado",
+   "src": "Apocalipsis 6:17 · RV95",
+   "quote": "porque el gran día de su ira ha llegado y ¿quién podrá sostenerse en pie?"
+  }
+ ]
+};</script>
+<script src="../assets/quiz.js?v=c0fba269"></script>
+</body>
+</html>

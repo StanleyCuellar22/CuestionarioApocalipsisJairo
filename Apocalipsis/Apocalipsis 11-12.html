@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Apocalipsis Capítulos 11 y 12 · Club Jabnia</title>
+<link rel="stylesheet" href="../assets/quiz.css?v=c0fba269">
+</head>
+<body>
+<main class="quiz" id="quiz">
+  <header class="topbar">
+    <a class="icon-btn" href="../index.html" aria-label="Salir al menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div class="progress" id="progress" role="progressbar" aria-label="Progreso" aria-valuemin="0"><div class="progress-fill" id="progress-fill"></div></div>
+    <span class="streak" id="streak" title="Racha de respuestas correctas"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 3.5 5 6.2 5 11a5 5 0 0 1-10 0c0-2.2 1-3.9 2.3-5.2.2 1.7 1 2.9 2.2 3.4C11 8.6 11.3 5 12 2z"/></svg><span id="streak-n">0</span></span>
+    <span class="counter" id="counter"></span>
+  </header>
+  <section class="question-wrap" aria-live="polite">
+    <h1 class="question" id="question"></h1>
+    <span class="question-ref" id="question-ref"></span>
+  </section>
+  <div class="options" id="options" role="group" aria-label="Opciones de respuesta"></div>
+</main>
+
+<div class="sheet" id="sheet" role="status" aria-live="polite"><div class="sheet-inner">
+  <div class="sheet-head"><span class="badge" id="sheet-badge"></span><span class="sheet-title" id="sheet-title"></span></div>
+  <p class="sheet-answer" id="sheet-answer"></p>
+  <div class="source" id="sheet-source"></div>
+  <button class="btn ok" id="continue" type="button">Continuar</button>
+</div></div>
+
+<main class="results" id="results" hidden>
+  <div class="results-hero">
+    <h1 class="results-title" id="results-title" tabindex="-1">Apocalipsis Capítulos 11 y 12</h1>
+    <p class="results-msg" id="r-msg"></p>
+  </div>
+  <div class="stats">
+    <div class="stat s1"><div class="stat-label">Puntaje</div><div class="stat-value" id="r-score"></div></div>
+    <div class="stat s2"><div class="stat-label">Acierto</div><div class="stat-value" id="r-pct"></div></div>
+    <div class="stat s3"><div class="stat-label">Mejor racha</div><div class="stat-value" id="r-streak"></div></div>
+  </div>
+  <div class="chapters" id="r-chapters"></div>
+  <div class="actions">
+    <button class="btn" id="retry-missed" type="button">Repasar las falladas</button>
+    <button class="btn ghost" id="restart" type="button">Empezar de nuevo</button>
+    <a class="back-link" href="../index.html">Volver al menú</a>
+  </div>
+  <section class="review" id="review"></section>
+</main>
+<script>window.QUIZ = {
+ "id": "ap11-12",
+ "title": "Apocalipsis Capítulos 11 y 12",
+ "chapterLabel": "Capítulo",
+ "questions": [
+  {
+   "q": "¿Qué le fue dado a Juan en Apocalipsis 11:1?",
+   "ref": "Apocalipsis 11:1",
+   "ch": 11,
+   "o": [
+    "Una caña semejante a una vara de medir",
+    "Una caña de medir de oro",
+    "Una vara de hierro",
+    "Un cordel de medir"
+   ],
+   "c": "Una caña semejante a una vara de medir",
+   "src": "Apocalipsis 11:1 · RV95",
+   "quote": "Entonces me fue dada una caña semejante a una vara de medir y se me dijo: Levántate y mide el templo de Dios y el altar y a los que adoran en él."
+  },
+  {
+   "q": "¿Qué debía medir Juan?",
+   "ref": "Apocalipsis 11:1",
+   "ch": 11,
+   "o": [
+    "El templo de Dios y el altar y a los que adoran en él",
+    "El templo de Dios y el atrio y a los que adoran en él",
+    "La ciudad santa, sus puertas y su muro",
+    "El templo de Dios y el arca de su pacto"
+   ],
+   "c": "El templo de Dios y el altar y a los que adoran en él",
+   "src": "Apocalipsis 11:1 · RV95",
+   "quote": "Entonces me fue dada una caña semejante a una vara de medir y se me dijo: Levántate y mide el templo de Dios y el altar y a los que adoran en él."
+  },
+  {
+   "q": "¿Qué no debía medir Juan?",
+   "ref": "Apocalipsis 11:2",
+   "ch": 11,
+   "o": [
+    "El patio que está fuera del templo",
+    "El altar que está delante del templo",
+    "El lugar santísimo",
+    "La ciudad santa"
+   ],
+   "c": "El patio que está fuera del templo",
+   "src": "Apocalipsis 11:2 · RV95",
+   "quote": "Pero el patio que está fuera del templo déjalo aparte y no lo midas, porque ha sido entregado a los gentiles. Ellos hollarán la ciudad santa cuarenta y dos meses."
+  },
+  {
+   "q": "¿A quiénes ha sido entregado el patio que está fuera del templo?",
+   "ref": "Apocalipsis 11:2",
+   "ch": 11,
+   "o": [
+    "A los gentiles",
+    "A la bestia",
+    "A los moradores de la tierra",
+    "A los romanos"
+   ],
+   "c": "A los gentiles",
+   "src": "Apocalipsis 11:2 · RV95",
+   "quote": "Pero el patio que está fuera del templo déjalo aparte y no lo midas, porque ha sido entregado a los gentiles. Ellos hollarán la ciudad santa cuarenta y dos meses."
+  },
+  {
+   "q": "¿Cuánto tiempo hollarán los gentiles la ciudad santa?",
+   "ref": "Apocalipsis 11:2",
+   "ch": 11,
+   "o": [
+    "Cuarenta y dos meses",
+    "Mil doscientos sesenta días",
+    "Tres días y medio",
+    "Un tiempo, tiempos y la mitad de un tiempo"
+   ],
+   "c": "Cuarenta y dos meses",
+   "src": "Apocalipsis 11:2 · RV95",
+   "quote": "Pero el patio que está fuera del templo déjalo aparte y no lo midas, porque ha sido entregado a los gentiles. Ellos hollarán la ciudad santa cuarenta y dos meses.",
+   "note": "42 meses = 1260 días = 3 tiempos y medio: el mismo período profético (538-1798 d. C. en la interpretación adventista)."
+  },
+  {
+   "q": "¿Por cuánto tiempo profetizarán los dos testigos?",
+   "ref": "Apocalipsis 11:3",
+   "ch": 11,
+   "o": [
+    "Por mil doscientos sesenta días",
+    "Por cuarenta y dos meses",
+    "Por mil doscientos noventa días",
+    "Por tres días y medio"
+   ],
+   "c": "Por mil doscientos sesenta días",
+   "src": "Apocalipsis 11:3 · RV95",
+   "quote": "Y ordenaré a mis dos testigos que profeticen por mil doscientos sesenta días, vestidos con ropas ásperas."
+  },
+  {
+   "q": "¿Cómo estarán vestidos los dos testigos?",
+   "ref": "Apocalipsis 11:3",
+   "ch": 11,
+   "o": [
+    "Vestidos con ropas ásperas",
+    "Vestidos de cilicio",
+    "Vestidos de ropas blancas",
+    "Vestidos de lino fino"
+   ],
+   "c": "Vestidos con ropas ásperas",
+   "src": "Apocalipsis 11:3 · RV95",
+   "quote": "Y ordenaré a mis dos testigos que profeticen por mil doscientos sesenta días, vestidos con ropas ásperas."
+  },
+  {
+   "q": "¿Qué son los dos testigos?",
+   "ref": "Apocalipsis 11:4",
+   "ch": 11,
+   "o": [
+    "Los dos olivos y los dos candelabros que están de pie delante del Dios de la tierra",
+    "Los dos olivos y las dos lámparas que están de pie delante del trono",
+    "Los dos candelabros y las dos estrellas que están delante de Dios",
+    "Los dos olivos y los dos candelabros que están de pie delante del Cordero"
+   ],
+   "c": "Los dos olivos y los dos candelabros que están de pie delante del Dios de la tierra",
+   "src": "Apocalipsis 11:4 · RV95",
+   "quote": "Estos testigos son los dos olivos y los dos candelabros que están de pie delante del Dios de la tierra.",
+   "note": "En la interpretación adventista, los dos testigos representan el Antiguo y el Nuevo Testamento."
+  },
+  {
+   "q": "¿Qué sale de la boca de los dos testigos si alguno quiere dañarlos?",
+   "ref": "Apocalipsis 11:5",
+   "ch": 11,
+   "o": [
+    "Fuego",
+    "Una espada aguda",
+    "Humo",
+    "Agua"
+   ],
+   "c": "Fuego",
+   "src": "Apocalipsis 11:5 · RV95",
+   "quote": "Si alguno quiere dañarlos, sale fuego de la boca de ellos y devora a sus enemigos; si alguno quiere hacerles daño, debe morir de la misma manera."
+  },
+  {
+   "q": "¿Qué poder tienen los testigos sobre el cielo?",
+   "ref": "Apocalipsis 11:6",
+   "ch": 11,
+   "o": [
+    "Poder para cerrar el cielo a fin de que no llueva en los días de su profecía",
+    "Poder para abrir el cielo y hacer descender fuego",
+    "Poder para cerrar el cielo a fin de que no llueva por tres años",
+    "Poder para oscurecer el sol en los días de su profecía"
+   ],
+   "c": "Poder para cerrar el cielo a fin de que no llueva en los días de su profecía",
+   "src": "Apocalipsis 11:6 · RV95",
+   "quote": "Estos tienen poder para cerrar el cielo a fin de que no llueva en los días de su profecía; y tienen poder sobre las aguas, para convertirlas en sangre y para herir la tierra con toda plaga cuantas veces quieran."
+  },
+  {
+   "q": "¿Qué poder tienen los testigos sobre las aguas?",
+   "ref": "Apocalipsis 11:6",
+   "ch": 11,
+   "o": [
+    "Para convertirlas en sangre",
+    "Para secarlas",
+    "Para volverlas amargas",
+    "Para convertirlas en ajenjo"
+   ],
+   "c": "Para convertirlas en sangre",
+   "src": "Apocalipsis 11:6 · RV95",
+   "quote": "Estos tienen poder para cerrar el cielo a fin de que no llueva en los días de su profecía; y tienen poder sobre las aguas, para convertirlas en sangre y para herir la tierra con toda plaga cuantas veces quieran."
+  },
+  {
+   "q": "¿Quién hará guerra contra los testigos cuando hayan acabado su testimonio?",
+   "ref": "Apocalipsis 11:7",
+   "ch": 11,
+   "o": [
+    "La bestia que sube del abismo",
+    "La bestia que sube del mar",
+    "El dragón",
+    "La bestia que sube de la tierra"
+   ],
+   "c": "La bestia que sube del abismo",
+   "src": "Apocalipsis 11:7 · RV95",
+   "quote": "Cuando hayan acabado su testimonio, la bestia que sube del abismo hará guerra contra ellos, los vencerá y los matará."
+  },
+  {
+   "q": "¿Cómo se llama en sentido espiritual la gran ciudad donde están los cadáveres?",
+   "ref": "Apocalipsis 11:8",
+   "ch": 11,
+   "o": [
+    "Sodoma y Egipto",
+    "Babilonia y Egipto",
+    "Sodoma y Gomorra",
+    "Babilonia la grande"
+   ],
+   "c": "Sodoma y Egipto",
+   "src": "Apocalipsis 11:8 · RV95",
+   "quote": "Sus cadáveres estarán en la plaza de la gran ciudad que en sentido espiritual se llama Sodoma y Egipto, donde también nuestro Señor fue crucificado.",
+   "note": "Egipto representa el ateísmo y Sodoma la inmoralidad; aplicado a la Francia de la Revolución en El Conflicto de los Siglos."
+  },
+  {
+   "q": "¿Por cuánto tiempo verán las gentes los cadáveres de los testigos?",
+   "ref": "Apocalipsis 11:9",
+   "ch": 11,
+   "o": [
+    "Por tres días y medio",
+    "Por tres días",
+    "Por cuarenta y dos días",
+    "Por siete días"
+   ],
+   "c": "Por tres días y medio",
+   "src": "Apocalipsis 11:9 · RV95",
+   "quote": "Gentes de todo pueblo, tribu, lengua y nación verán sus cadáveres por tres días y medio y no permitirán que sean sepultados."
+  },
+  {
+   "q": "¿Qué no permitirán las gentes respecto a los cadáveres?",
+   "ref": "Apocalipsis 11:9",
+   "ch": 11,
+   "o": [
+    "No permitirán que sean sepultados",
+    "No permitirán que sean llorados",
+    "No permitirán que sean tocados",
+    "No permitirán que sean quemados"
+   ],
+   "c": "No permitirán que sean sepultados",
+   "src": "Apocalipsis 11:9 · RV95",
+   "quote": "Gentes de todo pueblo, tribu, lengua y nación verán sus cadáveres por tres días y medio y no permitirán que sean sepultados."
+  },
+  {
+   "q": "¿Qué harán los habitantes de la tierra sobre los testigos muertos?",
+   "ref": "Apocalipsis 11:10",
+   "ch": 11,
+   "o": [
+    "Se regocijarán sobre ellos, se alegrarán y se enviarán regalos unos a otros",
+    "Se burlarán de ellos, se alegrarán y harán fiesta",
+    "Se regocijarán sobre ellos y blasfemarán contra Dios",
+    "Se alegrarán y se enviarán regalos, porque habían vencido"
+   ],
+   "c": "Se regocijarán sobre ellos, se alegrarán y se enviarán regalos unos a otros",
+   "src": "Apocalipsis 11:10 · RV95",
+   "quote": "Los habitantes de la tierra se regocijarán sobre ellos, se alegrarán y se enviarán regalos unos a otros, porque estos dos profetas habían atormentado a los habitantes de la tierra."
+  },
+  {
+   "q": "¿Por qué se alegraban los habitantes de la tierra?",
+   "ref": "Apocalipsis 11:10",
+   "ch": 11,
+   "o": [
+    "Porque estos dos profetas habían atormentado a los habitantes de la tierra",
+    "Porque estos dos profetas habían juzgado a los habitantes de la tierra",
+    "Porque la bestia los había vencido",
+    "Porque estos dos testigos habían cerrado el cielo"
+   ],
+   "c": "Porque estos dos profetas habían atormentado a los habitantes de la tierra",
+   "src": "Apocalipsis 11:10 · RV95",
+   "quote": "Los habitantes de la tierra se regocijarán sobre ellos, se alegrarán y se enviarán regalos unos a otros, porque estos dos profetas habían atormentado a los habitantes de la tierra."
+  },
+  {
+   "q": "¿Qué sucedió después de tres días y medio?",
+   "ref": "Apocalipsis 11:11",
+   "ch": 11,
+   "o": [
+    "El espíritu de vida enviado por Dios entró en ellos",
+    "Un ángel descendió y los levantó",
+    "El aliento de vida de Dios sopló sobre ellos",
+    "Fueron sepultados en la ciudad"
+   ],
+   "c": "El espíritu de vida enviado por Dios entró en ellos",
+   "src": "Apocalipsis 11:11 · RV95",
+   "quote": "Pero después de tres días y medio el espíritu de vida enviado por Dios entró en ellos, se levantaron sobre sus pies y cayó gran temor sobre los que los vieron."
+  },
+  {
+   "q": "¿Qué les dijo la gran voz del cielo a los testigos?",
+   "ref": "Apocalipsis 11:12",
+   "ch": 11,
+   "o": [
+    "¡Subid acá!",
+    "¡Sube acá!",
+    "¡Levantaos!",
+    "¡Venid a mí!"
+   ],
+   "c": "¡Subid acá!",
+   "src": "Apocalipsis 11:12 · RV95",
+   "quote": "Entonces oyeron una gran voz del cielo, que les decía: ¡Subid acá! Y subieron al cielo en una nube, y los vieron sus enemigos."
+  },
+  {
+   "q": "¿Cómo subieron al cielo los dos testigos?",
+   "ref": "Apocalipsis 11:12",
+   "ch": 11,
+   "o": [
+    "En una nube",
+    "En un carro de fuego",
+    "En un torbellino",
+    "Sobre las alas de un águila"
+   ],
+   "c": "En una nube",
+   "src": "Apocalipsis 11:12 · RV95",
+   "quote": "Entonces oyeron una gran voz del cielo, que les decía: ¡Subid acá! Y subieron al cielo en una nube, y los vieron sus enemigos."
+  },
+  {
+   "q": "¿Qué parte de la ciudad se derrumbó con el terremoto?",
+   "ref": "Apocalipsis 11:13",
+   "ch": 11,
+   "o": [
+    "La décima parte de la ciudad",
+    "La tercera parte de la ciudad",
+    "La cuarta parte de la ciudad",
+    "Toda la ciudad"
+   ],
+   "c": "La décima parte de la ciudad",
+   "src": "Apocalipsis 11:13 · RV95",
+   "quote": "En aquella hora hubo un gran terremoto y la décima parte de la ciudad se derrumbó. Por el terremoto murieron siete mil hombres. Los demás se aterrorizaron y dieron gloria al Dios del cielo."
+  },
+  {
+   "q": "¿Cuántos hombres murieron por el terremoto de 11:13?",
+   "ref": "Apocalipsis 11:13",
+   "ch": 11,
+   "o": [
+    "Siete mil hombres",
+    "Doce mil hombres",
+    "Diez mil hombres",
+    "Siete mil familias"
+   ],
+   "c": "Siete mil hombres",
+   "src": "Apocalipsis 11:13 · RV95",
+   "quote": "En aquella hora hubo un gran terremoto y la décima parte de la ciudad se derrumbó. Por el terremoto murieron siete mil hombres. Los demás se aterrorizaron y dieron gloria al Dios del cielo."
+  },
+  {
+   "q": "¿Qué dice Apocalipsis 11:14?",
+   "ref": "Apocalipsis 11:14",
+   "ch": 11,
+   "o": [
+    "El segundo ay pasó. He aquí que el tercer ay viene pronto",
+    "El primer ay pasó. He aquí que el segundo ay viene pronto",
+    "El segundo ay pasó; pero vienen aún dos ayes",
+    "El tercer ay pasó. He aquí que el fin viene pronto"
+   ],
+   "c": "El segundo ay pasó. He aquí que el tercer ay viene pronto",
+   "src": "Apocalipsis 11:14 · RV95",
+   "quote": "El segundo ay pasó. He aquí que el tercer ay viene pronto."
+  },
+  {
+   "q": "¿Qué decían las grandes voces en el cielo cuando tocó el séptimo ángel?",
+   "ref": "Apocalipsis 11:15",
+   "ch": 11,
+   "o": [
+    "Los reinos del mundo han venido a ser de nuestro Señor y de su Cristo; y él reinará por los siglos de los siglos",
+    "Los reinos de la tierra han venido a ser de nuestro Señor y de su Cristo; y él reinará por los siglos de los siglos",
+    "Ahora ha venido la salvación, el poder y el reino de nuestro Dios",
+    "Los reinos del mundo han venido a ser de nuestro Dios; y él reinará para siempre"
+   ],
+   "c": "Los reinos del mundo han venido a ser de nuestro Señor y de su Cristo; y él reinará por los siglos de los siglos",
+   "src": "Apocalipsis 11:15 · RV95",
+   "quote": "El séptimo ángel tocó la trompeta, y hubo grandes voces en el cielo, que decían: Los reinos del mundo han venido a ser de nuestro Señor y de su Cristo; y él reinará por los siglos de los siglos."
+  },
+  {
+   "q": "¿Cómo llaman los veinticuatro ancianos a Dios en 11:17?",
+   "ref": "Apocalipsis 11:17",
+   "ch": 11,
+   "o": [
+    "Señor Dios Todopoderoso, el que eres, que eras y que has de venir",
+    "Señor Dios Todopoderoso, el que eras, que eres y que has de venir",
+    "Señor Dios Todopoderoso, el que eres y que eras",
+    "Señor Dios, Rey de los santos, el que eres, que eras y que has de venir"
+   ],
+   "c": "Señor Dios Todopoderoso, el que eres, que eras y que has de venir",
+   "src": "Apocalipsis 11:17 · RV95",
+   "quote": "diciendo: Te damos gracias, Señor Dios Todopoderoso, el que eres, que eras y que has de venir, porque has tomado tu gran poder y has reinado."
+  },
+  {
+   "q": "¿Por qué dan gracias los ancianos en 11:17?",
+   "ref": "Apocalipsis 11:17",
+   "ch": 11,
+   "o": [
+    "Porque has tomado tu gran poder y has reinado",
+    "Porque has juzgado a la gran ramera",
+    "Porque has tomado tu gran poder y has juzgado",
+    "Porque has vencido y has reinado"
+   ],
+   "c": "Porque has tomado tu gran poder y has reinado",
+   "src": "Apocalipsis 11:17 · RV95",
+   "quote": "diciendo: Te damos gracias, Señor Dios Todopoderoso, el que eres, que eras y que has de venir, porque has tomado tu gran poder y has reinado."
+  },
+  {
+   "q": "¿Qué hicieron las naciones según 11:18?",
+   "ref": "Apocalipsis 11:18",
+   "ch": 11,
+   "o": [
+    "Las naciones se airaron",
+    "Las naciones se arrepintieron",
+    "Las naciones se turbaron",
+    "Las naciones se reunieron"
+   ],
+   "c": "Las naciones se airaron",
+   "src": "Apocalipsis 11:18 · RV95",
+   "quote": "Las naciones se airaron y tu ira ha venido: el tiempo de juzgar a los muertos, de dar el galardón a tus siervos los profetas, a los santos y a los que temen tu nombre, a los pequeños y a los grandes, y de destruir a los que destruyen la tierra."
+  },
+  {
+   "q": "¿De quiénes es el tiempo de juzgar, según 11:18?",
+   "ref": "Apocalipsis 11:18",
+   "ch": 11,
+   "o": [
+    "A los muertos",
+    "A los vivos y a los muertos",
+    "A las naciones",
+    "A los moradores de la tierra"
+   ],
+   "c": "A los muertos",
+   "src": "Apocalipsis 11:18 · RV95",
+   "quote": "Las naciones se airaron y tu ira ha venido: el tiempo de juzgar a los muertos, de dar el galardón a tus siervos los profetas, a los santos y a los que temen tu nombre, a los pequeños y a los grandes, y de destruir a los que destruyen la tierra."
+  },
+  {
+   "q": "¿A quiénes se dará el galardón, según 11:18?",
+   "ref": "Apocalipsis 11:18",
+   "ch": 11,
+   "o": [
+    "A tus siervos los profetas, a los santos y a los que temen tu nombre, a los pequeños y a los grandes",
+    "A tus siervos los apóstoles, a los santos y a los que temen tu nombre",
+    "A tus siervos los profetas y a los mártires, a los pequeños y a los grandes",
+    "A los santos y a los que guardan tus mandamientos, a los pequeños y a los grandes"
+   ],
+   "c": "A tus siervos los profetas, a los santos y a los que temen tu nombre, a los pequeños y a los grandes",
+   "src": "Apocalipsis 11:18 · RV95",
+   "quote": "Las naciones se airaron y tu ira ha venido: el tiempo de juzgar a los muertos, de dar el galardón a tus siervos los profetas, a los santos y a los que temen tu nombre, a los pequeños y a los grandes, y de destruir a los que destruyen la tierra."
+  },
+  {
+   "q": "¿A quiénes destruirá Dios según 11:18?",
+   "ref": "Apocalipsis 11:18",
+   "ch": 11,
+   "o": [
+    "A los que destruyen la tierra",
+    "A los que adoran a la bestia",
+    "A los que blasfeman su nombre",
+    "A los que corrompen la tierra"
+   ],
+   "c": "A los que destruyen la tierra",
+   "src": "Apocalipsis 11:18 · RV95",
+   "quote": "Las naciones se airaron y tu ira ha venido: el tiempo de juzgar a los muertos, de dar el galardón a tus siervos los profetas, a los santos y a los que temen tu nombre, a los pequeños y a los grandes, y de destruir a los que destruyen la tierra."
+  },
+  {
+   "q": "¿Qué se dejó ver en el templo de Dios abierto en el cielo?",
+   "ref": "Apocalipsis 11:19",
+   "ch": 11,
+   "o": [
+    "El Arca de su pacto",
+    "El altar de oro",
+    "Las siete lámparas de fuego",
+    "El candelabro de oro"
+   ],
+   "c": "El Arca de su pacto",
+   "src": "Apocalipsis 11:19 · RV95",
+   "quote": "El templo de Dios fue abierto en el cielo, y el Arca de su pacto se dejó ver en el templo. Hubo relámpagos, voces, truenos, un terremoto y granizo grande.",
+   "note": "El arca contiene la ley de Dios: en el lugar santísimo del santuario celestial (ver El Conflicto de los Siglos, cap. 24)."
+  },
+  {
+   "q": "¿Qué hubo cuando se abrió el templo de Dios en el cielo?",
+   "ref": "Apocalipsis 11:19",
+   "ch": 11,
+   "o": [
+    "Relámpagos, voces, truenos, un terremoto y granizo grande",
+    "Truenos, voces, relámpagos y un terremoto",
+    "Relámpagos, voces, truenos, un gran terremoto y fuego",
+    "Relámpagos, truenos, voces y granizo grande"
+   ],
+   "c": "Relámpagos, voces, truenos, un terremoto y granizo grande",
+   "src": "Apocalipsis 11:19 · RV95",
+   "quote": "El templo de Dios fue abierto en el cielo, y el Arca de su pacto se dejó ver en el templo. Hubo relámpagos, voces, truenos, un terremoto y granizo grande."
+  },
+  {
+   "q": "¿Cómo estaba vestida la mujer que apareció en el cielo?",
+   "ref": "Apocalipsis 12:1",
+   "ch": 12,
+   "o": [
+    "Vestida del sol",
+    "Vestida de lino fino",
+    "Vestida de ropas blancas",
+    "Vestida de púrpura y escarlata"
+   ],
+   "c": "Vestida del sol",
+   "src": "Apocalipsis 12:1 · RV95",
+   "quote": "Apareció en el cielo una gran señal: una mujer vestida del sol, con la luna debajo de sus pies y sobre su cabeza una corona de doce estrellas."
+  },
+  {
+   "q": "¿Qué tenía la mujer debajo de sus pies y sobre su cabeza?",
+   "ref": "Apocalipsis 12:1",
+   "ch": 12,
+   "o": [
+    "La luna debajo de sus pies y sobre su cabeza una corona de doce estrellas",
+    "La luna debajo de sus pies y sobre su cabeza una corona de siete estrellas",
+    "El sol debajo de sus pies y sobre su cabeza una corona de doce estrellas",
+    "La luna debajo de sus pies y sobre su cabeza una diadema de oro"
+   ],
+   "c": "La luna debajo de sus pies y sobre su cabeza una corona de doce estrellas",
+   "src": "Apocalipsis 12:1 · RV95",
+   "quote": "Apareció en el cielo una gran señal: una mujer vestida del sol, con la luna debajo de sus pies y sobre su cabeza una corona de doce estrellas.",
+   "note": "La mujer pura representa a la iglesia fiel de Dios."
+  },
+  {
+   "q": "¿Cómo era el gran dragón que apareció en el cielo?",
+   "ref": "Apocalipsis 12:3",
+   "ch": 12,
+   "o": [
+    "Escarlata, tenía siete cabezas y diez cuernos, y en sus cabezas tenía siete diademas",
+    "Escarlata, tenía siete cabezas y diez cuernos, y en sus cuernos tenía diez diademas",
+    "Rojo, tenía diez cabezas y siete cuernos, y en sus cabezas siete diademas",
+    "Escarlata, tenía siete cabezas y siete cuernos, y en sus cabezas tenía diez diademas"
+   ],
+   "c": "Escarlata, tenía siete cabezas y diez cuernos, y en sus cabezas tenía siete diademas",
+   "src": "Apocalipsis 12:3 · RV95",
+   "quote": "Otra señal también apareció en el cielo: un gran dragón escarlata que tenía siete cabezas y diez cuernos, y en sus cabezas tenía siete diademas.",
+   "note": "El dragón tiene las diademas en sus CABEZAS (7); la bestia del mar (13:1) las tiene en sus CUERNOS (10)."
+  },
+  {
+   "q": "¿Qué arrastró la cola del dragón?",
+   "ref": "Apocalipsis 12:4",
+   "ch": 12,
+   "o": [
+    "La tercera parte de las estrellas del cielo",
+    "La cuarta parte de las estrellas del cielo",
+    "La tercera parte de los ángeles del cielo",
+    "La mitad de las estrellas del cielo"
+   ],
+   "c": "La tercera parte de las estrellas del cielo",
+   "src": "Apocalipsis 12:4 · RV95",
+   "quote": "Su cola arrastró la tercera parte de las estrellas del cielo y las arrojó sobre la tierra. Y el dragón se paró frente a la mujer que estaba para dar a luz, a fin de devorar a su hijo tan pronto como naciera."
+  },
+  {
+   "q": "¿Para qué se paró el dragón frente a la mujer?",
+   "ref": "Apocalipsis 12:4",
+   "ch": 12,
+   "o": [
+    "A fin de devorar a su hijo tan pronto como naciera",
+    "A fin de matar a la mujer y a su hijo",
+    "A fin de devorar a su hijo cuando creciera",
+    "A fin de hacer guerra contra ella"
+   ],
+   "c": "A fin de devorar a su hijo tan pronto como naciera",
+   "src": "Apocalipsis 12:4 · RV95",
+   "quote": "Su cola arrastró la tercera parte de las estrellas del cielo y las arrojó sobre la tierra. Y el dragón se paró frente a la mujer que estaba para dar a luz, a fin de devorar a su hijo tan pronto como naciera."
+  },
+  {
+   "q": "¿Qué hará el hijo varón que dio a luz la mujer?",
+   "ref": "Apocalipsis 12:5",
+   "ch": 12,
+   "o": [
+    "Va a regir a todas las naciones con vara de hierro",
+    "Va a juzgar a todas las naciones con vara de hierro",
+    "Va a regir a todas las naciones con justicia",
+    "Va a regir a Israel con vara de hierro"
+   ],
+   "c": "Va a regir a todas las naciones con vara de hierro",
+   "src": "Apocalipsis 12:5 · RV95",
+   "quote": "Ella dio a luz un hijo varón, que va a regir a todas las naciones con vara de hierro; y su hijo fue arrebatado para Dios y para su trono."
+  },
+  {
+   "q": "¿Qué sucedió con el hijo varón?",
+   "ref": "Apocalipsis 12:5",
+   "ch": 12,
+   "o": [
+    "Fue arrebatado para Dios y para su trono",
+    "Fue llevado al desierto",
+    "Fue arrebatado al cielo en una nube",
+    "Fue escondido de la presencia del dragón"
+   ],
+   "c": "Fue arrebatado para Dios y para su trono",
+   "src": "Apocalipsis 12:5 · RV95",
+   "quote": "Ella dio a luz un hijo varón, que va a regir a todas las naciones con vara de hierro; y su hijo fue arrebatado para Dios y para su trono."
+  },
+  {
+   "q": "¿Por cuánto tiempo fue sustentada la mujer en el desierto según 12:6?",
+   "ref": "Apocalipsis 12:6",
+   "ch": 12,
+   "o": [
+    "Por mil doscientos sesenta días",
+    "Por cuarenta y dos meses",
+    "Por mil doscientos noventa días",
+    "Por tres días y medio"
+   ],
+   "c": "Por mil doscientos sesenta días",
+   "src": "Apocalipsis 12:6 · RV95",
+   "quote": "La mujer huyó al desierto, donde tenía un lugar preparado por Dios para ser sustentada allí por mil doscientos sesenta días."
+  },
+  {
+   "q": "¿Quiénes luchaban contra el dragón en la guerra en el cielo?",
+   "ref": "Apocalipsis 12:7",
+   "ch": 12,
+   "o": [
+    "Miguel y sus ángeles",
+    "Gabriel y sus ángeles",
+    "Miguel y los veinticuatro ancianos",
+    "El Cordero y sus ángeles"
+   ],
+   "c": "Miguel y sus ángeles",
+   "src": "Apocalipsis 12:7 · RV95",
+   "quote": "Entonces hubo una guerra en el cielo: Miguel y sus ángeles luchaban contra el dragón. Luchaban el dragón y sus ángeles,"
+  },
+  {
+   "q": "¿Qué pasó con el dragón y sus ángeles en la guerra?",
+   "ref": "Apocalipsis 12:8",
+   "ch": 12,
+   "o": [
+    "No prevalecieron ni se halló ya lugar para ellos en el cielo",
+    "No vencieron ni se halló lugar para ellos en la tierra",
+    "Fueron atados en el abismo",
+    "No prevalecieron y fueron lanzados al lago de fuego"
+   ],
+   "c": "No prevalecieron ni se halló ya lugar para ellos en el cielo",
+   "src": "Apocalipsis 12:8 · RV95",
+   "quote": "pero no prevalecieron ni se halló ya lugar para ellos en el cielo."
+  },
+  {
+   "q": "¿Con qué nombres se llama al gran dragón en 12:9?",
+   "ref": "Apocalipsis 12:9",
+   "ch": 12,
+   "o": [
+    "La serpiente antigua, que se llama Diablo y Satanás",
+    "La serpiente antigua, que se llama Lucifer y Satanás",
+    "El dragón antiguo, que se llama Diablo y Satanás",
+    "La serpiente antigua, que se llama Abadón y Satanás"
+   ],
+   "c": "La serpiente antigua, que se llama Diablo y Satanás",
+   "src": "Apocalipsis 12:9 · RV95",
+   "quote": "Y fue lanzado fuera el gran dragón, la serpiente antigua, que se llama Diablo y Satanás, el cual engaña al mundo entero. Fue arrojado a la tierra y sus ángeles fueron arrojados con él."
+  },
+  {
+   "q": "¿A quién engaña el dragón según 12:9?",
+   "ref": "Apocalipsis 12:9",
+   "ch": 12,
+   "o": [
+    "Al mundo entero",
+    "A las naciones",
+    "A los moradores de la tierra",
+    "A los reyes de la tierra"
+   ],
+   "c": "Al mundo entero",
+   "src": "Apocalipsis 12:9 · RV95",
+   "quote": "Y fue lanzado fuera el gran dragón, la serpiente antigua, que se llama Diablo y Satanás, el cual engaña al mundo entero. Fue arrojado a la tierra y sus ángeles fueron arrojados con él."
+  },
+  {
+   "q": "¿Por qué dice la gran voz que ha venido la salvación en 12:10?",
+   "ref": "Apocalipsis 12:10",
+   "ch": 12,
+   "o": [
+    "Porque ha sido expulsado el acusador de nuestros hermanos",
+    "Porque ha sido vencido el acusador de nuestros hermanos",
+    "Porque ha sido atado el dragón por mil años",
+    "Porque ha sido juzgada la gran ramera"
+   ],
+   "c": "Porque ha sido expulsado el acusador de nuestros hermanos",
+   "src": "Apocalipsis 12:10 · RV95",
+   "quote": "Entonces oí una gran voz en el cielo, que decía: Ahora ha venido la salvación, el poder y el reino de nuestro Dios y la autoridad de su Cristo, porque ha sido expulsado el acusador de nuestros hermanos, el que los acusaba delante de nuestro Dios día y noche."
+  },
+  {
+   "q": "¿Cuándo acusaba el acusador a nuestros hermanos?",
+   "ref": "Apocalipsis 12:10",
+   "ch": 12,
+   "o": [
+    "Delante de nuestro Dios día y noche",
+    "Delante del trono día y noche",
+    "Delante de nuestro Dios sin cesar",
+    "Delante de los ángeles día y noche"
+   ],
+   "c": "Delante de nuestro Dios día y noche",
+   "src": "Apocalipsis 12:10 · RV95",
+   "quote": "Entonces oí una gran voz en el cielo, que decía: Ahora ha venido la salvación, el poder y el reino de nuestro Dios y la autoridad de su Cristo, porque ha sido expulsado el acusador de nuestros hermanos, el que los acusaba delante de nuestro Dios día y noche."
+  },
+  {
+   "q": "¿Por medio de qué vencieron los hermanos al acusador?",
+   "ref": "Apocalipsis 12:11",
+   "ch": 12,
+   "o": [
+    "Por medio de la sangre del Cordero y de la palabra del testimonio de ellos",
+    "Por medio de la sangre del Cordero y de la fe de Jesús",
+    "Por medio de la palabra de Dios y del testimonio de Jesucristo",
+    "Por medio de la sangre del Cordero y de sus oraciones"
+   ],
+   "c": "Por medio de la sangre del Cordero y de la palabra del testimonio de ellos",
+   "src": "Apocalipsis 12:11 · RV95",
+   "quote": "Ellos lo han vencido por medio de la sangre del Cordero y de la palabra del testimonio de ellos, que menospreciaron sus vidas hasta la muerte."
+  },
+  {
+   "q": "¿Cómo trataron los hermanos sus vidas?",
+   "ref": "Apocalipsis 12:11",
+   "ch": 12,
+   "o": [
+    "Menospreciaron sus vidas hasta la muerte",
+    "Entregaron sus vidas hasta la muerte",
+    "No amaron sus vidas",
+    "Perdieron sus vidas por causa del Cordero"
+   ],
+   "c": "Menospreciaron sus vidas hasta la muerte",
+   "src": "Apocalipsis 12:11 · RV95",
+   "quote": "Ellos lo han vencido por medio de la sangre del Cordero y de la palabra del testimonio de ellos, que menospreciaron sus vidas hasta la muerte."
+  },
+  {
+   "q": "¿Por qué hay ¡ay! para los moradores de la tierra y del mar?",
+   "ref": "Apocalipsis 12:12",
+   "ch": 12,
+   "o": [
+    "Porque el diablo ha descendido a vosotros con gran ira, sabiendo que tiene poco tiempo",
+    "Porque el diablo ha descendido a vosotros con gran poder, sabiendo que tiene poco tiempo",
+    "Porque el dragón ha sido arrojado a la tierra con sus ángeles",
+    "Porque el diablo ha descendido a vosotros con gran ira, sabiendo que su fin está cerca"
+   ],
+   "c": "Porque el diablo ha descendido a vosotros con gran ira, sabiendo que tiene poco tiempo",
+   "src": "Apocalipsis 12:12 · RV95",
+   "quote": "Por lo cual alegraos, cielos, y los que moráis en ellos. ¡Ay de los moradores de la tierra y del mar!, porque el diablo ha descendido a vosotros con gran ira, sabiendo que tiene poco tiempo."
+  },
+  {
+   "q": "¿Qué se le dio a la mujer para volar al desierto?",
+   "ref": "Apocalipsis 12:14",
+   "ch": 12,
+   "o": [
+    "Las dos alas de la gran águila",
+    "Las alas de un águila",
+    "Las dos alas de una paloma",
+    "Las cuatro alas de la gran águila"
+   ],
+   "c": "Las dos alas de la gran águila",
+   "src": "Apocalipsis 12:14 · RV95",
+   "quote": "Pero se le dieron a la mujer las dos alas de la gran águila para que volara de delante de la serpiente al desierto, a su lugar, donde es sustentada por un tiempo, tiempos y la mitad de un tiempo."
+  },
+  {
+   "q": "¿Por cuánto tiempo es sustentada la mujer según 12:14?",
+   "ref": "Apocalipsis 12:14",
+   "ch": 12,
+   "o": [
+    "Por un tiempo, tiempos y la mitad de un tiempo",
+    "Por mil doscientos sesenta días",
+    "Por cuarenta y dos meses",
+    "Por tiempo, tiempos y medio tiempo"
+   ],
+   "c": "Por un tiempo, tiempos y la mitad de un tiempo",
+   "src": "Apocalipsis 12:14 · RV95",
+   "quote": "Pero se le dieron a la mujer las dos alas de la gran águila para que volara de delante de la serpiente al desierto, a su lugar, donde es sustentada por un tiempo, tiempos y la mitad de un tiempo."
+  },
+  {
+   "q": "¿Qué arrojó la serpiente de su boca tras la mujer?",
+   "ref": "Apocalipsis 12:15",
+   "ch": 12,
+   "o": [
+    "Agua como un río",
+    "Fuego y humo",
+    "Agua como un mar",
+    "Un río de fuego"
+   ],
+   "c": "Agua como un río",
+   "src": "Apocalipsis 12:15 · RV95",
+   "quote": "Y la serpiente arrojó de su boca, tras la mujer, agua como un río, para que fuera arrastrada por el río."
+  },
+  {
+   "q": "¿Cómo ayudó la tierra a la mujer?",
+   "ref": "Apocalipsis 12:16",
+   "ch": 12,
+   "o": [
+    "La tierra abrió su boca y se tragó el río",
+    "La tierra se abrió y escondió a la mujer",
+    "La tierra absorbió el agua del mar",
+    "La tierra abrió su boca y se tragó al dragón"
+   ],
+   "c": "La tierra abrió su boca y se tragó el río",
+   "src": "Apocalipsis 12:16 · RV95",
+   "quote": "Pero la tierra ayudó a la mujer, pues la tierra abrió su boca y se tragó el río que el dragón había echado de su boca.",
+   "note": "En la interpretación adventista, la tierra que ayuda a la mujer es el territorio poco poblado de América, refugio para los perseguidos."
+  },
+  {
+   "q": "¿Contra quiénes se fue a hacer la guerra el dragón?",
+   "ref": "Apocalipsis 12:17",
+   "ch": 12,
+   "o": [
+    "Contra el resto de la descendencia de ella",
+    "Contra el hijo varón de ella",
+    "Contra los dos testigos",
+    "Contra los santos del Altísimo"
+   ],
+   "c": "Contra el resto de la descendencia de ella",
+   "src": "Apocalipsis 12:17 · RV95",
+   "quote": "Entonces el dragón se llenó de ira contra la mujer y se fue a hacer la guerra contra el resto de la descendencia de ella, contra los que guardan los mandamientos de Dios y tienen el testimonio de Jesucristo."
+  },
+  {
+   "q": "¿Cómo se describe al resto de la descendencia de la mujer?",
+   "ref": "Apocalipsis 12:17",
+   "ch": 12,
+   "o": [
+    "Los que guardan los mandamientos de Dios y tienen el testimonio de Jesucristo",
+    "Los que guardan los mandamientos de Dios y la fe de Jesús",
+    "Los que guardan la palabra de Dios y tienen el testimonio de Jesucristo",
+    "Los que guardan los mandamientos de Dios y tienen el sello del Dios vivo"
+   ],
+   "c": "Los que guardan los mandamientos de Dios y tienen el testimonio de Jesucristo",
+   "src": "Apocalipsis 12:17 · RV95",
+   "quote": "Entonces el dragón se llenó de ira contra la mujer y se fue a hacer la guerra contra el resto de la descendencia de ella, contra los que guardan los mandamientos de Dios y tienen el testimonio de Jesucristo.",
+   "note": "Compárese con 14:12: «los que guardan los mandamientos de Dios y la fe de Jesús». En 19:10 «el testimonio de Jesús es el espíritu de la profecía»."
+  }
+ ]
+};</script>
+<script src="../assets/quiz.js?v=c0fba269"></script>
+</body>
+</html>

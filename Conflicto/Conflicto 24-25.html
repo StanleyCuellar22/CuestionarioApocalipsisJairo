@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>El Conflicto de los Siglos Capítulos 24 y 25 · Club Jabnia</title>
+<link rel="stylesheet" href="../assets/quiz.css?v=c0fba269">
+</head>
+<body>
+<main class="quiz" id="quiz">
+  <header class="topbar">
+    <a class="icon-btn" href="../index.html" aria-label="Salir al menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div class="progress" id="progress" role="progressbar" aria-label="Progreso" aria-valuemin="0"><div class="progress-fill" id="progress-fill"></div></div>
+    <span class="streak" id="streak" title="Racha de respuestas correctas"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 3.5 5 6.2 5 11a5 5 0 0 1-10 0c0-2.2 1-3.9 2.3-5.2.2 1.7 1 2.9 2.2 3.4C11 8.6 11.3 5 12 2z"/></svg><span id="streak-n">0</span></span>
+    <span class="counter" id="counter"></span>
+  </header>
+  <section class="question-wrap" aria-live="polite">
+    <h1 class="question" id="question"></h1>
+    <span class="question-ref" id="question-ref"></span>
+  </section>
+  <div class="options" id="options" role="group" aria-label="Opciones de respuesta"></div>
+</main>
+
+<div class="sheet" id="sheet" role="status" aria-live="polite"><div class="sheet-inner">
+  <div class="sheet-head"><span class="badge" id="sheet-badge"></span><span class="sheet-title" id="sheet-title"></span></div>
+  <p class="sheet-answer" id="sheet-answer"></p>
+  <div class="source" id="sheet-source"></div>
+  <button class="btn ok" id="continue" type="button">Continuar</button>
+</div></div>
+
+<main class="results" id="results" hidden>
+  <div class="results-hero">
+    <h1 class="results-title" id="results-title" tabindex="-1">El Conflicto de los Siglos Capítulos 24 y 25</h1>
+    <p class="results-msg" id="r-msg"></p>
+  </div>
+  <div class="stats">
+    <div class="stat s1"><div class="stat-label">Puntaje</div><div class="stat-value" id="r-score"></div></div>
+    <div class="stat s2"><div class="stat-label">Acierto</div><div class="stat-value" id="r-pct"></div></div>
+    <div class="stat s3"><div class="stat-label">Mejor racha</div><div class="stat-value" id="r-streak"></div></div>
+  </div>
+  <div class="chapters" id="r-chapters"></div>
+  <div class="actions">
+    <button class="btn" id="retry-missed" type="button">Repasar las falladas</button>
+    <button class="btn ghost" id="restart" type="button">Empezar de nuevo</button>
+    <a class="back-link" href="../index.html">Volver al menú</a>
+  </div>
+  <section class="review" id="review"></section>
+</main>
+<script>window.QUIZ = {
+ "id": "cs24-25",
+ "title": "El Conflicto de los Siglos Capítulos 24 y 25",
+ "chapterLabel": "Cap.",
+ "questions": [
+  {
+   "q": "¿Qué pasaje bíblico había sido el fundamento y el pilar central de la fe adventista?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Daniel 8:14",
+    "Daniel 7:13",
+    "Apocalipsis 14:6, 7",
+    "Daniel 9:25"
+   ],
+   "c": "Daniel 8:14",
+   "src": "El conflicto de los siglos · cap. 24, pág. 395",
+   "quote": "El pasaje biblico que más que ninguno había sido el fundamento y el pilar central de la fe adventista era la declaración: “Hasta dos mil y trescientas tardes y mañanas; entonces será purificado el santuario”. Daniel 8:14"
+  },
+  {
+   "q": "¿Cómo era repetida por miles de bocas la profecía de Daniel 8:14?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Como santo y seña de su fe",
+    "Como lema de su esperanza",
+    "Como estandarte de su fe",
+    "Como clamor de su movimiento"
+   ],
+   "c": "Como santo y seña de su fe",
+   "src": "El conflicto de los siglos · cap. 24, pág. 395",
+   "quote": "La profecía que encerraban era repetida como santo y seña de su fe por miles de bocas."
+  },
+  {
+   "q": "¿Cuándo había quedado demostrado que terminaban los días proféticos?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "En el otoño del año 1844",
+    "En la primavera del año 1844",
+    "En el verano del año 1844",
+    "En el otoño del año 1843"
+   ],
+   "c": "En el otoño del año 1844",
+   "src": "El conflicto de los siglos · cap. 24, pág. 395",
+   "quote": "Había quedado demostrado que aquellos días proféticos terminaban en el otoño del año 1844."
+  },
+  {
+   "q": "¿Qué creían los adventistas, en común con el resto del mundo cristiano, que era el santuario?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "La tierra, o alguna parte de ella",
+    "El templo de Jerusalén",
+    "La iglesia cristiana",
+    "El cielo, o alguna parte de él"
+   ],
+   "c": "La tierra, o alguna parte de ella",
+   "src": "El conflicto de los siglos · cap. 24, pág. 395",
+   "quote": "En común con el resto del mundo cristiano, los adventistas creían entonces que la tierra, o alguna parte de ella, era el santuario."
+  },
+  {
+   "q": "¿Qué entendían que era la purificación del santuario?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "La purificación de la tierra por medio del fuego del último y supremo día",
+    "La purificación de la iglesia por medio de la persecución",
+    "La destrucción de Jerusalén por los romanos",
+    "La purificación de los creyentes por el bautismo del Espíritu"
+   ],
+   "c": "La purificación de la tierra por medio del fuego del último y supremo día",
+   "src": "El conflicto de los siglos · cap. 24, pág. 395",
+   "quote": "Entendían que la purificación del santuario era la purificación de la tierra por medio del fuego del último y supremo día, y que ello se verificaría en el segundo advenimiento."
+  },
+  {
+   "q": "¿Cuándo comenzaron los 2.300 días?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "En el otoño del año 457 a. C.",
+    "En la primavera del año 457 a. C.",
+    "En el otoño del año 538 a. C.",
+    "En el año 27 de nuestra era"
+   ],
+   "c": "En el otoño del año 457 a. C.",
+   "src": "El conflicto de los siglos · cap. 24, pág. 395",
+   "quote": "Se había comprobado que los 2.300 días principiaron cuando entró en vigor el decreto de Artajerjes ordenando la restauración y edificación de Jerusalén, en el otoño del año 457 a. C."
+  },
+  {
+   "q": "¿El decreto de qué rey marcó el inicio de los 2.300 días?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Artajerjes",
+    "Ciro",
+    "Darío",
+    "Nabucodonosor"
+   ],
+   "c": "Artajerjes",
+   "src": "El conflicto de los siglos · cap. 24, pág. 395",
+   "quote": "Se había comprobado que los 2.300 días principiaron cuando entró en vigor el decreto de Artajerjes ordenando la restauración y edificación de Jerusalén"
+  },
+  {
+   "q": "¿Qué acontecimientos del año 27 de nuestra era cumplieron las 69 semanas?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "El bautismo de Cristo y su unción por el Espíritu Santo",
+    "El nacimiento de Cristo y la visita de los magos",
+    "La crucifixión y la resurrección de Cristo",
+    "La predicación de Juan el Bautista"
+   ],
+   "c": "El bautismo de Cristo y su unción por el Espíritu Santo",
+   "src": "El conflicto de los siglos · cap. 24, pág. 396",
+   "quote": "y el bautismo de Cristo y su unción por el Espíritu Santo, en el año 27 de nuestra era, cumplían exactamente la predicción."
+  },
+  {
+   "q": "¿Cuándo fue crucificado Cristo, según el capítulo?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "En la primavera del año 31",
+    "En el otoño del año 31",
+    "En la primavera del año 34",
+    "En la primavera del año 27"
+   ],
+   "c": "En la primavera del año 31",
+   "src": "El conflicto de los siglos · cap. 24, pág. 396",
+   "quote": "Tres años y medio después de su bautismo, Cristo fue crucificado, en la primavera del año 31."
+  },
+  {
+   "q": "¿En qué año se volvieron los apóstoles hacia los gentiles?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "En el año 34 de nuestra era",
+    "En el año 31 de nuestra era",
+    "En el año 70 de nuestra era",
+    "En el año 27 de nuestra era"
+   ],
+   "c": "En el año 34 de nuestra era",
+   "src": "El conflicto de los siglos · cap. 24, pág. 396",
+   "quote": "Al fin del período, la nación selló su rechazamiento de Cristo con la persecución de sus discípulos, y los apóstoles se volvieron hacia los gentiles en el año 34 de nuestra era."
+  },
+  {
+   "q": "Terminados los primeros 490 años, ¿cuántos años quedaban aún de los 2.300?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "1.810 años",
+    "1.800 años",
+    "1.260 años",
+    "1.844 años"
+   ],
+   "c": "1.810 años",
+   "src": "El conflicto de los siglos · cap. 24, pág. 396",
+   "quote": "Habiendo terminado entonces los 490 primeros años de los 2.300, quedaban aún 1.810 años. Contando desde el año 34, 1.810 años llegan a 1844."
+  },
+  {
+   "q": "En el cálculo de los 2.300 días, ¿qué era lo único que no parecía armonioso?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Que en 1844 no se veía acontecimiento alguno que correspondiese a la purificación del santuario",
+    "Que el decreto de Artajerjes no tenía fecha segura",
+    "Que las setenta semanas no coincidían con el bautismo de Cristo",
+    "Que los 2.300 días debían terminar en 1843"
+   ],
+   "c": "Que en 1844 no se veía acontecimiento alguno que correspondiese a la purificación del santuario",
+   "src": "El conflicto de los siglos · cap. 24, pág. 396",
+   "quote": "En ese cálculo, todo era claro y armonioso, menos la circunstancia de que en 1844 no se veía acontecimiento alguno que correspondiese a la purificación del santuario."
+  },
+  {
+   "q": "Al no encontrar error en sus cálculos, ¿qué fueron inducidos a examinar más de cerca?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "La cuestión del santuario",
+    "Los cálculos de las setenta semanas",
+    "La fecha del decreto de Artajerjes",
+    "La profecía de Daniel 2"
+   ],
+   "c": "La cuestión del santuario",
+   "src": "El conflicto de los siglos · cap. 24, pág. 396",
+   "quote": "Como no encontraran ninguno en sus cálculos de los períodos proféticos, fueron inducidos a examinar más de cerca la cuestión del santuario."
+  },
+  {
+   "q": "¿Qué había sido la orden dada a Moisés mientras estaba en el monte con Dios?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Me harán un santuario, para que yo habite en medio de ellos",
+    "Me harán un templo, para que yo habite en medio de ellos",
+    "Me harán un tabernáculo, para que yo more entre ellos",
+    "Me harán un santuario, para que yo reine en medio de ellos"
+   ],
+   "c": "Me harán un santuario, para que yo habite en medio de ellos",
+   "src": "El conflicto de los siglos · cap. 24, pág. 397",
+   "quote": "“Me harán un santuario, para que yo habite en medio de ellos” (Éxodo 25:8, VM), había sido la orden dada a Moisés mientras estaba en el monte con Dios."
+  },
+  {
+   "q": "¿En qué consistían las paredes del tabernáculo?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "En tablones ricamente revestidos de oro y asegurados en basas de plata",
+    "En tablones ricamente revestidos de plata y asegurados en basas de bronce",
+    "En piedras labradas revestidas de oro",
+    "En tablones de cedro asegurados en basas de oro"
+   ],
+   "c": "En tablones ricamente revestidos de oro y asegurados en basas de plata",
+   "src": "El conflicto de los siglos · cap. 24, pág. 397",
+   "quote": "Sus paredes consistían en tablones ricamente revestidos de oro y asegurados en basas de plata"
+  },
+  {
+   "q": "¿Qué había en el atrio exterior del tabernáculo?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "El altar del holocausto",
+    "El altar del incienso",
+    "La mesa de los panes de la proposición",
+    "El candelabro de oro"
+   ],
+   "c": "El altar del holocausto",
+   "src": "El conflicto de los siglos · cap. 24, pág. 397",
+   "quote": "A más del atrio exterior, donde se encontraba el altar del holocausto, el tabernáculo propiamente dicho consistía en dos departamentos llamados el lugar santo y el lugar santísimo"
+  },
+  {
+   "q": "En el lugar santo, ¿hacia dónde se encontraba el candelabro?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Hacia el sur",
+    "Hacia el norte",
+    "Hacia el oriente",
+    "Ante el velo"
+   ],
+   "c": "Hacia el sur",
+   "src": "El conflicto de los siglos · cap. 24, pág. 397",
+   "quote": "En el lugar santo se encontraba hacia el sur el candelabro, con sus siete lámparas que alumbraban el santuario día y noche; hacia el norte estaba la mesa de los panes de la proposición"
+  },
+  {
+   "q": "¿Qué estaba ante el velo que separaba el lugar santo del santísimo?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "El altar de oro para el incienso",
+    "La mesa de los panes de la proposición",
+    "El arca del pacto",
+    "El candelabro de siete lámparas"
+   ],
+   "c": "El altar de oro para el incienso",
+   "src": "El conflicto de los siglos · cap. 24, pág. 397",
+   "quote": "y ante el velo que separaba el lugar santo del santísimo estaba el altar de oro para el incienso, del cual ascendía diariamente a Dios una nube de sahumerio junto con las oraciones de Israel."
+  },
+  {
+   "q": "¿Qué era el arca que se encontraba en el lugar santísimo?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Cofre de madera preciosa cubierta de oro",
+    "Cofre de oro macizo",
+    "Cofre de madera de cedro cubierto de plata",
+    "Cofre de madera preciosa cubierta de bronce"
+   ],
+   "c": "Cofre de madera preciosa cubierta de oro",
+   "src": "El conflicto de los siglos · cap. 24, pág. 398",
+   "quote": "En el lugar santísimo se encontraba el arca, cofre de madera preciosa cubierta de oro, depósito de las dos tablas de piedra sobre las cuales Dios había grabado la ley de los Diez Mandamientos."
+  },
+  {
+   "q": "¿Cómo describe el capítulo al propiciatorio?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Verdadera maravilla artística, coronada por dos querubines",
+    "Obra maestra de la sabiduría humana, coronada por siete querubines",
+    "Cubierta sencilla de madera de acacia",
+    "Verdadera maravilla artística, rodeada por cuatro querubines"
+   ],
+   "c": "Verdadera maravilla artística, coronada por dos querubines",
+   "src": "El conflicto de los siglos · cap. 24, pág. 398",
+   "quote": "estaba el propiciatorio, verdadera maravilla artística, coronada por dos querubines, uno en cada extremo y todo de oro macizo."
+  },
+  {
+   "q": "¿Hasta cuándo subsistió el santuario terrenal?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Hasta su destrucción por los romanos, en el año 70 de nuestra era",
+    "Hasta la muerte de Cristo, en el año 31 de nuestra era",
+    "Hasta su destrucción por los babilonios",
+    "Hasta el año 34 de nuestra era"
+   ],
+   "c": "Hasta su destrucción por los romanos, en el año 70 de nuestra era",
+   "src": "El conflicto de los siglos · cap. 24, pág. 398",
+   "quote": "El santuario subsistió así—menos durante el plazo en que permaneció en ruinas en tiempo de Daniel—hasta su destrucción por los romanos, en el año 70 de nuestra era."
+  },
+  {
+   "q": "¿Qué implica el uso de la palabra “también” en Hebreos 9:1?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Que San Pablo ha hecho antes mención de este santuario",
+    "Que hay dos santuarios en la tierra",
+    "Que el primer pacto no tenía santuario",
+    "Que San Pablo se refiere al templo de Salomón"
+   ],
+   "c": "Que San Pablo ha hecho antes mención de este santuario",
+   "src": "El conflicto de los siglos · cap. 24, pág. 398",
+   "quote": "El uso de la palabra “también” implica que San Pablo ha hecho antes mención de este santuario."
+  },
+  {
+   "q": "¿Quién asentó el santuario del nuevo pacto?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Por el Señor, no por el hombre",
+    "Por Moisés, por orden de Dios",
+    "Por Salomón, conforme al modelo",
+    "Por el hombre, conforme al modelo celestial"
+   ],
+   "c": "Por el Señor, no por el hombre",
+   "src": "El conflicto de los siglos · cap. 24, pág. 398",
+   "quote": "El santuario del primer pacto fue asentado por el hombre, construído por Moisés; este segundo es asentado por el Señor, no por el hombre."
+  },
+  {
+   "q": "¿Qué es el santuario celestial en relación con el santuario edificado por Moisés?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "El gran modelo, del cual el santuario edificado por Moisés no era más que trasunto",
+    "Una copia perfeccionada del santuario de Moisés",
+    "Un símbolo de la iglesia cristiana",
+    "El cumplimiento del templo de Salomón"
+   ],
+   "c": "El gran modelo, del cual el santuario edificado por Moisés no era más que trasunto",
+   "src": "El conflicto de los siglos · cap. 24, pág. 399",
+   "quote": "El santuario celestial, en el cual Jesús ministra, es el gran modelo, del cual el santuario edificado por Moisés no era más que trasunto."
+  },
+  {
+   "q": "¿Qué era la santa Shekina?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "La manifestación visible de la gloria de Dios",
+    "La nube que guiaba a Israel en el desierto",
+    "El velo que separaba los dos departamentos",
+    "El fuego que ardía sobre el altar"
+   ],
+   "c": "La manifestación visible de la gloria de Dios",
+   "src": "El conflicto de los siglos · cap. 24, pág. 399",
+   "quote": "Y más allá del segundo velo estaba la santa Shekina, la manifestación visible de la gloria de Dios, ante la cual solo el sumo sacerdote podía entrar y sobrevivir."
+  },
+  {
+   "q": "¿Qué representan los dos departamentos del santuario terrenal?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Los lugares santos del santuario celestial",
+    "El Antiguo y el Nuevo Testamento",
+    "La justicia y la misericordia",
+    "La iglesia judía y la iglesia cristiana"
+   ],
+   "c": "Los lugares santos del santuario celestial",
+   "src": "El conflicto de los siglos · cap. 24, pág. 400",
+   "quote": "Los lugares santos del santuario celestial están representados por los dos departamentos del santuario terrenal."
+  },
+  {
+   "q": "¿Qué vio Juan cuando “fue abierto el templo de Dios” (Apocalipsis 11:19)?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "El arca de su pacto",
+    "Siete lámparas de fuego",
+    "El altar de oro",
+    "El trono y el arco iris"
+   ],
+   "c": "El arca de su pacto",
+   "src": "El conflicto de los siglos · cap. 24, pág. 400",
+   "quote": "De nuevo, “fue abierto el templo de Dios” (Apocalipsis 11:19, VM), y miró hacia adentro del velo interior, el lugar santísimo. Allí vio “el arca de su pacto”"
+  },
+  {
+   "q": "¿Qué representa el arca con las tablas de la ley cubierta con el propiciatorio?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "La unión de la justicia y de la misericordia en el plan de la redención humana",
+    "La unión del Antiguo y del Nuevo Pacto",
+    "La separación entre Dios y el pecador",
+    "La unión de la fe y las obras"
+   ],
+   "c": "La unión de la justicia y de la misericordia en el plan de la redención humana",
+   "src": "El conflicto de los siglos · cap. 24, pág. 400",
+   "quote": "Así se representa la unión de la justicia y de la misericordia en el plan de la redención humana."
+  },
+  {
+   "q": "¿Qué representaban los querubines que miraban reverentemente hacia el propiciatorio?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "El interés con el cual las huestes celestiales contemplan la obra de redención",
+    "La protección de Dios sobre su ley",
+    "Los ángeles que cayeron con Satanás",
+    "El juicio que se lleva a cabo en el cielo"
+   ],
+   "c": "El interés con el cual las huestes celestiales contemplan la obra de redención",
+   "src": "El conflicto de los siglos · cap. 24, pág. 400",
+   "quote": "representaban el interés con el cual las huestes celestiales contemplan la obra de redención."
+  },
+  {
+   "q": "Según Efesios 2:20, ¿cómo señala Pablo a Cristo?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Como la piedra principal del ángulo",
+    "Como el fundamento de los apóstoles",
+    "Como la roca de los siglos",
+    "Como la piedra que desecharon los edificadores"
+   ],
+   "c": "Como la piedra principal del ángulo",
+   "src": "El conflicto de los siglos · cap. 24, pág. 401",
+   "quote": "El apóstol Pablo le señala como “la piedra principal del ángulo"
+  },
+  {
+   "q": "¿A quién pertenece la gloria de la redención de la raza caída?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "A Cristo",
+    "A los ángeles",
+    "A los redimidos",
+    "A la iglesia"
+   ],
+   "c": "A Cristo",
+   "src": "El conflicto de los siglos · cap. 24, pág. 401",
+   "quote": "Es a Cristo a quien pertenece la gloria de la redención de la raza caída."
+  },
+  {
+   "q": "Según el capítulo, ¿cuándo le dará el Señor Dios el trono de David su padre?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Solo cuando su obra mediadora haya terminado",
+    "Cuando ascendió al cielo",
+    "Al terminar los 2.300 días",
+    "Cuando comenzó su ministerio en el lugar santo"
+   ],
+   "c": "Solo cuando su obra mediadora haya terminado",
+   "src": "El conflicto de los siglos · cap. 24, pág. 401",
+   "quote": "Solo cuando su obra mediadora haya terminado, “le dará el Señor Dios el trono de David su padre”, un reino del que “no habrá fin”."
+  },
+  {
+   "q": "¿Qué abogan en favor del hombre caído?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Las manos heridas, el costado abierto, los pies desgarrados",
+    "Las oraciones de los santos y el incienso",
+    "Los ángeles que ministran delante del trono",
+    "La ley y los profetas"
+   ],
+   "c": "Las manos heridas, el costado abierto, los pies desgarrados",
+   "src": "El conflicto de los siglos · cap. 24, pág. 401",
+   "quote": "Las manos heridas, el costado abierto, los pies desgarrados, abogan en favor del hombre caído"
+  },
+  {
+   "q": "¿A qué se refiere en primer lugar la palabra “santuario” tal cual la usa la Biblia?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Al tabernáculo que construyó Moisés",
+    "Al verdadero tabernáculo en el cielo",
+    "A la tierra",
+    "A la iglesia de Dios"
+   ],
+   "c": "Al tabernáculo que construyó Moisés",
+   "src": "El conflicto de los siglos · cap. 24, pág. 402",
+   "quote": "La palabra “santuario”, tal cual la usa la Biblia, se refiere, en primer lugar, al tabernáculo que construyó Moisés, como figura o imagen de las cosas celestiales"
+  },
+  {
+   "q": "¿Cuándo terminó el ritual típico?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Muerto Cristo",
+    "Con la destrucción de Jerusalén",
+    "En el año 34",
+    "En 1844"
+   ],
+   "c": "Muerto Cristo",
+   "src": "El conflicto de los siglos · cap. 24, pág. 402",
+   "quote": "Muerto Cristo, terminó el ritual típico."
+  },
+  {
+   "q": "¿Qué es la remisión?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "El acto de quitar los pecados",
+    "El acto de perdonar al pecador",
+    "El acto de confesar los pecados",
+    "El acto de ofrecer el sacrificio"
+   ],
+   "c": "El acto de quitar los pecados",
+   "src": "El conflicto de los siglos · cap. 24, pág. 403",
+   "quote": "La remisión, o sea el acto de quitar los pecados, es la obra que debe realizarse."
+  },
+  {
+   "q": "¿En cuántas partes consistía el servicio del santuario terrenal?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "En dos partes",
+    "En tres partes",
+    "En siete partes",
+    "En una sola parte"
+   ],
+   "c": "En dos partes",
+   "src": "El conflicto de los siglos · cap. 24, pág. 403",
+   "quote": "El servicio del santuario terrenal consistía en dos partes; los sacerdotes ministraban diariamente en el lugar santo, mientras que una vez al año el sumo sacerdote efectuaba un servicio especial de expiación en el lugar santísimo, para purificar el santuario."
+  },
+  {
+   "q": "¿Dónde salpicaba el sacerdote la sangre en el servicio diario?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Ante el velo",
+    "Sobre el propiciatorio",
+    "Sobre el altar del holocausto",
+    "Sobre el arca"
+   ],
+   "c": "Ante el velo",
+   "src": "El conflicto de los siglos · cap. 24, pág. 403",
+   "quote": "la llevaba el sacerdote al lugar santo y la salpicaba ante el velo, detrás del cual estaba el arca que contenía la ley que el pecador había transgredido."
+  },
+  {
+   "q": "En el día de las expiaciones, ¿cuántos machos cabríos se llevaban a la entrada del tabernáculo?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Dos machos cabríos",
+    "Un macho cabrío",
+    "Siete machos cabríos",
+    "Dos corderos"
+   ],
+   "c": "Dos machos cabríos",
+   "src": "El conflicto de los siglos · cap. 24, pág. 404",
+   "quote": "En el día de las expiaciones se llevaban dos machos cabríos a la entrada del tabernáculo y se echaban suertes sobre ellos"
+  },
+  {
+   "q": "¿Qué debía hacer el hombre que había llevado el macho cabrío emisario antes de volver al campamento?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Lavarse y lavar sus vestidos con agua",
+    "Ofrecer un holocausto",
+    "Esperar siete días fuera del campamento",
+    "Presentarse ante el sumo sacerdote"
+   ],
+   "c": "Lavarse y lavar sus vestidos con agua",
+   "src": "El conflicto de los siglos · cap. 24, pág. 404",
+   "quote": "el hombre que lo había llevado afuera debía lavarse y lavar sus vestidos con agua antes de volver al campamento."
+  },
+  {
+   "q": "¿Cómo debía pasar el día de la expiación toda la congregación de Israel?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "En solemne humillación ante Dios, con oración, ayuno y examen profundo del corazón",
+    "En gozo y alabanza, con cánticos y ofrendas",
+    "En descanso, con lectura de la ley",
+    "En solemne humillación ante Dios, con sacrificios y holocaustos"
+   ],
+   "c": "En solemne humillación ante Dios, con oración, ayuno y examen profundo del corazón",
+   "src": "El conflicto de los siglos · cap. 24, pág. 404",
+   "quote": "toda la congregación de Israel debía pasar el día en solemne humillación ante Dios, con oración, ayuno y examen profundo del corazón."
+  },
+  {
+   "q": "Según el servicio típico, ¿qué hacía la sangre de la víctima?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Solo proveía un medio para transferirlo al santuario",
+    "Borraba el pecado completamente",
+    "Libraba al pecador de la condenación de la ley",
+    "Purificaba el corazón del pecador"
+   ],
+   "c": "Solo proveía un medio para transferirlo al santuario",
+   "src": "El conflicto de los siglos · cap. 24, pág. 404",
+   "quote": "Se aceptaba un substituto en lugar del pecador; pero la sangre de la víctima no borraba el pecado. Solo proveía un medio para transferirlo al santuario."
+  },
+  {
+   "q": "¿Durante cuánto tiempo siguió efectuándose el ministerio de Cristo en el primer departamento?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Durante dieciocho siglos",
+    "Durante diecinueve siglos",
+    "Durante 2.300 años",
+    "Durante mil años"
+   ],
+   "c": "Durante dieciocho siglos",
+   "src": "El conflicto de los siglos · cap. 24, pág. 405",
+   "quote": "Este ministerio siguió efectuándose durante dieciocho siglos en el primer departamento del santuario."
+  },
+  {
+   "q": "¿Qué implica la purificación del santuario?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "Una obra de investigación, una obra de juicio",
+    "Una obra de destrucción por fuego",
+    "Una obra de restauración del templo",
+    "Una obra de predicación al mundo"
+   ],
+   "c": "Una obra de investigación, una obra de juicio",
+   "src": "El conflicto de los siglos · cap. 24, pág. 406",
+   "quote": "La purificación del santuario implica por lo tanto una obra de investigación, una obra de juicio."
+  },
+  {
+   "q": "¿Qué simbolizaba el macho cabrío para Azazel?",
+   "ref": "El conflicto de los siglos, cap. 24",
+   "ch": 24,
+   "o": [
+    "A Satanás, autor del pecado",
+    "A Cristo, nuestro sustituto",
+    "Al pecador arrepentido",
+    "Al pueblo de Israel"
+   ],
+   "c": "A Satanás, autor del pecado",
+   "src": "El conflicto de los siglos · cap. 24, pág. 406",
+   "quote": "el macho cabrío simbolizaba a Satanás, autor del pecado, sobre quien serán colocados finalmente los pecados de los verdaderamente arrepentidos."
+  },
+  {
+   "q": "¿Qué fue la clave que aclaró el misterio del desengaño de 1844?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "El asunto del santuario",
+    "El mensaje del tercer ángel",
+    "La parábola de las diez vírgenes",
+    "El estudio de las setenta semanas"
+   ],
+   "c": "El asunto del santuario",
+   "src": "El conflicto de los siglos · cap. 25, pág. 408",
+   "quote": "El asunto del santuario fue la clave que aclaró el misterio del desengaño de 1844."
+  },
+  {
+   "q": "¿Qué exclamaron los creyentes chasqueados, como María al lado del sepulcro?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "Se han llevado a mi Señor, y no sé dónde le han puesto",
+    "¿Dónde está mi Señor? No sé dónde le han puesto",
+    "Se han llevado al Señor, y no sabemos dónde le han puesto",
+    "Mi Señor no está aquí, ha resucitado"
+   ],
+   "c": "Se han llevado a mi Señor, y no sé dónde le han puesto",
+   "src": "El conflicto de los siglos · cap. 25, pág. 408",
+   "quote": "Como sus esperanzas fuesen chasqueadas, perdieron de vista a Jesús, y como María al lado del sepulcro, exclamaron: “Se han llevado a mi Señor, y no sé dónde le han puesto”."
+  },
+  {
+   "q": "¿Qué iluminaba la luz del santuario?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "Lo pasado, lo presente y lo porvenir",
+    "Las profecías de Daniel y Apocalipsis",
+    "El camino de la salvación",
+    "La ley y el evangelio"
+   ],
+   "c": "Lo pasado, lo presente y lo porvenir",
+   "src": "El conflicto de los siglos · cap. 25, pág. 408",
+   "quote": "La luz del santuario iluminaba lo pasado, lo presente"
+  },
+  {
+   "q": "¿Dónde estaba el error de los creyentes de 1844?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "En el acontecimiento que debía verificarse al fin de los 2.300 días",
+    "En el cómputo de los períodos proféticos",
+    "En la fecha del decreto de Artajerjes",
+    "En la interpretación de las setenta semanas"
+   ],
+   "c": "En el acontecimiento que debía verificarse al fin de los 2.300 días",
+   "src": "El conflicto de los siglos · cap. 25, pág. 408",
+   "quote": "El error no estaba en el cómputo de los períodos proféticos, sino en el acontecimiento que debía verificarse al fin de los 2.300 días."
+  },
+  {
+   "q": "Según Daniel 7:13, ¿a dónde vino Uno parecido a un hijo de hombre?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "Al Anciano de días",
+    "A la tierra",
+    "Al monte de Sion",
+    "A su pueblo"
+   ],
+   "c": "Al Anciano de días",
+   "src": "El conflicto de los siglos · cap. 25, pág. 409",
+   "quote": "“Estaba mirando en visiones de la noche, y he aquí que sobre las nubes del ciclo venía Uno parecido a un hijo de hombre; y vino”—no a la tierra, sino—“al Anciano de días"
+  },
+  {
+   "q": "¿Qué profeta predijo que “repentinamente vendrá a su templo el Señor a quien buscáis”?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "Malaquías",
+    "Zacarías",
+    "Hageo",
+    "Isaías"
+   ],
+   "c": "Malaquías",
+   "src": "El conflicto de los siglos · cap. 25, pág. 409",
+   "quote": "Esta venida está predicha también por el profeta Malaquías: “Repentinamente vendrá a su templo el Señor a quien buscáis"
+  },
+  {
+   "q": "¿Cómo deberán estar los que vivan en la tierra cuando cese la intercesión de Cristo?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "En pie en la presencia del Dios santo sin mediador",
+    "En pie en la presencia de Dios con su abogado",
+    "Sellados con el sello del Dios vivo",
+    "Reunidos en el monte de Sion"
+   ],
+   "c": "En pie en la presencia del Dios santo sin mediador",
+   "src": "El conflicto de los siglos · cap. 25, pág. 409",
+   "quote": "Los que vivan en la tierra cuando cese la intercesión de Cristo en el santuario celestial deberán estar en pie en la presencia del Dios santo sin mediador."
+  },
+  {
+   "q": "¿En qué capítulo del Apocalipsis está presentada con mayor claridad la obra especial de purificación del pueblo de Dios?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "En el capítulo 14",
+    "En el capítulo 3",
+    "En el capítulo 12",
+    "En el capítulo 7"
+   ],
+   "c": "En el capítulo 14",
+   "src": "El conflicto de los siglos · cap. 25, pág. 410",
+   "quote": "Esta obra está presentada con mayor claridad en los mensajes del capítulo 14 del Apocalipsis."
+  },
+  {
+   "q": "¿Qué parábola de Cristo representa la venida del Esposo a las bodas?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "La parábola de las diez vírgenes",
+    "La parábola de los talentos",
+    "La parábola del banquete de bodas",
+    "La parábola del siervo fiel"
+   ],
+   "c": "La parábola de las diez vírgenes",
+   "src": "El conflicto de los siglos · cap. 25, pág. 410",
+   "quote": "son descripciones del mismo acontecimiento representado también por la venida del Esposo a las bodas, descrita por Cristo en la parábola de las diez vírgenes, según Mateo 25."
+  },
+  {
+   "q": "¿Cuándo fue hecha la proclamación “¡He aquí que viene el Esposo!”?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "En el verano y otoño de 1844",
+    "En la primavera y verano de 1844",
+    "En el otoño de 1843",
+    "En el invierno de 1844"
+   ],
+   "c": "En el verano y otoño de 1844",
+   "src": "El conflicto de los siglos · cap. 25, pág. 410",
+   "quote": "En el verano y otoño de 1844 fue hecha esta proclamación: “¡He aquí que viene el Esposo!”"
+  },
+  {
+   "q": "¿Qué representa la boda?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "El acto de ser investido Cristo de la dignidad de Rey",
+    "La segunda venida de Cristo a la tierra",
+    "La unión de Cristo con su iglesia en la tierra",
+    "El comienzo del milenio"
+   ],
+   "c": "El acto de ser investido Cristo de la dignidad de Rey",
+   "src": "El conflicto de los siglos · cap. 25, pág. 411",
+   "quote": "La boda representa el acto de ser investido Cristo de la dignidad de Rey."
+  },
+  {
+   "q": "¿Qué representa la Esposa, según el capítulo?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "La ciudad santa",
+    "La iglesia",
+    "Las vírgenes prudentes",
+    "El pueblo de Israel"
+   ],
+   "c": "La ciudad santa",
+   "src": "El conflicto de los siglos · cap. 25, pág. 411",
+   "quote": "Salta pues a la vista que la Esposa representa la ciudad santa, y las vírgenes que van al encuentro del Esposo representan a la iglesia."
+  },
+  {
+   "q": "¿A quiénes representan las vírgenes que van al encuentro del Esposo?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "A la iglesia",
+    "A la ciudad santa",
+    "A los ángeles",
+    "A los 144.000"
+   ],
+   "c": "A la iglesia",
+   "src": "El conflicto de los siglos · cap. 25, pág. 411",
+   "quote": "las vírgenes que van al encuentro del Esposo representan a la iglesia."
+  },
+  {
+   "q": "Según la parábola, ¿quiénes entraron a las bodas?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "Las que tenían aceite en sus vasos con sus lámparas",
+    "Las que velaron toda la noche",
+    "Las que compraron aceite a los que venden",
+    "Las que salieron primero a recibir al Esposo"
+   ],
+   "c": "Las que tenían aceite en sus vasos con sus lámparas",
+   "src": "El conflicto de los siglos · cap. 25, pág. 412",
+   "quote": "Según la parábola, fueron las que tenían aceite en sus vasos con sus lámparas quienes entraron a las bodas."
+  },
+  {
+   "q": "¿Qué representa el traje de boda en la parábola de Mateo 22?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "El manto inmaculado del carácter",
+    "La justicia propia del creyente",
+    "El bautismo",
+    "La ley de Dios"
+   ],
+   "c": "El manto inmaculado del carácter",
+   "src": "El conflicto de los siglos · cap. 25, pág. 412",
+   "quote": "las vestiduras de boda, el manto inmaculado del carácter, lavado y emblanquecido en la sangre del Cordero."
+  },
+  {
+   "q": "¿Qué es la tarea de examinar los caracteres y determinar los que están preparados para el reino de Dios?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "La del juicio investigador, la obra final que se lleva a cabo en el santuario celestial",
+    "La del juicio ejecutivo, que se lleva a cabo en la segunda venida",
+    "La del milenio, que se lleva a cabo en el cielo",
+    "La del sellamiento, que se lleva a cabo en la tierra"
+   ],
+   "c": "La del juicio investigador, la obra final que se lleva a cabo en el santuario celestial",
+   "src": "El conflicto de los siglos · cap. 25, pág. 412",
+   "quote": "Esta tarea de examinar los caracteres y de determinar los que están preparados para el reino de Dios es la del juicio investigador, la obra final que se lleva a cabo en el santuario celestial."
+  },
+  {
+   "q": "¿Cómo decían los adventistas después de 1844 que estaba la puerta de la misericordia?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "La puerta de la misericordia estaba cerrada",
+    "La puerta de la misericordia seguía abierta",
+    "La puerta del cielo se había abierto",
+    "La puerta de la esperanza estaba cerrada"
+   ],
+   "c": "La puerta de la misericordia estaba cerrada",
+   "src": "El conflicto de los siglos · cap. 25, pág. 413",
+   "quote": "o, como decían ellos entonces, que “la puerta de la misericordia estaba cerrada”."
+  },
+  {
+   "q": "¿Qué palabras de Apocalipsis comprendieron entonces, dirigidas a la iglesia de su tiempo?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "He aquí he puesto delante de ti una puerta abierta, la cual nadie podrá cerrar",
+    "He aquí, yo estoy a la puerta y llamo",
+    "He aquí he puesto delante de ti una puerta cerrada, la cual nadie podrá abrir",
+    "Sé fiel hasta la muerte, y yo te daré la corona de la vida"
+   ],
+   "c": "He aquí he puesto delante de ti una puerta abierta, la cual nadie podrá cerrar",
+   "src": "El conflicto de los siglos · cap. 25, pág. 414",
+   "quote": "he aquí he puesto delante de ti una puerta abierta, la cual nadie podrá cerrar”. Apocalipsis 3:7, 8 (VM).",
+   "note": "Corresponde al mensaje a Filadelfia (Apocalipsis 3:7, 8). Elena de White cita aquí la Versión Moderna (VM), por eso la redacción difiere un poco de la RV95."
+  },
+  {
+   "q": "¿Qué ilustra la condición de los judíos incrédulos?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "El estado de los indiferentes e incrédulos entre los profesos cristianos",
+    "El estado de los paganos que nunca oyeron el evangelio",
+    "El estado de los adventistas que abandonaron su fe",
+    "El estado de los que rechazaron el mensaje de Noé"
+   ],
+   "c": "El estado de los indiferentes e incrédulos entre los profesos cristianos",
+   "src": "El conflicto de los siglos · cap. 25, pág. 414",
+   "quote": "La condición de los judíos incrédulos ilustra el estado de los indiferentes e incrédulos entre los profesos cristianos, que desconocen voluntariamente la obra de nuestro misericordioso Sumo Sacerdote."
+  },
+  {
+   "q": "En tiempo de Abraham, ¿quiénes escaparon del fuego que descendió sobre Sodoma?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "Lot con su mujer y dos hijas",
+    "Lot y sus dos hijas",
+    "Lot, su mujer y sus yernos",
+    "Abraham y Lot"
+   ],
+   "c": "Lot con su mujer y dos hijas",
+   "src": "El conflicto de los siglos · cap. 25, pág. 415",
+   "quote": "todos, excepto Lot con su mujer y dos hijas, fueron consumidos por el fuego que descendió del cielo."
+  },
+  {
+   "q": "A medida que se rechazan las enseñanzas de su Palabra, ¿qué hace Dios?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "Retira su Espíritu y deja a los hombres en brazos del engaño que tanto les gusta",
+    "Envía otro mensaje de amonestación",
+    "Cierra inmediatamente la puerta de la gracia",
+    "Retira sus ángeles y deja a los hombres sin protección"
+   ],
+   "c": "Retira su Espíritu y deja a los hombres en brazos del engaño que tanto les gusta",
+   "src": "El conflicto de los siglos · cap. 25, pág. 415",
+   "quote": "A medida que se rechazan las enseñanzas de su Palabra, Dios retira su Espíritu y deja a los hombres en brazos del engaño que tanto les gusta."
+  },
+  {
+   "q": "¿Qué amonestación quedaron preparados para recibir y dar al mundo?",
+   "ref": "El conflicto de los siglos, cap. 25",
+   "ch": 25,
+   "o": [
+    "La solemne amonestación del tercer ángel de Apocalipsis 14",
+    "La solemne amonestación del primer ángel de Apocalipsis 14",
+    "El clamor de medianoche",
+    "El mensaje a Laodicea de Apocalipsis 3"
+   ],
+   "c": "La solemne amonestación del tercer ángel de Apocalipsis 14",
+   "src": "El conflicto de los siglos · cap. 25, pág. 416",
+   "quote": "quedaron preparados para recibir y dar al mundo la solemne amonestación del tercer ángel de Apocalipsis 14."
+  }
+ ]
+};</script>
+<script src="../assets/quiz.js?v=c0fba269"></script>
+</body>
+</html>

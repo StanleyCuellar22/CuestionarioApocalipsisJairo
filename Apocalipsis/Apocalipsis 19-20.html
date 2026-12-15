@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Apocalipsis Capítulos 19 y 20 · Club Jabnia</title>
+<link rel="stylesheet" href="../assets/quiz.css?v=c0fba269">
+</head>
+<body>
+<main class="quiz" id="quiz">
+  <header class="topbar">
+    <a class="icon-btn" href="../index.html" aria-label="Salir al menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div class="progress" id="progress" role="progressbar" aria-label="Progreso" aria-valuemin="0"><div class="progress-fill" id="progress-fill"></div></div>
+    <span class="streak" id="streak" title="Racha de respuestas correctas"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1 3.5 5 6.2 5 11a5 5 0 0 1-10 0c0-2.2 1-3.9 2.3-5.2.2 1.7 1 2.9 2.2 3.4C11 8.6 11.3 5 12 2z"/></svg><span id="streak-n">0</span></span>
+    <span class="counter" id="counter"></span>
+  </header>
+  <section class="question-wrap" aria-live="polite">
+    <h1 class="question" id="question"></h1>
+    <span class="question-ref" id="question-ref"></span>
+  </section>
+  <div class="options" id="options" role="group" aria-label="Opciones de respuesta"></div>
+</main>
+
+<div class="sheet" id="sheet" role="status" aria-live="polite"><div class="sheet-inner">
+  <div class="sheet-head"><span class="badge" id="sheet-badge"></span><span class="sheet-title" id="sheet-title"></span></div>
+  <p class="sheet-answer" id="sheet-answer"></p>
+  <div class="source" id="sheet-source"></div>
+  <button class="btn ok" id="continue" type="button">Continuar</button>
+</div></div>
+
+<main class="results" id="results" hidden>
+  <div class="results-hero">
+    <h1 class="results-title" id="results-title" tabindex="-1">Apocalipsis Capítulos 19 y 20</h1>
+    <p class="results-msg" id="r-msg"></p>
+  </div>
+  <div class="stats">
+    <div class="stat s1"><div class="stat-label">Puntaje</div><div class="stat-value" id="r-score"></div></div>
+    <div class="stat s2"><div class="stat-label">Acierto</div><div class="stat-value" id="r-pct"></div></div>
+    <div class="stat s3"><div class="stat-label">Mejor racha</div><div class="stat-value" id="r-streak"></div></div>
+  </div>
+  <div class="chapters" id="r-chapters"></div>
+  <div class="actions">
+    <button class="btn" id="retry-missed" type="button">Repasar las falladas</button>
+    <button class="btn ghost" id="restart" type="button">Empezar de nuevo</button>
+    <a class="back-link" href="../index.html">Volver al menú</a>
+  </div>
+  <section class="review" id="review"></section>
+</main>
+<script>window.QUIZ = {
+ "id": "ap19-20",
+ "title": "Apocalipsis Capítulos 19 y 20",
+ "chapterLabel": "Capítulo",
+ "questions": [
+  {
+   "q": "¿Qué decía la gran multitud en el cielo en 19:1?",
+   "ref": "Apocalipsis 19:1",
+   "ch": 19,
+   "o": [
+    "¡Aleluya! Salvación, honra, gloria y poder son del Señor Dios nuestro",
+    "¡Aleluya! Salvación, gloria y poder son de nuestro Dios",
+    "¡Aleluya! Santo, santo, santo es el Señor Dios Todopoderoso",
+    "¡Aleluya! Honra, gloria y alabanza al que está sentado en el trono"
+   ],
+   "c": "¡Aleluya! Salvación, honra, gloria y poder son del Señor Dios nuestro",
+   "src": "Apocalipsis 19:1 · RV95",
+   "quote": "Después de esto oí una gran voz, como de una gran multitud en el cielo, que decía: ¡Aleluya! Salvación, honra, gloria y poder son del Señor Dios nuestro,"
+  },
+  {
+   "q": "¿Cómo son los juicios de Dios según 19:2?",
+   "ref": "Apocalipsis 19:2",
+   "ch": 19,
+   "o": [
+    "Verdaderos y justos",
+    "Justos y verdaderos",
+    "Fieles y verdaderos",
+    "Santos y justos"
+   ],
+   "c": "Verdaderos y justos",
+   "src": "Apocalipsis 19:2 · RV95",
+   "quote": "porque sus juicios son verdaderos y justos, pues ha juzgado a la gran ramera que corrompía la tierra con su fornicación, y ha vengado la sangre de sus siervos de la mano de ella.",
+   "note": "En 19:2 el orden es «verdaderos y justos»; en 16:7 es «verdaderos y justos» también, pero en 15:3 los caminos son «justos y verdaderos»."
+  },
+  {
+   "q": "¿A quién ha juzgado Dios según 19:2?",
+   "ref": "Apocalipsis 19:2",
+   "ch": 19,
+   "o": [
+    "A la gran ramera que corrompía la tierra con su fornicación",
+    "A la gran ramera que engañaba a las naciones con sus hechicerías",
+    "A la bestia y al falso profeta",
+    "A la gran ciudad que reinaba sobre los reyes de la tierra"
+   ],
+   "c": "A la gran ramera que corrompía la tierra con su fornicación",
+   "src": "Apocalipsis 19:2 · RV95",
+   "quote": "porque sus juicios son verdaderos y justos, pues ha juzgado a la gran ramera que corrompía la tierra con su fornicación, y ha vengado la sangre de sus siervos de la mano de ella."
+  },
+  {
+   "q": "¿Qué ha vengado Dios de la mano de la gran ramera?",
+   "ref": "Apocalipsis 19:2",
+   "ch": 19,
+   "o": [
+    "La sangre de sus siervos",
+    "La sangre de los mártires",
+    "La sangre de los profetas",
+    "La sangre de los santos y de los profetas"
+   ],
+   "c": "La sangre de sus siervos",
+   "src": "Apocalipsis 19:2 · RV95",
+   "quote": "porque sus juicios son verdaderos y justos, pues ha juzgado a la gran ramera que corrompía la tierra con su fornicación, y ha vengado la sangre de sus siervos de la mano de ella."
+  },
+  {
+   "q": "¿Hasta cuándo ha de subir el humo de la ramera?",
+   "ref": "Apocalipsis 19:3",
+   "ch": 19,
+   "o": [
+    "Por los siglos de los siglos",
+    "Día y noche",
+    "Hasta que se cumplan mil años",
+    "Para siempre jamás"
+   ],
+   "c": "Por los siglos de los siglos",
+   "src": "Apocalipsis 19:3 · RV95",
+   "quote": "Otra vez dijeron: ¡Aleluya! El humo de ella ha de subir por los siglos de los siglos."
+  },
+  {
+   "q": "¿Qué decían los veinticuatro ancianos y los cuatro seres vivientes al adorar en 19:4?",
+   "ref": "Apocalipsis 19:4",
+   "ch": 19,
+   "o": [
+    "¡Amén! ¡Aleluya!",
+    "¡Santo, santo, santo!",
+    "¡Aleluya! ¡Amén!",
+    "¡Digno es el Cordero!"
+   ],
+   "c": "¡Amén! ¡Aleluya!",
+   "src": "Apocalipsis 19:4 · RV95",
+   "quote": "Entonces los veinticuatro ancianos y los cuatro seres vivientes se postraron en tierra y adoraron a Dios, que estaba sentado en el trono. Decían: ¡Amén! ¡Aleluya!"
+  },
+  {
+   "q": "¿Qué dijo la voz que salió del trono en 19:5?",
+   "ref": "Apocalipsis 19:5",
+   "ch": 19,
+   "o": [
+    "Alabad a nuestro Dios todos sus siervos, y los que lo teméis, así pequeños como grandes",
+    "Alabad a nuestro Dios todos sus santos, y los que lo teméis, así grandes como pequeños",
+    "Temed a Dios y dadle gloria, pequeños y grandes",
+    "Alabad al Señor todas las naciones, y los que lo teméis"
+   ],
+   "c": "Alabad a nuestro Dios todos sus siervos, y los que lo teméis, así pequeños como grandes",
+   "src": "Apocalipsis 19:5 · RV95",
+   "quote": "Y del trono salió una voz que decía: Alabad a nuestro Dios todos sus siervos, y los que lo teméis, así pequeños como grandes."
+  },
+  {
+   "q": "¿Cómo se describe la voz de la gran multitud en 19:6?",
+   "ref": "Apocalipsis 19:6",
+   "ch": 19,
+   "o": [
+    "Como el estruendo de muchas aguas y como la voz de grandes truenos",
+    "Como el estruendo de muchas aguas y como sonido de trompeta",
+    "Como voz de arpistas que tocaban sus arpas",
+    "Como el ruido de muchos carros y como la voz de grandes truenos"
+   ],
+   "c": "Como el estruendo de muchas aguas y como la voz de grandes truenos",
+   "src": "Apocalipsis 19:6 · RV95",
+   "quote": "Y oí como la voz de una gran multitud, como el estruendo de muchas aguas y como la voz de grandes truenos, que decía: ¡Aleluya!, porque el Señor, nuestro Dios Todopoderoso, reina."
+  },
+  {
+   "q": "¿Por qué decía «¡Aleluya!» la gran multitud en 19:6?",
+   "ref": "Apocalipsis 19:6",
+   "ch": 19,
+   "o": [
+    "Porque el Señor, nuestro Dios Todopoderoso, reina",
+    "Porque ha caído la gran Babilonia",
+    "Porque el Señor, nuestro Dios, es santo",
+    "Porque han llegado las bodas del Cordero"
+   ],
+   "c": "Porque el Señor, nuestro Dios Todopoderoso, reina",
+   "src": "Apocalipsis 19:6 · RV95",
+   "quote": "Y oí como la voz de una gran multitud, como el estruendo de muchas aguas y como la voz de grandes truenos, que decía: ¡Aleluya!, porque el Señor, nuestro Dios Todopoderoso, reina."
+  },
+  {
+   "q": "¿Por qué debemos gozarnos y darle gloria según 19:7?",
+   "ref": "Apocalipsis 19:7",
+   "ch": 19,
+   "o": [
+    "Porque han llegado las bodas del Cordero y su esposa se ha preparado",
+    "Porque han llegado las bodas del Cordero y la ciudad se ha preparado",
+    "Porque ha llegado la hora de su juicio",
+    "Porque el Cordero ha vencido a la bestia"
+   ],
+   "c": "Porque han llegado las bodas del Cordero y su esposa se ha preparado",
+   "src": "Apocalipsis 19:7 · RV95",
+   "quote": "Gocémonos, alegrémonos y démosle gloria, porque han llegado las bodas del Cordero y su esposa se ha preparado."
+  },
+  {
+   "q": "¿De qué se le concedió vestirse a la esposa del Cordero?",
+   "ref": "Apocalipsis 19:8",
+   "ch": 19,
+   "o": [
+    "De lino fino, limpio y resplandeciente",
+    "De lino fino, blanco y limpio",
+    "De ropas blancas y resplandecientes",
+    "De púrpura y lino fino"
+   ],
+   "c": "De lino fino, limpio y resplandeciente",
+   "src": "Apocalipsis 19:8 · RV95",
+   "quote": "Y a ella se le ha concedido que se vista de lino fino, limpio y resplandeciente. (El lino fino representa las acciones justas de los santos.)"
+  },
+  {
+   "q": "¿Qué representa el lino fino según 19:8?",
+   "ref": "Apocalipsis 19:8",
+   "ch": 19,
+   "o": [
+    "Las acciones justas de los santos",
+    "La justicia de Cristo",
+    "Las oraciones de los santos",
+    "La pureza de la iglesia"
+   ],
+   "c": "Las acciones justas de los santos",
+   "src": "Apocalipsis 19:8 · RV95",
+   "quote": "Y a ella se le ha concedido que se vista de lino fino, limpio y resplandeciente. (El lino fino representa las acciones justas de los santos.)"
+  },
+  {
+   "q": "¿Qué escribió Juan por orden del ángel en 19:9?",
+   "ref": "Apocalipsis 19:9",
+   "ch": 19,
+   "o": [
+    "Bienaventurados los que son llamados a la cena de las bodas del Cordero",
+    "Bienaventurados los que son invitados a la gran cena de Dios",
+    "Bienaventurados los que lavan sus ropas",
+    "Bienaventurados los muertos que de aquí en adelante mueren en el Señor"
+   ],
+   "c": "Bienaventurados los que son llamados a la cena de las bodas del Cordero",
+   "src": "Apocalipsis 19:9 · RV95",
+   "quote": "El ángel me dijo: Escribe: Bienaventurados los que son llamados a la cena de las bodas del Cordero. Y me dijo: Éstas son palabras verdaderas de Dios."
+  },
+  {
+   "q": "¿Qué le dijo el ángel cuando Juan se postró para adorarlo en 19:10?",
+   "ref": "Apocalipsis 19:10",
+   "ch": 19,
+   "o": [
+    "¡Mira, no lo hagas! Yo soy consiervo tuyo y de tus hermanos que mantienen el testimonio de Jesús. ¡Adora a Dios!",
+    "¡Levántate! Yo también soy hombre. ¡Adora a Dios!",
+    "¡Mira, no lo hagas! Yo soy consiervo tuyo y de tus hermanos los profetas. ¡Adora a Dios!",
+    "¡No temas! Yo soy consiervo tuyo. ¡Adora al Cordero!"
+   ],
+   "c": "¡Mira, no lo hagas! Yo soy consiervo tuyo y de tus hermanos que mantienen el testimonio de Jesús. ¡Adora a Dios!",
+   "src": "Apocalipsis 19:10 · RV95",
+   "quote": "Yo me postré a sus pies para adorarlo, pero él me dijo: ¡Mira, no lo hagas! Yo soy consiervo tuyo y de tus hermanos que mantienen el testimonio de Jesús. ¡Adora a Dios! (El testimonio de Jesús es el espíritu de la profecía.)"
+  },
+  {
+   "q": "¿Qué es el testimonio de Jesús según 19:10?",
+   "ref": "Apocalipsis 19:10",
+   "ch": 19,
+   "o": [
+    "El espíritu de la profecía",
+    "La palabra de Dios",
+    "El don de profecía",
+    "El espíritu de verdad"
+   ],
+   "c": "El espíritu de la profecía",
+   "src": "Apocalipsis 19:10 · RV95",
+   "quote": "Yo me postré a sus pies para adorarlo, pero él me dijo: ¡Mira, no lo hagas! Yo soy consiervo tuyo y de tus hermanos que mantienen el testimonio de Jesús. ¡Adora a Dios! (El testimonio de Jesús es el espíritu de la profecía.)"
+  },
+  {
+   "q": "¿Qué vio Juan cuando vio el cielo abierto en 19:11?",
+   "ref": "Apocalipsis 19:11",
+   "ch": 19,
+   "o": [
+    "Un caballo blanco",
+    "Un trono blanco",
+    "Una puerta abierta",
+    "Un caballo bermejo"
+   ],
+   "c": "Un caballo blanco",
+   "src": "Apocalipsis 19:11 · RV95",
+   "quote": "Entonces vi el cielo abierto, y había un caballo blanco. El que lo montaba se llamaba Fiel y Verdadero, y con justicia juzga y pelea."
+  },
+  {
+   "q": "¿Cómo se llamaba el que montaba el caballo blanco en 19:11?",
+   "ref": "Apocalipsis 19:11",
+   "ch": 19,
+   "o": [
+    "Fiel y Verdadero",
+    "Santo y Verdadero",
+    "Fiel y Justo",
+    "Rey de reyes"
+   ],
+   "c": "Fiel y Verdadero",
+   "src": "Apocalipsis 19:11 · RV95",
+   "quote": "Entonces vi el cielo abierto, y había un caballo blanco. El que lo montaba se llamaba Fiel y Verdadero, y con justicia juzga y pelea."
+  },
+  {
+   "q": "¿Cómo eran los ojos del que montaba el caballo blanco?",
+   "ref": "Apocalipsis 19:12",
+   "ch": 19,
+   "o": [
+    "Como llama de fuego",
+    "Como el sol cuando resplandece",
+    "Como bronce bruñido",
+    "Como siete lámparas de fuego"
+   ],
+   "c": "Como llama de fuego",
+   "src": "Apocalipsis 19:12 · RV95",
+   "quote": "Sus ojos eran como llama de fuego, en su cabeza tenía muchas diademas y tenía escrito un nombre que ninguno conocía sino él mismo."
+  },
+  {
+   "q": "¿Qué tenía en su cabeza el jinete del caballo blanco?",
+   "ref": "Apocalipsis 19:12",
+   "ch": 19,
+   "o": [
+    "Muchas diademas",
+    "Una corona de oro",
+    "Siete diademas",
+    "Diez diademas"
+   ],
+   "c": "Muchas diademas",
+   "src": "Apocalipsis 19:12 · RV95",
+   "quote": "Sus ojos eran como llama de fuego, en su cabeza tenía muchas diademas y tenía escrito un nombre que ninguno conocía sino él mismo."
+  },
+  {
+   "q": "¿Qué nombre tenía escrito el jinete en 19:12?",
+   "ref": "Apocalipsis 19:12",
+   "ch": 19,
+   "o": [
+    "Un nombre que ninguno conocía sino él mismo",
+    "Un nombre nuevo, el cual nadie conoce sino aquel que lo recibe",
+    "El nombre de su Padre",
+    "Un nombre sobre todo nombre"
+   ],
+   "c": "Un nombre que ninguno conocía sino él mismo",
+   "src": "Apocalipsis 19:12 · RV95",
+   "quote": "Sus ojos eran como llama de fuego, en su cabeza tenía muchas diademas y tenía escrito un nombre que ninguno conocía sino él mismo."
+  },
+  {
+   "q": "¿De qué estaba vestido el jinete del caballo blanco en 19:13?",
+   "ref": "Apocalipsis 19:13",
+   "ch": 19,
+   "o": [
+    "De una ropa teñida en sangre",
+    "De una ropa que llegaba hasta los pies",
+    "De lino fino, blanco y limpio",
+    "De una ropa blanca como la nieve"
+   ],
+   "c": "De una ropa teñida en sangre",
+   "src": "Apocalipsis 19:13 · RV95",
+   "quote": "Estaba vestido de una ropa teñida en sangre y su nombre es: La Palabra de Dios."
+  },
+  {
+   "q": "¿Cuál es el nombre del jinete según 19:13?",
+   "ref": "Apocalipsis 19:13",
+   "ch": 19,
+   "o": [
+    "La Palabra de Dios",
+    "El Verbo de Dios",
+    "El Hijo de Dios",
+    "El Cordero de Dios"
+   ],
+   "c": "La Palabra de Dios",
+   "src": "Apocalipsis 19:13 · RV95",
+   "quote": "Estaba vestido de una ropa teñida en sangre y su nombre es: La Palabra de Dios."
+  },
+  {
+   "q": "¿Cómo iban vestidos los ejércitos celestiales que seguían al jinete?",
+   "ref": "Apocalipsis 19:14",
+   "ch": 19,
+   "o": [
+    "De lino finísimo, blanco y limpio",
+    "De lino fino, limpio y resplandeciente",
+    "De ropas blancas, con palmas en las manos",
+    "De lino fino y púrpura"
+   ],
+   "c": "De lino finísimo, blanco y limpio",
+   "src": "Apocalipsis 19:14 · RV95",
+   "quote": "Los ejércitos celestiales, vestidos de lino finísimo, blanco y limpio, lo seguían en caballos blancos."
+  },
+  {
+   "q": "¿Qué sale de la boca del jinete según 19:15?",
+   "ref": "Apocalipsis 19:15",
+   "ch": 19,
+   "o": [
+    "Una espada aguda para herir con ella a las naciones",
+    "Una espada aguda de dos filos",
+    "Fuego que consume a sus enemigos",
+    "Una espada aguda para juzgar a las naciones"
+   ],
+   "c": "Una espada aguda para herir con ella a las naciones",
+   "src": "Apocalipsis 19:15 · RV95",
+   "quote": "De su boca sale una espada aguda para herir con ella a las naciones, y él las regirá con vara de hierro. Él pisa el lagar del vino del furor y de la ira del Dios Todopoderoso."
+  },
+  {
+   "q": "¿Con qué regirá el jinete a las naciones?",
+   "ref": "Apocalipsis 19:15",
+   "ch": 19,
+   "o": [
+    "Con vara de hierro",
+    "Con cetro de justicia",
+    "Con vara de oro",
+    "Con la espada de su boca"
+   ],
+   "c": "Con vara de hierro",
+   "src": "Apocalipsis 19:15 · RV95",
+   "quote": "De su boca sale una espada aguda para herir con ella a las naciones, y él las regirá con vara de hierro. Él pisa el lagar del vino del furor y de la ira del Dios Todopoderoso."
+  },
+  {
+   "q": "¿Qué nombre tiene escrito en su vestidura y en su muslo?",
+   "ref": "Apocalipsis 19:16",
+   "ch": 19,
+   "o": [
+    "Rey de reyes y Señor de señores",
+    "Señor de señores y Rey de reyes",
+    "Fiel y Verdadero",
+    "La Palabra de Dios"
+   ],
+   "c": "Rey de reyes y Señor de señores",
+   "src": "Apocalipsis 19:16 · RV95",
+   "quote": "En su vestidura y en su muslo tiene escrito este nombre: Rey de reyes y Señor de señores.",
+   "note": "Compara con 17:14, donde el orden es «Señor de señores y Rey de reyes»."
+  },
+  {
+   "q": "¿Dónde estaba de pie el ángel que llamó a las aves en 19:17?",
+   "ref": "Apocalipsis 19:17",
+   "ch": 19,
+   "o": [
+    "En el sol",
+    "Sobre el mar",
+    "En medio del cielo",
+    "Sobre la tierra"
+   ],
+   "c": "En el sol",
+   "src": "Apocalipsis 19:17 · RV95",
+   "quote": "Vi un ángel que estaba de pie en el sol, y clamó a gran voz diciendo a todas las aves que vuelan en medio del cielo: ¡Venid y congregaos a la gran cena de Dios!"
+  },
+  {
+   "q": "¿A qué invitó el ángel a todas las aves?",
+   "ref": "Apocalipsis 19:17",
+   "ch": 19,
+   "o": [
+    "¡Venid y congregaos a la gran cena de Dios!",
+    "¡Venid a la cena de las bodas del Cordero!",
+    "¡Venid y comed las carnes de los reyes!",
+    "¡Venid y congregaos a la batalla del gran día!"
+   ],
+   "c": "¡Venid y congregaos a la gran cena de Dios!",
+   "src": "Apocalipsis 19:17 · RV95",
+   "quote": "Vi un ángel que estaba de pie en el sol, y clamó a gran voz diciendo a todas las aves que vuelan en medio del cielo: ¡Venid y congregaos a la gran cena de Dios!"
+  },
+  {
+   "q": "¿A quiénes vio Juan reunidos para guerrear contra el que montaba el caballo?",
+   "ref": "Apocalipsis 19:19",
+   "ch": 19,
+   "o": [
+    "A la bestia y a los reyes de la tierra y sus ejércitos",
+    "Al dragón, a la bestia y al falso profeta",
+    "A Gog y a Magog",
+    "A los reyes del oriente y sus ejércitos"
+   ],
+   "c": "A la bestia y a los reyes de la tierra y sus ejércitos",
+   "src": "Apocalipsis 19:19 · RV95",
+   "quote": "Vi a la bestia y a los reyes de la tierra y sus ejércitos, reunidos para guerrear contra el que montaba el caballo y contra su ejército."
+  },
+  {
+   "q": "¿Quién fue apresado junto con la bestia en 19:20?",
+   "ref": "Apocalipsis 19:20",
+   "ch": 19,
+   "o": [
+    "El falso profeta",
+    "El dragón",
+    "La gran ramera",
+    "Los reyes de la tierra"
+   ],
+   "c": "El falso profeta",
+   "src": "Apocalipsis 19:20 · RV95",
+   "quote": "La bestia fue apresada, y con ella el falso profeta que había hecho delante de ella las señales con las cuales había engañado a los que recibieron la marca de la bestia y habían adorado su imagen. Estos dos fueron lanzados vivos dentro de un lago de fuego que arde con azufre."
+  },
+  {
+   "q": "¿A quiénes había engañado el falso profeta con sus señales?",
+   "ref": "Apocalipsis 19:20",
+   "ch": 19,
+   "o": [
+    "A los que recibieron la marca de la bestia y habían adorado su imagen",
+    "A los moradores de la tierra cuyos nombres no están en el libro de la vida",
+    "A todas las naciones con sus hechicerías",
+    "A los reyes de la tierra y a sus ejércitos"
+   ],
+   "c": "A los que recibieron la marca de la bestia y habían adorado su imagen",
+   "src": "Apocalipsis 19:20 · RV95",
+   "quote": "La bestia fue apresada, y con ella el falso profeta que había hecho delante de ella las señales con las cuales había engañado a los que recibieron la marca de la bestia y habían adorado su imagen. Estos dos fueron lanzados vivos dentro de un lago de fuego que arde con azufre."
+  },
+  {
+   "q": "¿Dónde fueron lanzados vivos la bestia y el falso profeta?",
+   "ref": "Apocalipsis 19:20",
+   "ch": 19,
+   "o": [
+    "Dentro de un lago de fuego que arde con azufre",
+    "En el abismo",
+    "Dentro de un horno de fuego",
+    "En el lago de fuego y azufre donde estaba el dragón"
+   ],
+   "c": "Dentro de un lago de fuego que arde con azufre",
+   "src": "Apocalipsis 19:20 · RV95",
+   "quote": "La bestia fue apresada, y con ella el falso profeta que había hecho delante de ella las señales con las cuales había engañado a los que recibieron la marca de la bestia y habían adorado su imagen. Estos dos fueron lanzados vivos dentro de un lago de fuego que arde con azufre."
+  },
+  {
+   "q": "¿Con qué fueron muertos los demás en 19:21?",
+   "ref": "Apocalipsis 19:21",
+   "ch": 19,
+   "o": [
+    "Con la espada que salía de la boca del que montaba el caballo",
+    "Con fuego que descendió del cielo",
+    "Con la espada de los ejércitos celestiales",
+    "Con granizo y fuego mezclados con sangre"
+   ],
+   "c": "Con la espada que salía de la boca del que montaba el caballo",
+   "src": "Apocalipsis 19:21 · RV95",
+   "quote": "Los demás fueron muertos con la espada que salía de la boca del que montaba el caballo, y todas las aves se saciaron de las carnes de ellos."
+  },
+  {
+   "q": "¿Qué tenía el ángel que descendía del cielo en 20:1?",
+   "ref": "Apocalipsis 20:1",
+   "ch": 20,
+   "o": [
+    "La llave del abismo y una gran cadena en la mano",
+    "La llave de la muerte y del Hades",
+    "Una gran cadena y un sello del Dios vivo",
+    "La llave del abismo y una hoz aguda"
+   ],
+   "c": "La llave del abismo y una gran cadena en la mano",
+   "src": "Apocalipsis 20:1 · RV95",
+   "quote": "Vi un ángel que descendía del cielo con la llave del abismo y una gran cadena en la mano."
+  },
+  {
+   "q": "¿Cómo se describe al dragón en 20:2?",
+   "ref": "Apocalipsis 20:2",
+   "ch": 20,
+   "o": [
+    "La serpiente antigua, que es el Diablo y Satanás",
+    "La serpiente antigua, que se llama Diablo y Satanás, el cual engaña al mundo entero",
+    "El gran dragón escarlata",
+    "El acusador de nuestros hermanos"
+   ],
+   "c": "La serpiente antigua, que es el Diablo y Satanás",
+   "src": "Apocalipsis 20:2 · RV95",
+   "quote": "Prendió al dragón, la serpiente antigua, que es el Diablo y Satanás, y lo ató por mil años."
+  },
+  {
+   "q": "¿Por cuánto tiempo fue atado Satanás?",
+   "ref": "Apocalipsis 20:2",
+   "ch": 20,
+   "o": [
+    "Por mil años",
+    "Por cuarenta y dos meses",
+    "Por un tiempo, y tiempos, y la mitad de un tiempo",
+    "Por mil doscientos sesenta días"
+   ],
+   "c": "Por mil años",
+   "src": "Apocalipsis 20:2 · RV95",
+   "quote": "Prendió al dragón, la serpiente antigua, que es el Diablo y Satanás, y lo ató por mil años."
+  },
+  {
+   "q": "¿Para qué fue encerrado y sellado Satanás en el abismo?",
+   "ref": "Apocalipsis 20:3",
+   "ch": 20,
+   "o": [
+    "Para que no engañara más a las naciones hasta que fueran cumplidos mil años",
+    "Para que no hiciera más guerra contra los santos",
+    "Para que no engañara más a los santos hasta que fueran cumplidos mil años",
+    "Para que no saliera hasta el día del juicio"
+   ],
+   "c": "Para que no engañara más a las naciones hasta que fueran cumplidos mil años",
+   "src": "Apocalipsis 20:3 · RV95",
+   "quote": "Lo arrojó al abismo, lo encerró y puso un sello sobre él, para que no engañara más a las naciones hasta que fueran cumplidos mil años. Después de esto debe ser desatado por un poco de tiempo."
+  },
+  {
+   "q": "¿Qué debe suceder con Satanás después de los mil años según 20:3?",
+   "ref": "Apocalipsis 20:3",
+   "ch": 20,
+   "o": [
+    "Debe ser desatado por un poco de tiempo",
+    "Debe ser lanzado al lago de fuego",
+    "Debe ser juzgado ante el gran trono blanco",
+    "Debe ser desatado por mil años más"
+   ],
+   "c": "Debe ser desatado por un poco de tiempo",
+   "src": "Apocalipsis 20:3 · RV95",
+   "quote": "Lo arrojó al abismo, lo encerró y puso un sello sobre él, para que no engañara más a las naciones hasta que fueran cumplidos mil años. Después de esto debe ser desatado por un poco de tiempo."
+  },
+  {
+   "q": "¿Quiénes se sentaron en los tronos en 20:4?",
+   "ref": "Apocalipsis 20:4",
+   "ch": 20,
+   "o": [
+    "Los que recibieron facultad de juzgar",
+    "Los veinticuatro ancianos",
+    "Los doce apóstoles del Cordero",
+    "Los ciento cuarenta y cuatro mil"
+   ],
+   "c": "Los que recibieron facultad de juzgar",
+   "src": "Apocalipsis 20:4 · RV95",
+   "quote": "Vi tronos, y se sentaron sobre ellos los que recibieron facultad de juzgar. Y vi las almas de los decapitados por causa del testimonio de Jesús y por la palabra de Dios, los que no habían adorado a la bestia ni a su imagen, ni recibieron la marca en sus frentes ni en sus manos; y vivieron y reinaron con Cristo mil años."
+  },
+  {
+   "q": "¿Por causa de qué fueron decapitados aquellos cuyas almas vio Juan en 20:4?",
+   "ref": "Apocalipsis 20:4",
+   "ch": 20,
+   "o": [
+    "Por causa del testimonio de Jesús y por la palabra de Dios",
+    "Por causa de la palabra de Dios y del testimonio que tenían",
+    "Por causa del nombre de Jesús",
+    "Por causa de la fe de Jesús y los mandamientos de Dios"
+   ],
+   "c": "Por causa del testimonio de Jesús y por la palabra de Dios",
+   "src": "Apocalipsis 20:4 · RV95",
+   "quote": "Vi tronos, y se sentaron sobre ellos los que recibieron facultad de juzgar. Y vi las almas de los decapitados por causa del testimonio de Jesús y por la palabra de Dios, los que no habían adorado a la bestia ni a su imagen, ni recibieron la marca en sus frentes ni en sus manos; y vivieron y reinaron con Cristo mil años."
+  },
+  {
+   "q": "¿Qué hicieron los que no adoraron a la bestia, según 20:4?",
+   "ref": "Apocalipsis 20:4",
+   "ch": 20,
+   "o": [
+    "Vivieron y reinaron con Cristo mil años",
+    "Vivieron y reinaron con Cristo por los siglos de los siglos",
+    "Reinaron sobre la tierra mil años",
+    "Fueron sacerdotes de Dios y del Cordero para siempre"
+   ],
+   "c": "Vivieron y reinaron con Cristo mil años",
+   "src": "Apocalipsis 20:4 · RV95",
+   "quote": "Vi tronos, y se sentaron sobre ellos los que recibieron facultad de juzgar. Y vi las almas de los decapitados por causa del testimonio de Jesús y por la palabra de Dios, los que no habían adorado a la bestia ni a su imagen, ni recibieron la marca en sus frentes ni en sus manos; y vivieron y reinaron con Cristo mil años."
+  },
+  {
+   "q": "¿Qué es la primera resurrección según 20:5?",
+   "ref": "Apocalipsis 20:5",
+   "ch": 20,
+   "o": [
+    "Pero los otros muertos no volvieron a vivir hasta que se cumplieron mil años. Ésta es la primera resurrección",
+    "Los muertos en Cristo resucitarán primero. Ésta es la primera resurrección",
+    "Los otros muertos volvieron a vivir al cumplirse mil años. Ésta es la primera resurrección",
+    "Los que no adoraron a la bestia vivieron. Ésta es la segunda resurrección"
+   ],
+   "c": "Pero los otros muertos no volvieron a vivir hasta que se cumplieron mil años. Ésta es la primera resurrección",
+   "src": "Apocalipsis 20:5 · RV95",
+   "quote": "Pero los otros muertos no volvieron a vivir hasta que se cumplieron mil años. Ésta es la primera resurrección.",
+   "note": "Los que «vivieron y reinaron con Cristo» (20:4) son los de la primera resurrección; los otros muertos no viven hasta el fin de los mil años."
+  },
+  {
+   "q": "¿Quién es bienaventurado y santo según 20:6?",
+   "ref": "Apocalipsis 20:6",
+   "ch": 20,
+   "o": [
+    "El que tiene parte en la primera resurrección",
+    "El que guarda las palabras de la profecía de este libro",
+    "El que vence y guarda mis obras hasta el fin",
+    "El que tiene parte en el árbol de la vida"
+   ],
+   "c": "El que tiene parte en la primera resurrección",
+   "src": "Apocalipsis 20:6 · RV95",
+   "quote": "Bienaventurado y santo el que tiene parte en la primera resurrección; la segunda muerte no tiene poder sobre estos, sino que serán sacerdotes de Dios y de Cristo y reinarán con él mil años."
+  },
+  {
+   "q": "¿Qué no tiene poder sobre los de la primera resurrección?",
+   "ref": "Apocalipsis 20:6",
+   "ch": 20,
+   "o": [
+    "La segunda muerte",
+    "La muerte y el Hades",
+    "El lago de fuego",
+    "El dragón"
+   ],
+   "c": "La segunda muerte",
+   "src": "Apocalipsis 20:6 · RV95",
+   "quote": "Bienaventurado y santo el que tiene parte en la primera resurrección; la segunda muerte no tiene poder sobre estos, sino que serán sacerdotes de Dios y de Cristo y reinarán con él mil años."
+  },
+  {
+   "q": "¿Qué serán los de la primera resurrección según 20:6?",
+   "ref": "Apocalipsis 20:6",
+   "ch": 20,
+   "o": [
+    "Sacerdotes de Dios y de Cristo",
+    "Reyes y sacerdotes para Dios",
+    "Columnas en el templo de mi Dios",
+    "Jueces de las doce tribus de Israel"
+   ],
+   "c": "Sacerdotes de Dios y de Cristo",
+   "src": "Apocalipsis 20:6 · RV95",
+   "quote": "Bienaventurado y santo el que tiene parte en la primera resurrección; la segunda muerte no tiene poder sobre estos, sino que serán sacerdotes de Dios y de Cristo y reinarán con él mil años."
+  },
+  {
+   "q": "Cuando los mil años se cumplan, ¿qué hará Satanás según 20:8?",
+   "ref": "Apocalipsis 20:8",
+   "ch": 20,
+   "o": [
+    "Saldrá a engañar a las naciones que están en los cuatro ángulos de la tierra",
+    "Saldrá a hacer guerra contra los santos",
+    "Saldrá a engañar a los reyes de la tierra",
+    "Saldrá del abismo con gran ira"
+   ],
+   "c": "Saldrá a engañar a las naciones que están en los cuatro ángulos de la tierra",
+   "src": "Apocalipsis 20:8 · RV95",
+   "quote": "y saldrá a engañar a las naciones que están en los cuatro ángulos de la tierra, a Gog y a Magog, a fin de reunirlos para la batalla. Su número es como la arena del mar."
+  },
+  {
+   "q": "¿Cómo se llama a las naciones engañadas en 20:8?",
+   "ref": "Apocalipsis 20:8",
+   "ch": 20,
+   "o": [
+    "A Gog y a Magog",
+    "A Babilonia y a Egipto",
+    "A Sodoma y a Egipto",
+    "A Edom y a Moab"
+   ],
+   "c": "A Gog y a Magog",
+   "src": "Apocalipsis 20:8 · RV95",
+   "quote": "y saldrá a engañar a las naciones que están en los cuatro ángulos de la tierra, a Gog y a Magog, a fin de reunirlos para la batalla. Su número es como la arena del mar."
+  },
+  {
+   "q": "¿Cómo es el número de los que reúne Satanás para la batalla?",
+   "ref": "Apocalipsis 20:8",
+   "ch": 20,
+   "o": [
+    "Como la arena del mar",
+    "Como las estrellas del cielo",
+    "Doscientos millones",
+    "Como el polvo de la tierra"
+   ],
+   "c": "Como la arena del mar",
+   "src": "Apocalipsis 20:8 · RV95",
+   "quote": "y saldrá a engañar a las naciones que están en los cuatro ángulos de la tierra, a Gog y a Magog, a fin de reunirlos para la batalla. Su número es como la arena del mar."
+  },
+  {
+   "q": "¿Qué rodearon las naciones en 20:9?",
+   "ref": "Apocalipsis 20:9",
+   "ch": 20,
+   "o": [
+    "El campamento de los santos y la ciudad amada",
+    "La santa ciudad, la nueva Jerusalén",
+    "El monte de Sion y el templo",
+    "El campamento de los santos y el templo de Dios"
+   ],
+   "c": "El campamento de los santos y la ciudad amada",
+   "src": "Apocalipsis 20:9 · RV95",
+   "quote": "Subieron por la anchura de la tierra y rodearon el campamento de los santos y la ciudad amada; pero de Dios descendió fuego del cielo y los consumió."
+  },
+  {
+   "q": "¿Qué consumió a las naciones que rodearon la ciudad amada?",
+   "ref": "Apocalipsis 20:9",
+   "ch": 20,
+   "o": [
+    "De Dios descendió fuego del cielo y los consumió",
+    "La espada que salía de la boca del Cordero",
+    "Un gran terremoto y granizo",
+    "Las siete plagas postreras"
+   ],
+   "c": "De Dios descendió fuego del cielo y los consumió",
+   "src": "Apocalipsis 20:9 · RV95",
+   "quote": "Subieron por la anchura de la tierra y rodearon el campamento de los santos y la ciudad amada; pero de Dios descendió fuego del cielo y los consumió."
+  },
+  {
+   "q": "¿Dónde fue lanzado el diablo en 20:10?",
+   "ref": "Apocalipsis 20:10",
+   "ch": 20,
+   "o": [
+    "En el lago de fuego y azufre donde estaban la bestia y el falso profeta",
+    "En el abismo, donde fue sellado",
+    "En el lago de fuego que es la muerte segunda, junto con la gran ramera",
+    "En las tinieblas de afuera"
+   ],
+   "c": "En el lago de fuego y azufre donde estaban la bestia y el falso profeta",
+   "src": "Apocalipsis 20:10 · RV95",
+   "quote": "Y el diablo, que los engañaba, fue lanzado en el lago de fuego y azufre donde estaban la bestia y el falso profeta; y serán atormentados día y noche por los siglos de los siglos."
+  },
+  {
+   "q": "¿Qué vio Juan en 20:11?",
+   "ref": "Apocalipsis 20:11",
+   "ch": 20,
+   "o": [
+    "Un gran trono blanco y al que estaba sentado en él",
+    "Un trono establecido en el cielo, y en el trono uno sentado",
+    "Tronos, y los que se sentaron sobre ellos",
+    "Un gran trono de oro y al Cordero"
+   ],
+   "c": "Un gran trono blanco y al que estaba sentado en él",
+   "src": "Apocalipsis 20:11 · RV95",
+   "quote": "Vi un gran trono blanco y al que estaba sentado en él, de delante del cual huyeron la tierra y el cielo y ningún lugar se halló ya para ellos."
+  },
+  {
+   "q": "¿Qué huyó de delante del que estaba sentado en el gran trono blanco?",
+   "ref": "Apocalipsis 20:11",
+   "ch": 20,
+   "o": [
+    "La tierra y el cielo",
+    "Los reyes de la tierra",
+    "Todo monte y toda isla",
+    "El sol y la luna"
+   ],
+   "c": "La tierra y el cielo",
+   "src": "Apocalipsis 20:11 · RV95",
+   "quote": "Vi un gran trono blanco y al que estaba sentado en él, de delante del cual huyeron la tierra y el cielo y ningún lugar se halló ya para ellos."
+  },
+  {
+   "q": "¿Qué libro fue abierto además de los libros en 20:12?",
+   "ref": "Apocalipsis 20:12",
+   "ch": 20,
+   "o": [
+    "El libro de la vida",
+    "El libro sellado con siete sellos",
+    "El librito abierto",
+    "El libro de memoria"
+   ],
+   "c": "El libro de la vida",
+   "src": "Apocalipsis 20:12 · RV95",
+   "quote": "Y vi los muertos, grandes y pequeños, de pie ante Dios. Los libros fueron abiertos, y otro libro fue abierto, el cual es el libro de la vida. Y fueron juzgados los muertos por las cosas que estaban escritas en los libros, según sus obras."
+  },
+  {
+   "q": "¿Cómo fueron juzgados los muertos según 20:12?",
+   "ref": "Apocalipsis 20:12",
+   "ch": 20,
+   "o": [
+    "Por las cosas que estaban escritas en los libros, según sus obras",
+    "Según su fe y su testimonio",
+    "Por las cosas escritas en el libro de la vida, según su fe",
+    "Según las palabras de la profecía de este libro"
+   ],
+   "c": "Por las cosas que estaban escritas en los libros, según sus obras",
+   "src": "Apocalipsis 20:12 · RV95",
+   "quote": "Y vi los muertos, grandes y pequeños, de pie ante Dios. Los libros fueron abiertos, y otro libro fue abierto, el cual es el libro de la vida. Y fueron juzgados los muertos por las cosas que estaban escritas en los libros, según sus obras."
+  },
+  {
+   "q": "¿Quiénes entregaron los muertos en 20:13?",
+   "ref": "Apocalipsis 20:13",
+   "ch": 20,
+   "o": [
+    "El mar, y la muerte y el Hades",
+    "La tierra y el mar",
+    "El abismo y la muerte",
+    "El sepulcro y el mar"
+   ],
+   "c": "El mar, y la muerte y el Hades",
+   "src": "Apocalipsis 20:13 · RV95",
+   "quote": "El mar entregó los muertos que había en él, y la muerte y el Hades entregaron los muertos que había en ellos, y fueron juzgados cada uno según sus obras."
+  },
+  {
+   "q": "¿Qué es la muerte segunda según 20:14?",
+   "ref": "Apocalipsis 20:14",
+   "ch": 20,
+   "o": [
+    "El lago de fuego",
+    "El abismo",
+    "La muerte y el Hades",
+    "Las tinieblas de afuera"
+   ],
+   "c": "El lago de fuego",
+   "src": "Apocalipsis 20:14 · RV95",
+   "quote": "La muerte y el Hades fueron lanzados al lago de fuego. Ésta es la muerte segunda.",
+   "note": "«La muerte y el Hades fueron lanzados al lago de fuego. Ésta es la muerte segunda.»"
+  },
+  {
+   "q": "¿Quién fue lanzado al lago de fuego según 20:15?",
+   "ref": "Apocalipsis 20:15",
+   "ch": 20,
+   "o": [
+    "El que no se halló inscrito en el libro de la vida",
+    "El que adoró a la bestia y a su imagen",
+    "El que no guardó los mandamientos de Dios",
+    "El que añade a las palabras de este libro"
+   ],
+   "c": "El que no se halló inscrito en el libro de la vida",
+   "src": "Apocalipsis 20:15 · RV95",
+   "quote": "El que no se halló inscrito en el libro de la vida, fue lanzado al lago de fuego."
+  }
+ ]
+};</script>
+<script src="../assets/quiz.js?v=c0fba269"></script>
+</body>
+</html>
