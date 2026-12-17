@@ -22,6 +22,10 @@
   .pair:active { transform: translateY(2px); border-bottom-width: 2px; margin-bottom: 2px; }
   .pair.on { background: var(--primary); border-color: var(--primary-ledge); color: #fff; }
   .pair:disabled { border-style: dashed; border-bottom-width: 2px; color: #9aa1ad; cursor: default; }
+  .pair .tick { display: none; margin-left: 5px; vertical-align: -2px; color: var(--ok); }
+  .pair.on .tick { color: #fff; }
+  .pair.saved .tick { display: inline-block; }
+  .pair.away { opacity: 0.45; }
 
   .text h2 { font-size: 22px; font-weight: 800; margin: 26px 0 12px; letter-spacing: -0.01em; }
   .text h2:first-child { margin-top: 8px; }
@@ -88,17 +92,65 @@
   .cd-next small { display: block; font-size: 14px; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
   .cd-actions { display: flex; flex-direction: column; gap: 12px; }
 
+  /* Descargas para escuchar sin conexión */
+  .dl-back {
+    position: fixed; inset: 0; z-index: 40; background: rgba(31, 36, 48, 0.45);
+    opacity: 0; visibility: hidden; transition: opacity 200ms ease, visibility 0s linear 200ms;
+  }
+  .dl-back.open { opacity: 1; visibility: visible; transition: opacity 260ms ease, visibility 0s; }
+  .dl {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 41;
+    display: flex; max-height: 88dvh; background: var(--bg); border-radius: 24px 24px 0 0;
+    box-shadow: 0 -12px 40px rgba(31, 36, 48, 0.16);
+    transform: translateY(100%); visibility: hidden;
+    transition: transform 220ms var(--ease-out), visibility 0s linear 220ms;
+  }
+  .dl.open { transform: none; visibility: visible; transition: transform 380ms var(--ease-drawer), visibility 0s; }
+  .dl-inner { display: flex; flex-direction: column; min-height: 0; width: 100%; max-width: 640px; margin: 0 auto; padding: 18px 20px calc(18px + env(safe-area-inset-bottom)); }
+  .dl-head { display: flex; align-items: flex-start; gap: 12px; }
+  .dl-head h2 { flex: 1; font-size: 22px; font-weight: 800; letter-spacing: -0.01em; padding-top: 6px; }
+  .dl-lead { color: var(--ink-2); font-size: 15px; line-height: 1.45; margin: 4px 0 10px; text-wrap: pretty; }
+  .dl-list { list-style: none; overflow-y: auto; margin: 0 -20px; padding: 0 20px; overscroll-behavior: contain; }
+  .dl-row { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 8px 0; border-bottom: 2px solid var(--line); }
+  .dl-row:last-child { border-bottom: 0; }
+  .dl-name { flex: 1; min-width: 0; font-weight: 800; font-size: 16px; }
+  .dl-name small { display: flex; align-items: center; gap: 5px; margin-top: 2px; font-weight: 700; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .dl-row.saved small { color: var(--ok-ink); }
+  .dl-row.failed small { color: var(--bad-ink); }
+  .dl-bar { height: 6px; margin-top: 7px; border-radius: 99px; background: var(--line); overflow: hidden; }
+  .dl-bar i { display: block; height: 100%; width: 0; background: var(--primary); border-radius: 99px; transition: width 160ms linear; }
+  .dl-act {
+    flex: none; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+    color: var(--primary); border: 2px solid var(--line); border-bottom-width: 4px; background: var(--bg);
+    transition: transform 110ms var(--ease-out);
+  }
+  .dl-act:not(:disabled):active { transform: translateY(2px); }
+  .dl-act:disabled { color: var(--line-2); cursor: default; }
+  .dl-row.saved .dl-act { color: var(--muted); }
+  .dl-foot { padding-top: 14px; border-top: 2px solid var(--line); margin-top: 2px; }
+  .dl-all-done { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: var(--tap); font-weight: 800; color: var(--ok-ink); }
+  .dl-note { font-size: 13px; line-height: 1.45; color: var(--muted); text-align: center; margin-top: 12px; text-wrap: pretty; }
+
   @media (prefers-reduced-motion: reduce) {
+    .dl, .dl.open { transform: none; transition: opacity 200ms ease, visibility 0s; opacity: 0; }
+    .dl.open { opacity: 1; }
     .cd-card, .countdown.open .cd-card { transform: none; transition: none; }
     .cd-ring .fg { transition: none; }
   }
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jabnia">
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js'));</script>
 </head>
 <body>
 <main class="ab">
   <header class="topbar">
     <a class="icon-btn" href="index.html" aria-label="Volver al menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
     <span class="ab-title">Audiolibro · Apocalipsis</span>
+    <button class="icon-btn" id="dl-open" type="button" aria-label="Descargar audios para escuchar sin conexión" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></button>
   </header>
   <nav class="pairs" id="pairs" aria-label="Capítulos"></nav>
   <article class="text" id="text"></article>
@@ -133,6 +185,23 @@
   </div>
 </div>
 
+<div class="dl-back" id="dl-back"></div>
+<section class="dl" id="dl" role="dialog" aria-modal="true" aria-labelledby="dl-title">
+  <div class="dl-inner">
+    <div class="dl-head">
+      <h2 id="dl-title">Escuchar sin conexión</h2>
+      <button class="icon-btn" id="dl-close" type="button" aria-label="Cerrar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <p class="dl-lead">Guarda los audios en este teléfono y escúchalos aunque no tengas datos ni wifi.</p>
+    <ul class="dl-list" id="dl-list"></ul>
+    <div class="dl-foot">
+      <button class="btn" id="dl-all" type="button"></button>
+      <div class="dl-all-done" id="dl-all-done" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Todo el libro está guardado</div>
+      <p class="dl-note">En iPhone, abre la app de vez en cuando: si pasan semanas sin usarla, Safari puede borrar lo guardado.</p>
+    </div>
+  </div>
+</section>
+
 <audio id="audio" preload="metadata"></audio>
 <script src="Audio/audio.js?v=5db1a454"></script>
 <script>
@@ -155,7 +224,8 @@
   // Selector de pares
   ALL.forEach(k => {
     const b = document.createElement('button');
-    b.className = 'pair'; b.type = 'button'; b.textContent = k.replace('-', '–'); b.dataset.key = k;
+    b.className = 'pair'; b.type = 'button'; b.dataset.key = k;
+    b.innerHTML = k.replace('-', '–') + '<svg class="tick" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
     if (!BOOK[k]) { b.disabled = true; b.title = 'Próximamente'; }
     b.onclick = () => { load(k, 0); audio.play(); };
     $('pairs').appendChild(b);
@@ -270,8 +340,151 @@
   }
   document.addEventListener('keydown', e => {
     if (e.target.closest('button') && (e.key === ' ' || e.key === 'Enter')) return;
-    if (e.key === ' ') { e.preventDefault(); $('play').click(); }
+    if (e.key === ' ' && !$('dl').classList.contains('open')) { e.preventDefault(); $('play').click(); }
     if (e.key === 'Escape') closeCountdown();
+  });
+
+  // ---------- Descargas (sin conexión) ----------
+  const SIZES = {"1-2": 3300141, "11-12": 2669997, "13-14": 2757165, "15-16": 2044269, "17-18": 3111981, "19-20": 2657517, "21-22": 3167853, "3-4": 2390253, "5-6": 2258925, "7-8": 2191917, "9-10": 2155629};
+  const STORE = 'jabnia-audio';
+  const saved = new Set(), busy = new Map(), failed = new Map();
+  let allRunning = false, lastFocus = null;
+  const urlOf = k => new URL(BOOK[k].file, location.href).href;
+  const mb = b => (b / 1048576).toFixed(1).replace('.', ',') + ' MB';
+  const DOWN = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>';
+  const TRASH = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4.8h6V7M6.5 7l.9 12.2a1 1 0 0 0 1 .8h7.2a1 1 0 0 0 1-.8L17.5 7"/></svg>';
+  const CHECK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const rows = {};
+
+  function buildRows() {
+    KEYS.forEach(k => {
+      const li = document.createElement('li'); li.className = 'dl-row';
+      li.innerHTML = '<div class="dl-name">' + label(k) + '<small></small><div class="dl-bar" hidden><i></i></div></div><button class="dl-act" type="button"></button>';
+      li.querySelector('.dl-act').onclick = () => (saved.has(k) ? removeSaved(k) : download(k));
+      $('dl-list').appendChild(li); rows[k] = li;
+    });
+  }
+
+  function paintRow(k) {
+    const li = rows[k]; if (!li) return;
+    const small = li.querySelector('small'), bar = li.querySelector('.dl-bar'), act = li.querySelector('.dl-act');
+    const p = busy.get(k);
+    li.classList.toggle('saved', saved.has(k)); li.classList.toggle('failed', failed.has(k));
+    bar.hidden = p === undefined;
+    act.disabled = p !== undefined;
+    if (p !== undefined) {
+      small.textContent = 'Descargando… ' + Math.round(p * 100) + ' %';
+      bar.firstChild.style.width = (p * 100) + '%';
+      act.innerHTML = DOWN; act.setAttribute('aria-label', 'Descargando ' + label(k).toLowerCase());
+    } else if (saved.has(k)) {
+      small.innerHTML = CHECK + 'Guardado · ' + mb(SIZES[k] || 0);
+      act.innerHTML = TRASH; act.setAttribute('aria-label', 'Quitar ' + label(k).toLowerCase() + ' del teléfono');
+    } else {
+      small.textContent = failed.has(k) ? failed.get(k) : mb(SIZES[k] || 0);
+      act.innerHTML = DOWN; act.setAttribute('aria-label', 'Descargar ' + label(k).toLowerCase());
+    }
+  }
+
+  function paint() {
+    KEYS.forEach(paintRow);
+    const missing = KEYS.filter(k => !saved.has(k));
+    const left = missing.reduce((n, k) => n + (SIZES[k] || 0), 0);
+    const all = $('dl-all');
+    all.hidden = !missing.length; $('dl-all-done').hidden = !!missing.length;
+    if (allRunning) {
+      all.disabled = true;
+      all.textContent = 'Descargando ' + (KEYS.length - missing.length + 1) + ' de ' + KEYS.length + '…';
+    } else {
+      all.disabled = busy.size > 0;
+      all.textContent = (missing.length === KEYS.length ? 'Descargar todos' : 'Descargar el resto') + ' · ' + mb(left);
+    }
+    const offline = !navigator.onLine;
+    document.querySelectorAll('.pair').forEach(p => {
+      const k = p.dataset.key;
+      p.classList.toggle('saved', saved.has(k));
+      p.classList.toggle('away', offline && !!BOOK[k] && !saved.has(k));
+    });
+  }
+
+  async function refreshSaved() {
+    const cache = await caches.open(STORE);
+    const urls = new Set((await cache.keys()).map(r => r.url));
+    saved.clear(); KEYS.forEach(k => { if (urls.has(urlOf(k))) saved.add(k); });
+    paint();
+  }
+
+  async function download(k) {
+    if (busy.has(k) || saved.has(k)) return;
+    busy.set(k, 0); failed.delete(k); paint();
+    try {
+      const res = await fetch(urlOf(k), { cache: 'no-store' });
+      if (!res.ok) throw new Error('http');
+      const total = Number(res.headers.get('content-length')) || SIZES[k] || 0;
+      let blob;
+      if (res.body && res.body.getReader) {
+        const reader = res.body.getReader(), chunks = []; let got = 0, last = 0;
+        for (;;) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          chunks.push(value); got += value.length;
+          const now = performance.now();
+          if (total && now - last > 120) { last = now; busy.set(k, Math.min(0.99, got / total)); paintRow(k); }
+        }
+        blob = new Blob(chunks, { type: 'audio/mpeg' });
+      } else {
+        blob = await res.blob();
+      }
+      const cache = await caches.open(STORE);
+      await cache.put(urlOf(k), new Response(blob, { headers: { 'Content-Type': 'audio/mpeg', 'Content-Length': String(blob.size) } }));
+      saved.add(k);
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+    } catch (e) {
+      failed.set(k, e && e.name === 'QuotaExceededError' ? 'No hay espacio en el teléfono' : 'No se pudo descargar. Revisa tu conexión');
+    }
+    busy.delete(k); paint();
+    return saved.has(k);
+  }
+
+  async function removeSaved(k) {
+    const cache = await caches.open(STORE);
+    await cache.delete(urlOf(k));
+    saved.delete(k); paint();
+  }
+
+  async function downloadAll() {
+    allRunning = true; paint();
+    for (const k of KEYS) {
+      if (saved.has(k)) continue;
+      const ok = await download(k);
+      if (!ok) break;
+    }
+    allRunning = false; paint();
+  }
+
+  function openDl() {
+    lastFocus = document.activeElement;
+    $('dl').classList.add('open'); $('dl-back').classList.add('open');
+    $('dl-close').focus();
+  }
+  function closeDl() {
+    if (!$('dl').classList.contains('open')) return;
+    $('dl').classList.remove('open'); $('dl-back').classList.remove('open');
+    if (lastFocus) lastFocus.focus();
+  }
+
+  if ('caches' in window && KEYS.length) {
+    buildRows();
+    $('dl-open').hidden = false;
+    $('dl-open').onclick = openDl;
+    $('dl-close').onclick = closeDl;
+    $('dl-back').onclick = closeDl;
+    $('dl-all').onclick = downloadAll;
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDl(); });
+    addEventListener('online', paint); addEventListener('offline', paint);
+    refreshSaved().catch(() => {});
+  }
+  audio.addEventListener('error', () => {
+    if (!navigator.onLine && key && !saved.has(key)) $('now').textContent = 'Sin conexión: descarga este audio para oírlo sin internet';
   });
 
   $('play').innerHTML = PLAY;

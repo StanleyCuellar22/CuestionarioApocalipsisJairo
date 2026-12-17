@@ -66,6 +66,12 @@
   .note { margin-top: 12px; font-size: 13px; color: var(--muted); line-height: 1.45; }
   .foot { margin-top: 44px; text-align: center; color: var(--muted); font-weight: 800; font-size: 14px; letter-spacing: 0.04em; }
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jabnia">
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js'));</script>
 </head>
 <body>
 <main class="home">
