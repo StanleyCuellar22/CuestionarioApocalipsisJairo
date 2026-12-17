@@ -134,7 +134,7 @@
 </div>
 
 <audio id="audio" preload="metadata"></audio>
-<script src="Audio/audio.js?v=9a68777d"></script>
+<script src="Audio/audio.js?v=5db1a454"></script>
 <script>
 (function () {
   const BOOK = window.AUDIOBOOK || {};
@@ -223,7 +223,7 @@
     const fg = $('cd-fg'); fg.style.strokeDasharray = C;
     if (!next) {
       $('cd-num').innerHTML = '<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'; fg.style.transition = 'none'; fg.style.strokeDashoffset = 0;
-      $('cd-next').innerHTML = '<small>Por ahora</small>' + (KEYS.length < ALL.length ? 'Los demás capítulos vienen pronto' : 'Terminaste el libro');
+      $('cd-next').innerHTML = (KEYS.length < ALL.length ? '<small>Por ahora</small>Los demás capítulos vienen pronto' : '<small>Apocalipsis</small>Terminaste el libro');
       $('cd-now').hidden = true; $('cd-stop').textContent = 'Cerrar';
     } else {
       $('cd-now').hidden = false; $('cd-stop').textContent = 'Quedarme aquí';
