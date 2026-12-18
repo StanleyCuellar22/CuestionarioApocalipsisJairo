@@ -1,5 +1,5 @@
 // Club Jabnia: funciona sin conexión. Generado por tools/build_quizzes.py — no editar a mano.
-const VERSION = '1403410403';
+const VERSION = 'd7c283e3a1';
 const CORE = 'jabnia-core-' + VERSION;
 const AUDIO = 'jabnia-audio';            // los audios descargados sobreviven a las actualizaciones
 const PRECACHE = [
@@ -16,9 +16,11 @@ const PRECACHE = [
  "Apocalipsis/Apocalipsis%209-10.html",
  "Audiolibro.html",
  "Conflicto/Conflicto%2024-25.html",
+ "Escribir.html",
  "index.html",
  "assets/quiz.css?v=c0fba269",
  "assets/quiz.js?v=c0fba269",
+ "assets/escribir.js?v=0060a06c",
  "Audio/audio.js?v=5db1a454",
  "manifest.webmanifest",
  "assets/icon-192.png",
