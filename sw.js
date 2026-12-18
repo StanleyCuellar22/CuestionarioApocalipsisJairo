@@ -1,5 +1,5 @@
 // Club Jabnia: funciona sin conexión. Generado por tools/build_quizzes.py — no editar a mano.
-const VERSION = 'd7c283e3a1';
+const VERSION = '44ce650a1b';
 const CORE = 'jabnia-core-' + VERSION;
 const AUDIO = 'jabnia-audio';            // los audios descargados sobreviven a las actualizaciones
 const PRECACHE = [

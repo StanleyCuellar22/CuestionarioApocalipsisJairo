@@ -55,6 +55,43 @@
   .source mark { background: #fff1b8; color: inherit; border-radius: 4px; padding: 0 2px; }
   .sheet-answer s { text-decoration-thickness: 2px; }
   .review-item .source { margin: 0; }
+
+  /* Interruptor de modo rápido */
+  .sw-row {
+    width: 100%; display: flex; align-items: center; gap: 14px; text-align: left;
+    padding: 14px 16px; margin-bottom: 20px; border: 2px solid var(--line); border-radius: var(--radius);
+  }
+  .sw-row.mini { width: auto; margin: 18px auto 0; padding: 8px 10px; border: 0; gap: 10px; }
+  .sw-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+  .sw-text b { font-weight: 800; font-size: 16px; }
+  .sw-text small { font-size: 14px; color: var(--muted); font-weight: 600; line-height: 1.35; }
+  .sw-row.mini .sw-text b { font-size: 14px; color: var(--ink-2); }
+  .sw {
+    position: relative; flex: none; width: 52px; height: 32px; border-radius: 99px; background: var(--line-2);
+    transition: background-color 200ms ease;
+  }
+  .sw::after {
+    content: ""; position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%;
+    background: #fff; box-shadow: 0 1px 3px rgba(31, 36, 48, 0.3);
+    transition: transform 200ms var(--ease-out);
+  }
+  .sw-row[aria-checked="true"] .sw { background: var(--ok); }
+  .sw-row[aria-checked="true"] .sw::after { transform: translateX(20px); }
+  .sw-row.mini .sw { width: 44px; height: 26px; }
+  .sw-row.mini .sw::after { top: 3px; left: 3px; width: 20px; height: 20px; }
+  .sw-row.mini[aria-checked="true"] .sw::after { transform: translateX(18px); }
+
+  /* Confirmación del modo rápido */
+  .w-fast {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: 12px; padding: 10px 14px; border-radius: 12px;
+    background: var(--ok-soft); color: var(--ok-ink); font-weight: 800; font-size: 16px;
+  }
+  .w-fast .badge { flex: none; width: 28px; height: 28px; background: var(--ok); }
+  .w-fast #fasttext { flex: 1; min-width: 0; }
+  .w-fast-bar { flex: 0 0 100%; height: 4px; border-radius: 99px; background: rgba(22, 163, 74, 0.18); overflow: hidden; }
+  .w-fast-bar i { display: block; height: 100%; width: 0; background: var(--ok); border-radius: 99px; }
+  @media (prefers-reduced-motion: reduce) { .sw, .sw::after { transition: none; } }
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon-192.png">
@@ -71,6 +108,7 @@
     <span class="es-title">Escribir · Apocalipsis</span>
   </header>
   <p class="es-lead">En cada versículo falta una parte. Escríbela tú: las opciones te dan una pista, pero la palabra la pones tú.</p>
+  <button class="sw-row" id="sw-home" type="button" role="switch" aria-checked="false"><span class="sw-text"><b>Modo rápido</b><small>Cuando lo escribes bien, se confirma solo y pasa al siguiente</small></span><span class="sw" aria-hidden="true"></span></button>
   <nav class="grid" id="grid" aria-label="Capítulos"></nav>
 </main>
 
@@ -83,10 +121,13 @@
   <section class="w-wrap">
     <div class="w-ref" id="ref"></div>
     <h1 class="w-ask">Escribe la parte que falta</h1>
-    <p class="w-verse" id="verse"></p>
+    <p class="w-verse" id="verse"><span id="pre"></span><span class="w-slot"><input class="w-input" id="inp" type="text" aria-label="Parte que falta del versículo" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"><span id="glue"></span></span><span id="post"></span></p>
+    <div class="w-fast" id="fastmsg" role="status" hidden><span class="badge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span id="fasttext"></span><span class="w-fast-bar" aria-hidden="true"><i id="fastbar"></i></span></div>
     <div class="w-opts-label" id="opts-label">Opciones</div>
     <ul class="w-opts" id="opts" aria-labelledby="opts-label"></ul>
     <button class="btn w-check" id="check" type="button" disabled>Comprobar</button>
+    <button class="btn ghost w-check" id="giveup" type="button" hidden>No me sale · ver respuesta</button>
+    <button class="sw-row mini" id="sw-play" type="button" role="switch" aria-checked="false"><span class="sw-text"><b>Modo rápido</b></span><span class="sw" aria-hidden="true"></span></button>
   </section>
 </main>
 
@@ -139,7 +180,10 @@
   };
   const P = k => 'jabnia:escribir:' + k, BEST = k => 'jabnia:escribir-best:' + k;
 
-  let key = null, list = [], st = null, answered = false, sheetToken = 0;
+  const FAST = 'jabnia:escribir-rapido';
+  let key = null, list = [], st = null, answered = false, sheetToken = 0, autoTimer = null;
+  let fast = store.get(FAST) === true;
+  const inp = $('inp');
 
   // ---------- Elegir capítulos ----------
   function renderHome() {
@@ -183,33 +227,68 @@
     return opts;
   }
 
+  function current() { const ix = st.queue[st.pos]; const item = list[ix]; return { ix, item, ans: item.t.slice(item.s, item.e) }; }
+
   function render() {
+    clearTimeout(autoTimer);
     if (st.pos >= st.queue.length) return finish();
     answered = false;
-    const item = list[st.queue[st.pos]], ans = item.t.slice(item.s, item.e);
+    const { item, ans } = current();
     $('bar').style.width = (st.pos / st.queue.length * 100) + '%';
     $('count').textContent = (st.pos + 1) + '/' + st.queue.length;
     $('ref').textContent = 'Apocalipsis ' + item.c + ':' + item.v;
-    const width = (ans.length * 0.5 + 1.4).toFixed(1);
     const after = item.t.slice(item.e), glue = (after.match(/^[«»,.;:!?)]+/) || [''])[0];
-    $('verse').innerHTML = esc(item.t.slice(0, item.s)) +
-      '<span class="w-slot"><input class="w-input" id="inp" type="text" style="width:' + width + 'em" aria-label="Parte que falta del versículo" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">' + esc(glue) + '</span>' +
-      esc(after.slice(glue.length));
+    $('pre').textContent = item.t.slice(0, item.s);
+    $('glue').textContent = glue;
+    $('post').textContent = after.slice(glue.length);
+    // El mismo campo se reutiliza: así el teclado del celular no se cierra entre versículos.
+    inp.value = ''; inp.readOnly = false; inp.className = 'w-input';
+    inp.style.width = (ans.length * 0.5 + 1.4).toFixed(1) + 'em';
+    $('fastmsg').hidden = true;
     $('opts').innerHTML = pickOptions(item).map(o => '<li class="w-opt">' + esc(o) + '</li>').join('');
     $('check').disabled = true;
-    const inp = $('inp');
-    inp.addEventListener('input', () => { $('check').disabled = !inp.value.trim(); });
-    inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); if (inp.value.trim()) check(); } });
+    applyMode();
     inp.focus({ preventScroll: true });
     window.scrollTo(0, 0);
   }
 
-  function check() {
+  function applyMode() {
+    $('check').hidden = fast;
+    $('giveup').hidden = !fast;
+    ['sw-home', 'sw-play'].forEach(id => $(id).setAttribute('aria-checked', String(fast)));
+  }
+
+  function setFast(v) {
+    fast = v; store.set(FAST, v); applyMode();
+    if (!$('play').hidden && !answered) { inp.focus({ preventScroll: true }); if (fast) tryAuto(); }
+  }
+
+  // Modo rápido: se confirma en cuanto lo escrito coincide
+  function tryAuto() {
     if (answered) return;
+    const { ans } = current(), typed = inp.value.trim();
+    if (noAcc(clean(typed)) !== noAcc(clean(ans))) return;
     answered = true;
-    const ix = st.queue[st.pos], item = list[ix], ans = item.t.slice(item.s, item.e);
-    const inp = $('inp'), typed = inp.value.trim();
-    const exact = clean(typed) === clean(ans), loose = noAcc(clean(typed)) === noAcc(clean(ans));
+    const exact = clean(typed) === clean(ans);
+    inp.classList.add('ok');
+    st.pos++;
+    store.set(P(key), st);
+    $('fasttext').textContent = exact ? '¡Bien escrito!' : 'Bien. Lleva acento: «' + ans + '»';
+    $('fastmsg').hidden = false;
+    const wait = exact ? 2000 : 3200, bar = $('fastbar');
+    bar.style.transition = 'none'; bar.style.width = '0';
+    void bar.offsetWidth;
+    bar.style.transition = 'width ' + wait + 'ms linear'; bar.style.width = '100%';
+    autoTimer = setTimeout(render, wait);
+  }
+
+  function check(giveUp) {
+    if (answered) return;
+    clearTimeout(autoTimer);
+    answered = true;
+    const { ix, item, ans } = current();
+    const typed = inp.value.trim();
+    const exact = !giveUp && clean(typed) === clean(ans), loose = !giveUp && noAcc(clean(typed)) === noAcc(clean(ans));
     const firstTime = st.queue.indexOf(ix) === st.pos;
     inp.readOnly = true; inp.blur();
     inp.classList.add(loose ? 'ok' : 'bad');
@@ -226,8 +305,8 @@
     sheet.className = 'sheet ' + (loose ? 'ok' : 'bad');
     $('badge').innerHTML = loose ? OK : BAD;
     $('s-title').textContent = loose ? (exact ? '¡Bien escrito!' : '¡Correcto!') : 'Así dice el versículo:';
-    $('s-answer').innerHTML = loose ? '' : 'Escribiste: <span><s>' + esc(typed) + '</s></span>';
-    $('s-answer').hidden = loose;
+    $('s-answer').innerHTML = typed ? 'Escribiste: <span><s>' + esc(typed) + '</s></span>' : '';
+    $('s-answer').hidden = loose || !typed;
     $('s-ref').textContent = 'Apocalipsis ' + item.c + ':' + item.v + ' · RV95';
     $('s-quote').innerHTML = esc(item.t.slice(0, item.s)) + '<mark>' + esc(ans) + '</mark>' + esc(item.t.slice(item.e));
     const note = $('s-note');
@@ -267,7 +346,7 @@
     $('home').hidden = which !== 'home';
     $('play').hidden = which !== 'play';
     $('results').hidden = which !== 'results';
-    if (which !== 'play') { sheetToken++; answered = false; $('sheet').classList.remove('open'); }
+    if (which !== 'play') { clearTimeout(autoTimer); sheetToken++; answered = false; $('sheet').classList.remove('open'); }
     window.scrollTo(0, 0);
   }
 
@@ -277,7 +356,22 @@
     else { key = null; renderHome(); show('home'); }
   }
 
-  $('check').onclick = check;
+  $('check').onclick = () => check(false);
+  $('giveup').onclick = () => check(true);
+  $('sw-home').onclick = () => setFast(!fast);
+  $('sw-play').onclick = () => setFast(!fast);
+  inp.addEventListener('input', () => {
+    if (answered) return;
+    $('check').disabled = !inp.value.trim();
+    if (fast) tryAuto();
+  });
+  inp.addEventListener('keydown', e => {
+    if (e.key !== 'Enter') return;
+    e.preventDefault(); e.stopPropagation();
+    if (answered) { if (fast && !$('sheet').classList.contains('open')) render(); return; }
+    if (!fast && inp.value.trim()) check(false);
+  });
+  applyMode();
   $('next').onclick = next;
   $('r-again').onclick = () => { store.del(P(key)); start(key, true); };
   document.addEventListener('keydown', e => {
